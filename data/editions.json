@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-11-28",
+  "latestDate": "2026-11-29",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -938,6 +938,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"160\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-dasharray=\"4 8\" opacity=\"0.4\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"110\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.7\"/>\n  <rect x=\"370\" y=\"160\" width=\"60\" height=\"130\" fill=\"#141821\" stroke=\"#fbbf24\" stroke-width=\"2\"/>\n  <line x1=\"400\" y1=\"65\" x2=\"400\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n  <circle cx=\"400\" cy=\"55\" r=\"5\" fill=\"#dc2626\"/>\n  <path d=\"M 200 350 L 600 350\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.3\"/>\n  <rect x=\"280\" y=\"280\" width=\"240\" height=\"2\" fill=\"#dc2626\" opacity=\"0.8\"/>\n</svg>"
+    },
+    "2026-11-29": {
+      "issueNumber": 7,
+      "en": {
+        "issue": "Issue No. 07",
+        "date": "Sunday, November 29, 2026",
+        "headline": "The Dual Frontier: Between Ancient Soil and Silicon Skies",
+        "subhead": "As geopolitical friction reignites over old-world resources, a new architecture of intelligence is quietly colonizing the orbit and the airwaves.",
+        "artCaption": "Editorial Plate 07: A minimalist synthesis of orbital data networks intersecting with traditional territorial resource extraction.",
+        "paragraphs": [
+          "The final Sunday of November 2026 reveals a world vibrating at two distinct frequencies. On the surface, the ghosts of the 20th century remain restless: Argentina’s challenge to Falklands oil drilling and the tragic 'lost generation' of Sudan remind us that the struggle for soil, sovereignty, and survival remains the primary human burden. From the air strikes in Myanmar to the polarized polling stations in Spain, the physical map of the world is being redrawn by the same forces of friction that have defined our species for millennia.",
+          "Yet, looking upward and inward, a second map is being drafted. This week’s synthesis highlights a pivot toward the 'Starmind'—SpaceX’s deployment of a million AI-equipped satellites—and Google’s move to patent personalized, AI-generated reality feeds. We are witnessing the birth of an autonomous infrastructure that exists above and beyond national borders. While diplomats argue over maritime law in the South Atlantic, the tech giants are litigating the very nature of consciousness and the ownership of trade secrets, as seen in the escalating legal warfare between OpenAI and Apple.",
+          "The synthesis of these two realities suggests a widening gap between the governed and the governors of the machine. Whether it is a boy rescued from a borehole in Indonesia or the 42 attorneys general fighting to protect user data from bankruptcy liquidators, the individual remains the fragile variable in an increasingly automated equation. The lesson of this week is clear: as we fight for the energy of the past, we must not lose sight of the algorithms that are already dictating the energy of our future."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Human Rights",
+            "title": "Sudan's Lost Generation",
+            "why": "Three years of war have displaced millions of children, trading classrooms for a desperate fight for survival.",
+            "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+          },
+          {
+            "category": "Global Conflict",
+            "title": "Escalation in Myanmar",
+            "why": "Military air strikes on civilian venues signal a brutal intensification of the internal conflict in Southeast Asia.",
+            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Democracy",
+            "title": "Spain’s Polarized Election",
+            "why": "The outcome of today's vote will serve as a litmus test for the stability of European democratic institutions.",
+            "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "Falklands Oil Dispute",
+            "why": "A tribunal's rejection of Argentina's bid to stop drilling underscores the rising tension over offshore energy resources.",
+            "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+          },
+          {
+            "category": "Regional Stability",
+            "title": "Taiwan’s Local Elections",
+            "why": "Local results are being watched globally as a precursor to the island's 2028 presidential landscape.",
+            "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Infrastructure",
+            "title": "SpaceX ‘Starmind’ Authorized",
+            "takeaway": "The FCC's approval for 1 million AI satellites marks the transition of space into a massive, orbital data center.",
+            "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
+          },
+          {
+            "tag": "Privacy",
+            "title": "Character.AI Sale Blocked",
+            "takeaway": "42 state AGs are setting a precedent that user data cannot be treated as a simple asset in AI bankruptcy cases.",
+            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+          },
+          {
+            "tag": "Philosophy",
+            "title": "The Consciousness Debate",
+            "takeaway": "Philosophers are challenging Anthropic's claims, highlighting the growing tension between AI marketing and biological reality.",
+            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
+          },
+          {
+            "tag": "Media",
+            "title": "Google’s AI Video Patent",
+            "takeaway": "The 'My Channel' concept suggests a future where entertainment is a perfectly closed, AI-generated feedback loop.",
+            "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
+          },
+          {
+            "tag": "Governance",
+            "title": "Open Records Strain",
+            "takeaway": "AI-generated requests are overwhelming local government systems, threatening the transparency of civic institutions.",
+            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 07",
+        "date": "Duminică, 29 noiembrie 2026",
+        "headline": "Frontiera Dublă: Între Pământul Străvechi și Cerul de Siliciu",
+        "subhead": "În timp ce fricțiunile geopolitice se reaprind pentru resursele lumii vechi, o nouă arhitectură a inteligenței colonizează discret orbita și undele.",
+        "artCaption": "Planșa Editorială 07: O sinteză minimalistă a rețelelor de date orbitale care se intersectează cu extracția tradițională de resurse teritoriale.",
+        "paragraphs": [
+          "Ultima duminică din noiembrie 2026 dezvăluie o lume care vibrează pe două frecvențe distincte. La suprafață, fantomele secolului XX rămân neliniștite: contestarea de către Argentina a forajelor petroliere din Falkland și tragica „generație pierdută” a Sudanului ne amintesc că lupta pentru pământ, suveranitate și supraviețuire rămâne povara principală a umanității. De la atacurile aeriene din Myanmar până la secțiile de votare polarizate din Spania, harta fizică a lumii este redesenată de aceleași forțe de fricțiune care ne-au definit specia de milenii.",
+          "Totuși, privind în sus și spre interior, o a doua hartă este în curs de elaborare. Sinteza acestei săptămâni evidențiază un pivot către „Starmind” — desfășurarea de către SpaceX a unui milion de sateliți echipați cu IA — și decizia Google de a patenta fluxuri de realitate personalizate, generate de IA. Asistăm la nașterea unei infrastructuri autonome care există deasupra și dincolo de granițele naționale. În timp ce diplomații se ceartă pe dreptul maritim în Atlanticul de Sud, giganții tehnologici litigiază însăși natura conștiinței și proprietatea secretelor comerciale, așa cum se vede în războiul juridic tot mai acerb dintre OpenAI și Apple.",
+          "Sinteza acestor două realități sugerează un decalaj tot mai mare între cei guvernați și guvernanții mașinii. Fie că este vorba despre un băiat salvat dintr-un puț în Indonezia sau despre cei 42 de procurori generali care luptă pentru a proteja datele utilizatorilor de lichidatorii de faliment, individul rămâne variabila fragilă într-o ecuație tot mai automatizată. Lecția acestei săptămâni este clară: în timp ce luptăm pentru energia trecutului, nu trebuie să pierdem din vedere algoritmii care dictează deja energia viitorului nostru."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Drepturile Omului",
+            "title": "Generația Pierdută a Sudanului",
+            "why": "Trei ani de război au strămutat milioane de copii, schimbând școala pe o luptă disperată pentru supraviețuire.",
+            "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+          },
+          {
+            "category": "Conflict Global",
+            "title": "Escaladare în Myanmar",
+            "why": "Atacurile aeriene militare asupra zonelor civile semnalează o intensificare brutală a conflictului intern din Asia de Sud-Est.",
+            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Democrație",
+            "title": "Alegeri Polarizate în Spania",
+            "why": "Rezultatul votului de astăzi va servi drept test de rezistență pentru stabilitatea instituțiilor democratice europene.",
+            "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Disputa Petrolieră din Falkland",
+            "why": "Respingerea de către un tribunal a cererii Argentinei de a opri forajele subliniază tensiunea crescândă asupra resurselor energetice offshore.",
+            "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+          },
+          {
+            "category": "Stabilitate Regională",
+            "title": "Alegerile Locale din Taiwan",
+            "why": "Rezultatele locale sunt urmărite la nivel global ca un precursor al peisajului prezidențial din 2028.",
+            "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Infrastructură",
+            "title": "SpaceX ‘Starmind’ Autorizat",
+            "takeaway": "Aprobarea FCC pentru 1 milion de sateliți IA marchează tranziția spațiului într-un centru masiv de date orbital.",
+            "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
+          },
+          {
+            "tag": "Confidențialitate",
+            "title": "Vânzarea Character.AI Blocată",
+            "takeaway": "42 de procurori generali stabilesc un precedent conform căruia datele utilizatorilor nu sunt simple active în cazuri de faliment IA.",
+            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+          },
+          {
+            "tag": "Filozofie",
+            "title": "Dezbaterea despre Conștiință",
+            "takeaway": "Filozofii contestă afirmațiile Anthropic, subliniind tensiunea dintre marketingul IA și realitatea biologică.",
+            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
+          },
+          {
+            "tag": "Media",
+            "title": "Brevetul Google pentru Video IA",
+            "takeaway": "Conceptul 'My Channel' sugerează un viitor în care divertismentul este un circuit închis perfect de feedback generat de IA.",
+            "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
+          },
+          {
+            "tag": "Guvernanță",
+            "title": "Presiune pe Înregistrările Publice",
+            "takeaway": "Cererile generate de IA copleșesc sistemele administrației locale, amenințând transparența instituțiilor civice.",
+            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><circle cx=\"400\" cy=\"225\" r=\"120\" stroke=\"#fbbf24\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"/><path d=\"M280 225 L520 225 M400 105 L400 345\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.3\"/><rect x=\"380\" y=\"300\" width=\"40\" height=\"60\" fill=\"#dc2626\" opacity=\"0.8\"/><path d=\"M380 360 L420 360 L400 300 Z\" fill=\"#dc2626\"/><g fill=\"#fbbf24\"><circle cx=\"400\" cy=\"60\" r=\"3\"/><circle cx=\"550\" cy=\"150\" r=\"3\"/><circle cx=\"550\" cy=\"300\" r=\"3\"/><circle cx=\"400\" cy=\"390\" r=\"3\"/><circle cx=\"250\" cy=\"300\" r=\"3\"/><circle cx=\"250\" cy=\"150\" r=\"3\"/></g><path d=\"M400 60 Q550 150 550 300 Q400 390 250 300 Q250 150 400 60\" stroke=\"#fbbf24\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"5,5\"/><text x=\"400\" y=\"420\" fill=\"#fbbf24\" font-family=\"serif\" font-size=\"14\" text-anchor=\"middle\" letter-spacing=\"2\">ORBITAL SOVEREIGNTY / GEOPOLITICAL FRICTION</text></svg>"
     }
   }
 }
