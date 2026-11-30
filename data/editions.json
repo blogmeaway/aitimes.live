@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-11-29",
+  "latestDate": "2026-11-30",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -1096,6 +1096,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><circle cx=\"400\" cy=\"225\" r=\"120\" stroke=\"#fbbf24\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"/><path d=\"M280 225 L520 225 M400 105 L400 345\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.3\"/><rect x=\"380\" y=\"300\" width=\"40\" height=\"60\" fill=\"#dc2626\" opacity=\"0.8\"/><path d=\"M380 360 L420 360 L400 300 Z\" fill=\"#dc2626\"/><g fill=\"#fbbf24\"><circle cx=\"400\" cy=\"60\" r=\"3\"/><circle cx=\"550\" cy=\"150\" r=\"3\"/><circle cx=\"550\" cy=\"300\" r=\"3\"/><circle cx=\"400\" cy=\"390\" r=\"3\"/><circle cx=\"250\" cy=\"300\" r=\"3\"/><circle cx=\"250\" cy=\"150\" r=\"3\"/></g><path d=\"M400 60 Q550 150 550 300 Q400 390 250 300 Q250 150 400 60\" stroke=\"#fbbf24\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"5,5\"/><text x=\"400\" y=\"420\" fill=\"#fbbf24\" font-family=\"serif\" font-size=\"14\" text-anchor=\"middle\" letter-spacing=\"2\">ORBITAL SOVEREIGNTY / GEOPOLITICAL FRICTION</text></svg>"
+    },
+    "2026-11-30": {
+      "issueNumber": 8,
+      "en": {
+        "issue": "Issue No. 08",
+        "date": "Monday, November 30, 2026",
+        "headline": "The Friction of Governance: When Global Crises Meet Automated Strain",
+        "subhead": "As geopolitical alliances fray and local systems grapple with digital transformation, humanity is discovering that our institutions were built for an era of paper, not pixels.",
+        "artCaption": "Editorial Plate 08: A minimalist representation of interlocking geometric gears strained by glowing digital threads over a dark slate expanse.",
+        "paragraphs": [
+          "History does not always unfold with a dramatic bang; often, it creaks under the sheer weight of administrative exhaustion. Across the globe, from the crowded courts of post-conflict stabilization talks to small-town administrative offices wrestling with public record requests, the underlying machinery of society is showing deep fatigue. We are attempting to pilot twenty-first-century complexities with twentieth-century bureaucratic chassis, creating an unsustainable friction between rapid technological acceleration and sluggish human governance.",
+          "Consider the dual pressures visible in this week's dispatches. In international corridors, emergency alliances are being forged and fractured—from proposed peacekeeping pilots in Gaza to shifting political alliances in Spain and Pakistan—while domestically, communities are drowning in the administrative and toxic fallout of our technological demands, such as the cobalt race in Congo and open records straining under AI's footprint. The common thread is not merely conflict, but the struggle for control. Whether nations are relaxing arms export rules to manage continental security or regulators are mobilizing against corporate data sales, every decision reflects an urgent scramble to maintain order as old paradigms dissolve.",
+          "For the everyday citizen, this overarching friction translates into a pervasive sense of instability. The macro-level shifts—corporate accountability battles, geopolitical realignments, and infrastructure strain—ultimately determine local economic realities, municipal budgets, and personal freedoms. As we navigate this transitional era, the ultimate challenge is not just solving individual crises, but re-engineering our civic infrastructure so that human dignity and transparency are preserved before the speed of change outruns our ability to govern ourselves."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Middle East",
+            "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+            "why": "This marks a critical shift toward internationalized security management in the region, potentially altering the daily reality of the conflict.",
+            "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+          },
+          {
+            "category": "Europe",
+            "title": "Voters in Spain cast ballots in hotly contested elections",
+            "why": "The strong showing of far-right factions could reshape domestic policy and European political dynamics alike.",
+            "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections"
+          },
+          {
+            "category": "Global Resources",
+            "title": "Communities say race for Congo's cobalt is poisoning their lives",
+            "why": "The hidden human and environmental cost of the clean energy transition directly impacts vulnerable local populations.",
+            "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "Switzerland votes to ease strict arms export rules",
+            "why": "A historic pivot for Swiss neutrality that will impact European defense manufacturing and trade alliances.",
+            "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Humanitarian",
+            "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+            "why": "Ongoing threats to medical aid workers deepen humanitarian catastrophes and test international humanitarian law.",
+            "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Regulation",
+            "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+            "why": "State-level legal coalitions are stepping up aggressive oversight on user data liquidation during corporate bankruptcies.",
+            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+          },
+          {
+            "tag": "Infrastructure",
+            "title": "AI is straining America’s open records systems",
+            "why": "Automated data generation is overwhelming local administrative systems built for human-scale transparency.",
+            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+          },
+          {
+            "tag": "Hardware & Policy",
+            "title": "Jensen Huang scheduled to testify before Congress this week",
+            "why": "As chipmakers achieve unprecedented economic and geopolitical leverage, legislative scrutiny is hitting a fever pitch.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+          },
+          {
+            "tag": "Ethics",
+            "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+            "why": "Deep philosophical skepticism pushes back against corporate marketing framing advanced models as sentient entities.",
+            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
+          },
+          {
+            "tag": "Media Futures",
+            "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+            "why": "Algorithmic hyper-personalization threatens to dissolve shared cultural touchstones into isolated echo chambers.",
+            "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 08",
+        "date": "Luni, 30 noiembrie 2026",
+        "headline": "Fricțiunea guvernanței: Când crizele globale întâlnesc tensiunea automatizată",
+        "subhead": "Pe măsură ce alianțele geopolitice se destramă și sistemele locale se luptă cu transformarea digitală, omenirea descoperă că instituțiile noastre au fost construite pentru o eră a hârtiei, nu a pixelilor.",
+        "artCaption": "Planșa Editorială 08: O reprezentare minimalistă a unor angrenaje geometrice interconectate, tensionate de fire digitale luminoase pe un fundal de ardezie închisă.",
+        "paragraphs": [
+          "Istoria nu se desfășoară întotdeauna cu un zgomot dramatic; adesea, ea scârțâie sub greutatea pură a epuizării administrative. La nivel global, de la sălile aglomerate ale discuțiilor de stabilizare post-conflict până la birourile administrative din orașe mici care se luptă cu cererile de informații publice, mecanismul de bază al societății dă semne de oboseală profundă. Încercăm să pilotăm complexitățile secolului al XXI-lea cu un șasiu birocratic din secolul al XX-lea, creând o fricțiune nesustenabilă între accelerarea tehnologică rapidă și guvernanța umană lentă.",
+          "Luați în considerare presiunile duble vizibile în știrile acestei săptămâni. Pe coridoarele internaționale, alianțele de urgență sunt forțate și fracturate — de la propuneri de misiuni de menținere a păcii în Gaza până la schimbări politice în Spania și Pakistan —, în timp ce pe plan intern comunitățile se sufocă sub povara administrativă și poluarea toxică generate de cererile noastre tehnologice, cum ar fi cursa pentru cobalt din Congo sau sistemele de arhivare puse la încercare de amprenta AI. Firul comun nu este doar conflictul, ci lupta pentru control. Fie că națiunile relaxează regulile de export de armament pentru a gestiona securitatea continentală, fie că autoritățile de reglementare se mobilizează împotriva vânzării de date corporative, fiecare decizie reflectă o grabă urgentă de a menține ordinea pe măsură ce vechile paradigme se dizolvă.",
+          "Pentru cetățeanul de rând, această fricțiune generalizată se traduce printr-un sentiment omniprezent de instabilitate. Schimbările macroeconomice și geopolitice determină în cele din urmă realitățile economice locale, bugetele municipale și libertățile personale. Pe măsură ce navigăm în această eră de tranziție, adevărata provocare nu este doar rezolvarea crizelor individuale, ci reînnoirea infrastructurii civice, astfel încât demnitatea umană și transparența să fie păstrate înainte ca ritmul schimbării să depășească capacitatea noastră de auto-guvernare."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Orientul Mijlociu",
+            "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+            "why": "Acest pas marchează o schimbare critică către gestionarea internaționalizată a securității în regiune, putând modifica realitatea zilnică a conflictului.",
+            "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+          },
+          {
+            "category": "Europa",
+            "title": "Voters in Spain cast ballots in hotly contested elections",
+            "why": "Ascensiunea puternică a facțiunilor de extremă dreaptă ar putea remodela atât politica internă, cât și dinamica politică europeană.",
+            "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections"
+          },
+          {
+            "category": "Resurse Globale",
+            "title": "Communities say race for Congo's cobalt is poisoning their lives",
+            "why": "Costul uman și de mediu ascuns al tranziției energetice curate afectează direct populațiile locale vulnerabile.",
+            "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Switzerland votes to ease strict arms export rules",
+            "why": "O cotitură istorică pentru neutralitatea elvețiană care va influența producția de apărare și alianțele comerciale europene.",
+            "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Umanitar",
+            "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+            "why": "Amenințările continue la adresa lucrătorilor umanitari adâncesc catastrofele și pun la încercare dreptul internațional.",
+            "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Reglementare",
+            "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+            "why": "Coalițiile juridice statale intensifică supravegherea agresivă a lichidării datelor utilizatorilor în timpul falimentelor corporative.",
+            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+          },
+          {
+            "tag": "Infrastructură",
+            "title": "AI is straining America’s open records systems",
+            "why": "Generarea automatizată de date suprasolicită sistemele administrative locale concepute pentru transparența la scară umană.",
+            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+          },
+          {
+            "tag": "Hardware și Politici",
+            "title": "Jensen Huang scheduled to testify before Congress this week",
+            "why": "Pe măsură ce producătorii de cipuri obțin o influență economică fără precedent, controlul legislativ atinge cote maxime.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+          },
+          {
+            "tag": "Etică",
+            "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+            "why": "Scepticismul filozofic profund respinge retorica de marketing corporativ care tratează modelele avansate ca entități simțitoare.",
+            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
+          },
+          {
+            "tag": "Viitorul Media",
+            "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+            "why": "Hiper-personalizarea algoritmică amenință să dizolve punctele de reper culturale comune în camere de eco izolate.",
+            "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-opacity=\"0.3\" stroke-dasharray=\"6 6\"/>\n  <line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-opacity=\"0.3\" stroke-dasharray=\"6 6\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"120\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-opacity=\"0.4\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"80\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"10 5\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"25\" fill=\"#fbbf24\"/>\n  <path d=\"M250 120 L320 180 L280 260 Z\" fill=\"#dc2626\" fill-opacity=\"0.7\"/>\n  <path d=\"M550 320 L480 280 L520 190 Z\" fill=\"#fbbf24\" fill-opacity=\"0.5\"/>\n  <circle cx=\"250\" cy=\"120\" r=\"6\" fill=\"#fbbf24\"/>\n  <circle cx=\"550\" cy=\"320\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"50\" y=\"400\" font-family=\"monospace\" font-size=\"12\" fill=\"#fbbf24\" letter-spacing=\"2\">AI TIMES // ISSUE 08</text>\n</svg>"
     }
   }
 }
