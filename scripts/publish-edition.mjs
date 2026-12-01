@@ -203,7 +203,9 @@ function buildWireFallbackEdition({ dateInfo, issueNumber, worldPool, aiPool }) 
     },
     artworkSvg: `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="450" fill="#141821"/><circle cx="400" cy="225" r="135" fill="none" stroke="#64748b" stroke-width="1" stroke-dasharray="5 5" opacity="0.5"/><circle cx="400" cy="225" r="95" fill="none" stroke="#fbbf24" stroke-width="2.5"/><polyline points="70,225 230,225 285,145 340,305 395,165 450,275 505,225 730,225" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="400" cy="225" r="8" fill="#fbbf24"/></svg>`
   };
-  function normalizeEditionPayload(parsed, fallback) {
+}
+
+function normalizeEditionPayload(parsed, fallback) {
   const safe = {
     en: parsed?.en || fallback.en,
     ro: parsed?.ro || fallback.ro,
