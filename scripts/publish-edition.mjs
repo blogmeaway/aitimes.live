@@ -632,4 +632,3 @@ main().catch((err) => {
   console.error("Failed to publish edition:", err);
   process.exit(1);
 });
-}
