@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -1254,6 +1254,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-opacity=\"0.3\" stroke-dasharray=\"6 6\"/>\n  <line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-opacity=\"0.3\" stroke-dasharray=\"6 6\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"120\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-opacity=\"0.4\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"80\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"10 5\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"25\" fill=\"#fbbf24\"/>\n  <path d=\"M250 120 L320 180 L280 260 Z\" fill=\"#dc2626\" fill-opacity=\"0.7\"/>\n  <path d=\"M550 320 L480 280 L520 190 Z\" fill=\"#fbbf24\" fill-opacity=\"0.5\"/>\n  <circle cx=\"250\" cy=\"120\" r=\"6\" fill=\"#fbbf24\"/>\n  <circle cx=\"550\" cy=\"320\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"50\" y=\"400\" font-family=\"monospace\" font-size=\"12\" fill=\"#fbbf24\" letter-spacing=\"2\">AI TIMES // ISSUE 08</text>\n</svg>"
+    },
+    "2026-12-01": {
+      "issueNumber": 9,
+      "en": {
+        "issue": "Issue No. 09",
+        "date": "Tuesday, December 1, 2026",
+        "headline": "The Architecture of Fragility",
+        "subhead": "As AI-assisted cyberattacks strain national borders and encryption faces a structural reckoning, the global infrastructure of trust is entering a phase of forced evolution.",
+        "artCaption": "Editorial Plate 09: A fractured geometric shield representing the erosion of traditional encryption and the porous nature of modern digital borders.",
+        "paragraphs": [
+          "The news of the day suggests a world where physical and digital boundaries are simultaneously fraying. From Estonia shuttering its Russian border to the Canadian government detecting AI-assisted incursions into its sovereign networks, the traditional 'gate' — whether a stone wall or a firewall — is proving increasingly porous. We are witnessing the transition from a world of static defenses to one of dynamic, algorithmic survival.",
+          "This friction is not merely technical; it is geopolitical and institutional. While Nvidia’s Jensen Huang navigates the corridors of Congress to defend the supply chain of intelligence, the UN reports a derailment in human development progress. The irony is sharp: we are cracking the most complex mathematical puzzles with machines while failing to maintain the basic upward trajectory of human welfare. The open records of our democracies are buckling under the weight of automated requests, and our encryption standards — the bedrock of digital privacy — are being scrutinized for cracks.",
+          "The takeaway for the citizen of 2026 is that the 'default' state of security has expired. Whether it is the College Board losing student data to AI-enabled breaches or the sudden shift in Spanish governance, the systems we took for granted are being rewritten. To thrive in this era, we must move beyond the illusion of permanent stability and begin building systems that are resilient by design, rather than by tradition."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Cybersecurity",
+            "title": "Canada detects suspected AI-assisted cyberattack on government networks",
+            "why": "This signals that national governments are now facing automated threats capable of overwhelming standard digital defenses.",
+            "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+          },
+          {
+            "category": "Global Progress",
+            "title": "UN report reveals global human development has been derailed by crises",
+            "why": "It highlights that despite technological leaps, the average quality of life for many is stagnating or declining due to systemic instability.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "Spain's shift to the right following conservative election victory",
+            "why": "A change in leadership in a major EU nation could shift international stances on climate, migration, and Middle East diplomacy.",
+            "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+          },
+          {
+            "category": "Diplomacy",
+            "title": "Kim Jong Un arrives in Beijing for first state visit since Russian pivot",
+            "why": "This meeting could redefine the balance of power in East Asia as North Korea balances its ties between Moscow and Beijing.",
+            "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+          },
+          {
+            "category": "Climate",
+            "title": "Los Angeles prepares for life-threatening storms and flash floods",
+            "why": "Extreme weather following seismic activity shows the compounding risks faced by major urban population centers.",
+            "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Mathematics",
+            "title": "AI helps solve long-standing major problem in mathematics",
+            "takeaway": "AI is moving from a language tool to a reasoning engine capable of advancing pure science beyond human intuition.",
+            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          },
+          {
+            "tag": "Cryptography",
+            "title": "Frontier labs investigate AI's potential threat to current encryption",
+            "takeaway": "The math protecting your bank account and private messages may need an urgent upgrade as AI capabilities evolve.",
+            "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+          },
+          {
+            "tag": "Corporate War",
+            "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+            "takeaway": "The alliance between the biggest AI lab and the biggest hardware maker has officially turned into a legal battleground for talent and data.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+          },
+          {
+            "tag": "Information",
+            "title": "Apple licenses news content from BBC and CNN to improve Siri AI",
+            "takeaway": "Tech giants are increasingly paying for verified human facts to prevent their AI from hallucinating or spreading misinformation.",
+            "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+          },
+          {
+            "tag": "Regulation",
+            "title": "Anthropic CEO calls for global slowdown on frontier AI development",
+            "takeaway": "Even leaders of the top AI firms are expressing fear that the speed of progress is outpacing our ability to control the outcomes.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 09",
+        "date": "Marți, 1 decembrie 2026",
+        "headline": "Arhitectura Fragilității",
+        "subhead": "Pe măsură ce atacurile cibernetice asistate de IA pun presiune pe granițele naționale și criptarea se confruntă cu un declin structural, infrastructura globală a încrederii intră într-o fază de evoluție forțată.",
+        "artCaption": "Planșa Editorială 09: Un scut geometric fracturat ce reprezintă eroziunea criptării tradiționale și natura poroasă a frontierelor digitale moderne.",
+        "paragraphs": [
+          "Știrile zilei sugerează o lume în care granițele fizice și digitale se destramă simultan. De la Estonia, care își închide frontiera cu Rusia, până la guvernul canadian care detectează incursiuni asistate de IA în rețelele sale suverane, 'poarta' tradițională — fie ea un zid de piatră sau un firewall — se dovedește a fi tot mai poroasă. Asistăm la tranziția de la o lume a apărării statice la una a supraviețuirii algoritmice dinamice.",
+          "Această fricțiune nu este doar tehnică; este geopolitică și instituțională. În timp ce Jensen Huang de la Nvidia navighează pe coridoarele Congresului pentru a apăra lanțul de aprovizionare al inteligenței, ONU raportează o deraiere a progresului dezvoltării umane. Ironia este ascuțită: rezolvăm cele mai complexe puzzle-uri matematice cu ajutorul mașinilor, în timp ce eșuăm să menținem traiectoria ascendentă de bază a bunăstării umane. Arhivele publice ale democrațiilor noastre se clatină sub greutatea cererilor automatizate, iar standardele noastre de criptare sunt analizate pentru fisuri.",
+          "Concluzia pentru cetățeanul anului 2026 este că starea de securitate 'implicită' a expirat. Fie că este vorba despre College Board care pierde datele studenților în urma breșelor activate de IA sau despre schimbarea bruscă a guvernării în Spania, sistemele pe care le consideram sigure sunt în curs de rescriere. Pentru a prospera în această eră, trebuie să depășim iluzia stabilității permanente și să începem să construim sisteme reziliente prin design, nu prin tradiție."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Securitate Cibernetică",
+            "title": "Canada detectează un atac cibernetic suspectat a fi asistat de IA asupra rețelelor guvernamentale",
+            "why": "Acest lucru semnalează că guvernele naționale se confruntă acum cu amenințări automatizate capabile să copleșească apărările digitale standard.",
+            "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+          },
+          {
+            "category": "Progres Global",
+            "title": "Raportul ONU arată că progresul dezvoltării umane globale a fost deraiat de crize",
+            "why": "Subliniază faptul că, în ciuda salturilor tehnologice, calitatea medie a vieții stagnează sau scade din cauza instabilității sistemice.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Schimbarea Spaniei spre dreapta în urma victoriei conservatoare în alegeri",
+            "why": "O schimbare de leadership într-o națiune majoră din UE ar putea modifica pozițiile internaționale privind clima, migrația și diplomația din Orientul Mijlociu.",
+            "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+          },
+          {
+            "category": "Diplomație",
+            "title": "Kim Jong Un sosește la Beijing pentru prima vizită de stat după apropierea de Rusia",
+            "why": "Această întâlnire ar putea redefini echilibrul de putere în Asia de Est, în timp ce Coreea de Nord își balansează legăturile între Moscova și Beijing.",
+            "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+          },
+          {
+            "category": "Climă",
+            "title": "Los Angeles se pregătește pentru furtuni care pun viața în pericol și inundații rapide",
+            "why": "Vremea extremă care urmează activității seismice arată riscurile compuse cu care se confruntă marile centre urbane.",
+            "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Matematică",
+            "title": "IA ajută la rezolvarea unei probleme majore de lungă durată în matematică",
+            "takeaway": "IA trece de la a fi un instrument lingvistic la un motor de raționament capabil să avanseze știința pură dincolo de intuiția umană.",
+            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          },
+          {
+            "tag": "Criptografie",
+            "title": "Laboratoarele de frontieră investighează amenințarea potențială a IA la adresa criptării actuale",
+            "takeaway": "Matematica care vă protejează contul bancar și mesajele private ar putea avea nevoie de o actualizare urgentă pe măsură ce IA evoluează.",
+            "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+          },
+          {
+            "tag": "Război Corporativ",
+            "title": "OpenAI dă în judecată Apple pentru presupusa furare a secretelor comerciale",
+            "takeaway": "Alianța dintre cel mai mare laborator de IA și cel mai mare producător de hardware s-a transformat oficial într-un câmp de luptă legal.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+          },
+          {
+            "tag": "Informație",
+            "title": "Apple licențiază conținut de știri de la BBC și CNN pentru a îmbunătăți Siri AI",
+            "takeaway": "Giganții tech plătesc tot mai mult pentru fapte umane verificate pentru a preveni halucinațiile IA sau răspândirea dezinformării.",
+            "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+          },
+          {
+            "tag": "Reglementare",
+            "title": "CEO-ul Anthropic cere o încetinire globală a dezvoltării modelelor de IA de frontieră",
+            "takeaway": "Chiar și liderii firmelor de top din IA își exprimă teama că viteza progresului depășește capacitatea noastră de a controla rezultatele.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M400 50 L650 150 V300 L400 400 L150 300 V150 Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"10 5\"/><path d=\"M400 50 L400 400 M150 150 L650 300 M150 300 L650 150\" stroke=\"#dc2626\" stroke-width=\"1\" opacity=\"0.5\"/><circle cx=\"400\" cy=\"225\" r=\"80\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"4\"/><path d=\"M360 225 L440 225 M400 185 L400 265\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"380\" y=\"205\" width=\"40\" height=\"40\" fill=\"#141821\" stroke=\"#fbbf24\" transform=\"rotate(45 400 225)\"/><g opacity=\"0.6\"><path d=\"M100 100 L120 120 M700 350 L680 330 M100 350 L120 330 M700 100 L680 120\" stroke=\"#fbbf24\" stroke-width=\"2\"/></g></svg>"
     }
   }
 }
