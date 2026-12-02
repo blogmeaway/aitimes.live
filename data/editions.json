@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -1412,6 +1412,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M400 50 L650 150 V300 L400 400 L150 300 V150 Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"10 5\"/><path d=\"M400 50 L400 400 M150 150 L650 300 M150 300 L650 150\" stroke=\"#dc2626\" stroke-width=\"1\" opacity=\"0.5\"/><circle cx=\"400\" cy=\"225\" r=\"80\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"4\"/><path d=\"M360 225 L440 225 M400 185 L400 265\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"380\" y=\"205\" width=\"40\" height=\"40\" fill=\"#141821\" stroke=\"#fbbf24\" transform=\"rotate(45 400 225)\"/><g opacity=\"0.6\"><path d=\"M100 100 L120 120 M700 350 L680 330 M100 350 L120 330 M700 100 L680 120\" stroke=\"#fbbf24\" stroke-width=\"2\"/></g></svg>"
+    },
+    "2026-12-02": {
+      "issueNumber": 10,
+      "en": {
+        "issue": "Issue No. 10",
+        "date": "Wednesday, December 2, 2026",
+        "headline": "The Silicon Accountability Deficit: When Tech Titans Face the Halls of Power",
+        "subhead": "As congressional hearings grill semiconductor leaders and algorithms permeate enterprise networks, the illusion of digital exceptionalism is finally cracking.",
+        "artCaption": "Editorial Plate 10: A minimalist geometric representation of a glowing silicon wafer intersecting with austere institutional columns.",
+        "paragraphs": [
+          "The architecture of modern global power is undergoing a stressful friction test, where the untouchable mystique of technological exceptionalism collides with the unyielding gravity of geopolitical oversight. On Capitol Hill, semiconductor leadership has been forced into the grueling spotlight of intense congressional scrutiny, laying bare the vulnerabilities of unchecked supply chains and the delicate fault lines between commercial ambition and national security. This is not merely corporate theater; it is the reckoning of an industry that scaled faster than its ethical and regulatory frameworks could comprehend.",
+          "Concurrently, the digital underground and enterprise layers are shifting beneath our feet. From Canada detecting suspected AI-assisted cyberattacks to Anthropic's cryptography research sparking intense debates over data security, the operational reality of artificial intelligence is becoming profoundly intrusive. Corporations are racing to deploy agentic systems that navigate internal databases and customer relations, yet this efficiency introduces massive new threat surfaces. The boundary between administrative assistance and systemic vulnerability is rapidly dissolving, forcing institutions to rethink how they safeguard critical infrastructure against automated threats.",
+          "For everyday citizens, these high-level collisions translate into a profound reshaping of digital autonomy and global stability. When search engines reconfigure training policies, governments alter cybersecurity postures, and international trade routes tense under the weight of space-based military developments, the ripple effects touch every household. The mandate for our immediate future is clear: we must demand transparency and robust governance before automated complexity makes human oversight entirely obsolete."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Technology & Governance",
+            "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+            "why": "High-stakes congressional scrutiny over supply chains and corporate oversight directly impacts the future availability and geopolitical cost of global consumer technology.",
+            "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Security",
+            "title": "China tested a new space-based weapon, Pentagon says",
+            "why": "Escalating technological competition in orbit threatens the stability of global satellite communications and everyday navigation systems we rely upon.",
+            "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Cybersecurity",
+            "title": "Canadian government detects suspected AI-assisted cyberattack",
+            "why": "The rise of automated cyber threats highlights the fragility of public digital services and the urgent need for stronger institutional defense mechanisms.",
+            "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Humanitarian Impact",
+            "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+            "why": "Prolonged conflicts create severe resource scarcities that force civilians to adopt extreme survival innovations just to maintain basic mobility.",
+            "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Environment",
+            "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+            "why": "Accelerating environmental shifts in major freshwater ecosystems serve as vital early warnings for global climate stability and water security.",
+            "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Search & Privacy",
+            "title": "Google will allow you to opt out of AI training without losing your search history",
+            "takeaway": "Gives users essential control over personal data without forcing them to sacrifice core utility.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+          },
+          {
+            "tag": "Hardware & Testimony",
+            "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+            "takeaway": "Marks a rare moment of public concession from top semiconductor leadership regarding geopolitical risk.",
+            "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+          },
+          {
+            "tag": "Consumer Tech",
+            "title": "Muse Charm launches this week, and it’s going on sale today",
+            "takeaway": "Pushes wearable AI agents further into the consumer mainstream with dedicated hardware form factors.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+          },
+          {
+            "tag": "Cryptography",
+            "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+            "takeaway": "Clarifies complex cryptographic advances that impact future data protection against quantum threats.",
+            "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+          },
+          {
+            "tag": "Enterprise AI",
+            "title": "Securing the enterprise with AI detection and response",
+            "takeaway": "Highlights how autonomous workflow tools require entirely new layers of automated enterprise security.",
+            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 10",
+        "date": "Miercuri, 2 decembrie 2026",
+        "headline": "Deficitul de responsabilitate în silicon: Când titanii tech dau ochii cu sălile puterii",
+        "subhead": "Pe măsură ce audierile din Congres chestionează liderii din semiconductori, iar algoritmii invadează rețelele corporative, iluzia excepționalismului digital începe să se fisureze.",
+        "artCaption": "Planșa Editorială 10: O reprezentare geometrică minimalistă a unei plăci de silicon luminoase care se intersectează cu coloane instituționale austere.",
+        "paragraphs": [
+          "Arhitectura puterii globale moderne trece printr-un test de stres intens, în care mistica intangibilă a excepționalismului tehnologic se ciocnește de gravitatea inflexibilă a supravegherii geopolitice. Pe Capitol Hill, liderii industriei de semiconductori au fost puși sub lupa intensă a audierilor parlamentare, expunând vulnerabilitățile unor lanțuri de aprovizionare scăpate de sub control și liniile fragile de falie dintre ambiția comercială și securitatea națională. Acesta nu este doar un teatru corporativ; este decontul unei industrii care s-a extins mult mai repede decât cadrele sale etice și de reglementare.",
+          "În paralel, straturile subterane digitale și cele corporative se transformă sub picioarele noastre. De la detectarea de către Canada a unor atacuri cibernetice suspecte asistate de inteligență artificială, până la cercetările criptografice ale companiei Anthropic care au stârnit dezbateri aprinse privind securitatea datelor, realitatea operațională a IA devine profund intruzivă. Corporațiile se întrec în implementarea sistemelor agentice care navighează prin baze de date interne, introducând însă suprafețe uriașe de vulnerabilitate. Granița dintre asistența administrativă și vulnerabilitatea sistemică se dizolvă rapid.",
+          "Pentru cetățenii de rând, aceste ciocniri de la nivel înalt se traduc printr-o reconfigurare profundă a autonomiei digitale și a stabilității globale. Atunci când motoarele de căutare își modifică politicile de antrenament, guvernele își schimbă postura cibernetică, iar rutele comerciale internaționale se tensionează sub greutatea dezvoltărilor militare spațiale, efectele secundare ating fiecare gospodărie. Mandatul viitorului nostru imediat este clar: trebuie să cerem transparență și guvernanță robustă înainte ca complexitatea automatizată să facă supravegherea umană complet desuetă."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Tehnologie și Guvernanță",
+            "title": "Republicanii spun că Jensen Huang a fost evaziv la audieri și a dat dovadă de „orbire intenționată” în scandalul spionajului chinez",
+            "why": "Controlul parlamentar riguros asupra lanțurilor de aprovizionare influențează direct viitorul disponibilitate și costul geopolitic al tehnologiei de consum.",
+            "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Globală",
+            "title": "China a testat o nouă armă bazată în spațiu, afirmă Pentagonul",
+            "why": "Competiția tehnologică în ascensiune pe orbită amenință stabilitatea comunicațiilor prin satelit și a sistemelor de navigație pe care ne bazăm zilnic.",
+            "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Cibernetică",
+            "title": "Guvernul canadian a detectat un atac cibernetic suspect asistat de inteligență artificială",
+            "why": "Creșterea amenințărilor cibernetice automatizate subliniază fragilitatea serviciilor digitale publice și nevoia urgentă de apărare instituțională.",
+            "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Impact Umanitar",
+            "title": "Menținerea unei mașini în funcțiune în Fâșia Gaza a devenit o provocare extraordinară",
+            "why": "Conflictele prelungite generează penurii severe de resurse care obligă civilii să adopte inovații extreme de supraviețuire pentru mobilitate de bază.",
+            "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Mediu Înconjurător",
+            "title": "Cel mai adânc lac din lume trimite semnale climatice clare pe măsură ce se apropie Conferința ONU pentru Apă",
+            "why": "Schimbările ecologice accelerate din marile ecosisteme de apă dulce servesc drept avertismente timpurii esențiale pentru stabilitatea climatică globală.",
+            "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Căutare și Confidențialitate",
+            "title": "Google va permite utilizatorilor să renunțe la antrenarea IA fără a pierde istoricul căutărilor",
+            "takeaway": "Oferă utilizatorilor control esențial asupra datelor personale fără a sacrifica utilitatea de bază a serviciului.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+          },
+          {
+            "tag": "Hardware și Mărturii",
+            "title": "Citiți discursul introductiv al lui Jensen Huang în fața Congresului: „Am făcut greșeli grave”",
+            "takeaway": "Marchează un moment rar de recunoaștere publică din partea conducerii semiconductorilor privind riscurile geopolitice.",
+            "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+          },
+          {
+            "tag": "Tehnologie de Consum",
+            "title": "Muse Charm se lansează săptămâna aceasta și este pus în vânzare astăzi",
+            "takeaway": "Împinge agenții IA purtabili mai adânc în mainstream-ul consumatorilor prin dispozitive dedicate.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+          },
+          {
+            "tag": "Criptografie",
+            "title": "Descoperirea criptografică spectaculoasă a celor de la Anthropic este destul de sigură, de fapt",
+            "takeaway": "Clarifică progresele criptografice complexe care vor proteja viitoarele date împotriva amenințărilor cuantice.",
+            "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+          },
+          {
+            "tag": "IA pentru Întreprinderi",
+            "title": "Securizarea mediului corporativ prin detectare și răspuns bazate pe inteligență artificială",
+            "takeaway": "Evidențiază modul în care instrumentele de flux de lucru autonome necesită straturi noi de securitate corporativă.",
+            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><g transform=\"translate(100, 75)\"><path d=\"M50 50 L300 50 L300 300 L50 300 Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-opacity=\"0.4\"/><line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"300\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-dasharray=\"5,5\"/><line x1=\"200\" y1=\"50\" x2=\"200\" y2=\"300\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-dasharray=\"5,5\"/><circle cx=\"200\" cy=\"175\" r=\"40\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M350 150 L550 50 L550 300 Z\" fill=\"#fbbf24\" fill-opacity=\"0.1\" stroke=\"#fbbf24\" stroke-width=\"2\"/><rect x=\"450\" y=\"120\" width=\"60\" height=\"120\" fill=\"#dc2626\" fill-opacity=\"0.8\"/><line x1=\"350\" y1=\"200\" x2=\"550\" y2=\"200\" stroke=\"#141821\" stroke-width=\"4\"/></g></svg>"
     }
   }
 }
