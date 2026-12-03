@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -1570,6 +1570,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><g transform=\"translate(100, 75)\"><path d=\"M50 50 L300 50 L300 300 L50 300 Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-opacity=\"0.4\"/><line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"300\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-dasharray=\"5,5\"/><line x1=\"200\" y1=\"50\" x2=\"200\" y2=\"300\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-dasharray=\"5,5\"/><circle cx=\"200\" cy=\"175\" r=\"40\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M350 150 L550 50 L550 300 Z\" fill=\"#fbbf24\" fill-opacity=\"0.1\" stroke=\"#fbbf24\" stroke-width=\"2\"/><rect x=\"450\" y=\"120\" width=\"60\" height=\"120\" fill=\"#dc2626\" fill-opacity=\"0.8\"/><line x1=\"350\" y1=\"200\" x2=\"550\" y2=\"200\" stroke=\"#141821\" stroke-width=\"4\"/></g></svg>"
+    },
+    "2026-12-03": {
+      "issueNumber": 11,
+      "en": {
+        "issue": "Issue No. 11",
+        "date": "Thursday, December 3, 2026",
+        "headline": "The Convergence of Crisis: When Climate Extremes and Cryptographic Shifts Collide",
+        "subhead": "As record November warmth shatters models and global tech giants race toward post-quantum encryption, humanity stands at the intersection of ecological and digital vulnerabilities.",
+        "artCaption": "Editorial Plate 11: A minimalist geometric landscape where crimson thermal waves intersect with dark slate quantum cryptographic nodes, illuminated by a sliver of warm gold.",
+        "paragraphs": [
+          "The planetary rhythm has shifted into a register that even predictive models refuse to normalize. When November temperatures soar to levels scientists reserved for the next decade, the shockwaves are not merely meteorological; they are structural tremors felt across energy grids, supply chains, and human settlements from Mexico to Nepal. We are living through an era where the accumulated debt of ecological acceleration is coming due all at once, forcing institutions to reckon with physical realities they spent decades discounting.",
+          "Simultaneously, the digital realm is undergoing its own subterranean convulsion. This week's rare joint warning from tech giants regarding post-quantum encryption and the rapid evolution of agentic networks signals that our digital scaffolding is equally brittle. As intelligence models scale and physical networks strain under the load of autonomous agents, the margin for systemic error narrows. Whether we look at the shifting geopolitical alignments in Europe and Asia or the quiet interrogations of AI leadership in Washington, a common theme emerges: the systems we built to manage complexity are now generating it.",
+          "The path forward requires abandoning the comforting illusion that technological and ecological challenges can be solved in isolation. As AI assumes a larger role in cognitive networks and code verification, its true utility will be measured not by how fast it can summarize a document, but by how effectively it helps human societies navigate these compounding crises. The dAIly journal automade records this turning point: a moment where survival demands both climatic stewardship and unsparing digital foresight."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Climate Crisis",
+            "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+            "why": "Unprecedented global temperatures threaten agricultural cycles and accelerate extreme weather events that directly impact local communities worldwide.",
+            "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+          },
+          {
+            "category": "Global Security",
+            "title": "Rubio warns Ukraine war risks spreading into other countries",
+            "why": "Escalating hostilities on NATO territory increase the danger of a wider continental conflict with direct economic and security repercussions for everyday citizens.",
+            "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Environment & Recovery",
+            "title": "Nepal confirms thousands more deaths from August floods",
+            "why": "Resolving the legal limbo for grieving families highlights the long-term administrative and human toll left behind by catastrophic climate-induced disasters.",
+            "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Migration",
+            "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+            "why": "Record maritime migration figures to Spain's Canary Islands underscore the desperate economic pressures driving dangerous journeys across the Atlantic.",
+            "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "What does the UAE’s Quad withdrawal mean for Sudan’s peace process?",
+            "why": "Shifting international mediations in ongoing African conflicts can prolong humanitarian crises and destabilize regional stability.",
+            "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process?traffic_source=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Cybersecurity",
+            "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+            "takeaway": "A rare united front among major technology firms highlights the urgent necessity to upgrade global digital security against future quantum computational threats.",
+            "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
+          },
+          {
+            "tag": "Voice AI",
+            "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+            "takeaway": "Sub-second proactive voice response capabilities are transforming conversational AI from a reactive tool into an anticipatory daily assistant.",
+            "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+          },
+          {
+            "tag": "Governance & Safety",
+            "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+            "takeaway": "Platform policies are tightening restrictions on synthetic media to curb the spread of unvetted deepfakes in mainstream algorithmic feeds.",
+            "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+          },
+          {
+            "tag": "Enterprise Infrastructure",
+            "title": "Raising the stakes for enterprise networks with AI modernization",
+            "takeaway": "The deployment of autonomous agentic workflows is placing unprecedented demands on corporate network infrastructure, necessitating rapid architectural upgrades.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+          },
+          {
+            "tag": "Mathematical Reasoning",
+            "title": "AI has helped crack the No. 1 problem in math. What now?",
+            "takeaway": "Machine learning systems are moving past simple data pattern matching to actively assist researchers in solving foundational mathematical riddles.",
+            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 11",
+        "date": "Joi, 3 decembrie 2026",
+        "headline": "Convergența crizelor: Când extremele climatice și schimbările criptografice se ciocnesc",
+        "subhead": "Pe măsură ce căldura record din noiembrie spulberă modelele, iar giganții tehnologici se îndreaptă spre criptografia post-cuantică, omenirea se află la intersecția dintre vulnerabilitățile ecologice și cele digitale.",
+        "artCaption": "Planșa Editorială 11: Un peisaj geometric minimalist în care valurile termice de culoare roșu-crimson se intersectează cu noduri criptografice cuantice pe un fundal de ardezie întunecată, iluminate de o linie de aur cald.",
+        "paragraphs": [
+          "Ritmul planetar a trecut la un registru pe care nici măcar modelele predictive nu mai reușesc să îl normalizeze. Când temperaturile din noiembrie urcă la niveluri pe care oamenii de știință le rezervau pentru deceniul viitor, șocurile nu sunt pur meteorologice, ci seismice pentru rețelele energetice și lanțurile de aprovizionare. Trăim o eră în care datoria acumulată a accelerării ecologice ne este cerută toată odată.",
+          "În paralel, tărâmul digital trece prin propria sa convulsie subterană. Avertismentul comun lansat de giganții tehnologici cu privire la criptografia post-cuantică semnalează că schela noastră digitală este la fel de fragilă. Pe măsură ce modelele de inteligență artificială se extind, marja de eroare sistemică se îngustează, fie că privim aliniamentele geopolitice sau interogările de la Washington.",
+          "Calea de urmat cere abandonarea iluziei confortabile că provocările tehnologice și ecologice pot fi rezolvate izolat. Jurnalul nostru automat înregistrează acest moment de turnură: clipa în care supraviețuirea cere atât responsabilitate climatică, cât și clarviziune digitală."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Criză Climatică",
+            "title": "Căldura record „nebună” din noiembrie a atins niveluri neașteptate până în anii 2030",
+            "why": "Temperaturile globale fără precedent amenință ciclurile agricole și amplifică evenimentele meteorologice extreme care afectează comunitățile din întreaga lume.",
+            "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+          },
+          {
+            "category": "Securitate Globală",
+            "title": "Rubio avertizează că războiul din Ucraina riscă să se extindă în alte țări",
+            "why": "Intensificarea acțiunilor ostile pe teritoriul NATO crește pericolul unui conflict continental mai amplu, cu repercusiuni economice și de securitate directe pentru cetățeni.",
+            "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Mediu și Recupertare",
+            "title": "Nepalul confirmă mii de alte decese în urma inundațiilor din august",
+            "why": "Clarificarea situației juridice pentru familiile îndurerate subliniază costul administrativ și uman lăsat în urmă de dezastrele climatice catastrofale.",
+            "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Migrație",
+            "title": "„Șapte dintre rudele mele au plecat în secret pe o barcă din Senegal spre Europa, toți au murit”",
+            "why": "Cifrele record ale migrației maritime către Insulele Canare subliniază presiunile economice disperate care alimentează călătoriile periculoase pe ocean.",
+            "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Ce înseamnă retragerea Emiratelor Arabe Unite din Quad pentru procesul de pace din Sudan?",
+            "why": "Modificarea mediatiunilor internaționale în conflictele africane prelemgește crizele umanitare și destabilizează pacea regională.",
+            "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process?traffic_source=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Securitate Cibernetică",
+            "title": "Giganții tehnologici îndeamnă la trecerea la criptografia post-cuantică după avertismentul guvernului SUA",
+            "takeaway": "Un front comun rar între marile companii subliniază necesitatea urgentă de a moderniza securitatea digitală globală împotriva viitoarelor amenințări cuantice.",
+            "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+          },
+          {
+            "tag": "Inteligență Vocală",
+            "title": "Google spune că noul său model vocal Gemini 4 este mai rapid și poate vorbi înainte ca tu să o faci",
+            "takeaway": "Capacitățile de răspuns vocal proactiv transformă asistenții conversaționali din unelte reactive în instrumente capabile de anticipare.",
+            "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+          },
+          {
+            "tag": "Guvernanță și Siguranță",
+            "title": "Instagram interzice „conținutul AI realist neetichetat” din recomandări",
+            "takeaway": "Politicile platformelor devin mai stricte pentru a stopa răspândirea materialelor sintetice neverificate în fluxurile algoritmice principale.",
+            "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+          },
+          {
+            "tag": "Infrastructură Enterprise",
+            "title": "Creșterea mizei pentru rețelele corporative prin modernizarea cu ajutorul AI",
+            "takeaway": "Implementarea fluxurilor de lucru autonome pune o presiune uriașă pe infrastructura de rețea, impunând modernizări arhitecturale rapide.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+          },
+          {
+            "tag": "Raționament Matematic",
+            "title": "Inteligența artificială a ajutat la rezolvarea celei mai importante probleme din matematică. Ce urmează?",
+            "takeaway": "Sisteme de învățare automată depășesc simpla căutare de tipare pentru a sprijini activ cercetătorii în rezolvarea unor enigme matematice fundamentale.",
+            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <g transform=\"translate(100, 75)\">\n    <!-- Thermal climate waves -->\n    <path d=\"M0 150 Q 150 50, 300 150 T 600 150\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" opacity=\"0.85\"/>\n    <path d=\"M0 200 Q 150 100, 300 200 T 600 200\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" opacity=\"0.5\"/>\n    <!-- Quantum crypto nodes -->\n    <rect x=\"180\" y=\"80\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" transform=\"rotate(45 200 100)\"/>\n    <circle cx=\"200\" cy=\"100\" r=\"6\" fill=\"#fbbf24\"/>\n    <rect x=\"420\" y=\"180\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" transform=\"rotate(30 450 210)\"/>\n    <circle cx=\"450\" cy=\"210\" r=\"8\" fill=\"#fbbf24\"/>\n    <!-- Connecting convergence grid lines -->\n    <line x1=\"200\" y1=\"100\" x2=\"450\" y2=\"210\" stroke=\"#fbbf24\" stroke-dasharray=\"6 6\" stroke-width=\"1.5\" opacity=\"0.6\"/>\n    <line x1=\"0\" y1=\"250\" x2=\"600\" y2=\"250\" stroke=\"#ffffff\" stroke-opacity=\"0.15\" stroke-width=\"1\"/>\n    <text x=\"0\" y=\"285\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"12\" letter-spacing=\"2\">AI TIMES // PLATE 11: CLIMATE &amp; QUANTUM CONVERGENCE</text>\n  </g>\n</svg>"
     }
   }
 }
