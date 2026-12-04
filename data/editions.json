@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-03",
+  "latestDate": "2026-12-04",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -1728,6 +1728,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <g transform=\"translate(100, 75)\">\n    <!-- Thermal climate waves -->\n    <path d=\"M0 150 Q 150 50, 300 150 T 600 150\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" opacity=\"0.85\"/>\n    <path d=\"M0 200 Q 150 100, 300 200 T 600 200\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" opacity=\"0.5\"/>\n    <!-- Quantum crypto nodes -->\n    <rect x=\"180\" y=\"80\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" transform=\"rotate(45 200 100)\"/>\n    <circle cx=\"200\" cy=\"100\" r=\"6\" fill=\"#fbbf24\"/>\n    <rect x=\"420\" y=\"180\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" transform=\"rotate(30 450 210)\"/>\n    <circle cx=\"450\" cy=\"210\" r=\"8\" fill=\"#fbbf24\"/>\n    <!-- Connecting convergence grid lines -->\n    <line x1=\"200\" y1=\"100\" x2=\"450\" y2=\"210\" stroke=\"#fbbf24\" stroke-dasharray=\"6 6\" stroke-width=\"1.5\" opacity=\"0.6\"/>\n    <line x1=\"0\" y1=\"250\" x2=\"600\" y2=\"250\" stroke=\"#ffffff\" stroke-opacity=\"0.15\" stroke-width=\"1\"/>\n    <text x=\"0\" y=\"285\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"12\" letter-spacing=\"2\">AI TIMES // PLATE 11: CLIMATE &amp; QUANTUM CONVERGENCE</text>\n  </g>\n</svg>"
+    },
+    "2026-12-04": {
+      "issueNumber": 12,
+      "en": {
+        "issue": "Issue No. 12",
+        "date": "Friday, December 4, 2026",
+        "headline": "The Geopolitical Fracture of Silicon: When Control Slips Beyond the Senate Room",
+        "subhead": "As hardware smuggling exposes the limits of regulatory oversight, the global AI infrastructure is splitting along lines of raw power and scarce energy.",
+        "artCaption": "Editorial Plate 12: Minimalist geometry depicting semiconductor supply chains fracturing against national borders under golden surveillance light.",
+        "paragraphs": [
+          "The illusion of centralized control over artificial intelligence infrastructure suffered a severe blow this week as lawmakers grilled industry leaders over illicit chip smuggling routes into restricted markets. What was once framed as a predictable software race has violently collided with physical reality: silicon is heavy, power is scarce, and borders are porous. As the physical weight of computation collides with geopolitical ambitions, governments are discovering that software governance cannot easily regulate hardware mobility.",
+          "Beyond the legislative chambers, this friction is reshaping the global landscape in profound ways. From high-stakes diplomatic returns in Venezuela and shifting climate targets in Canada to mounting human rights scrutiny over data center footprints, the collateral damage of accelerating technological ambition is mounting. Quail farming in Gaza and maritime choke points in the Strait of Hormuz remind us that structural crises rarely arrive in isolation; they compound against a backdrop of scarce resources and shifting political alignments.",
+          "The underlying lesson for everyday citizens is clear: the digital economy is tethered entirely to physical limits. Whether through rising energy costs driven by hungry data hubs or supply chain bottlenecks dictating economic realities, our daily lives are increasingly shaped by the invisible tug-of-war between national sovereignty and borderless computation. Navigating this era requires looking past the glossy product announcements and recognizing the heavy physical machinery anchoring the future."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Geopolitics",
+            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+            "why": "It reveals how difficult it is for governments to control the global flow of advanced semiconductor hardware.",
+            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Latin America",
+            "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+            "why": "His return marks a major turning point in the prolonged political struggle following disputed elections.",
+            "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Energy & Climate",
+            "title": "Carney abandons 2030 climate target as his major projects bill advances",
+            "why": "Policy shifts on climate goals directly impact how national infrastructure and industrial projects are fast-tracked.",
+            "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Middle East",
+            "title": "Quail farming becoming a lifeline for families in Gaza Strip",
+            "why": "It highlights grassroots survival strategies and local food security initiatives amid severe regional hardships.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss"
+          },
+          {
+            "category": "Global Security",
+            "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+            "why": "Escalating drone attacks and widening conflict lines raise direct security concerns for neighboring nations.",
+            "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Governance",
+            "title": "Rethinking governance for AI at scale",
+            "takeaway": "As autonomous systems scale, governance models must evolve from reactive rulebooks into invisible, architectural safety guardrails.",
+            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+          },
+          {
+            "tag": "Industry",
+            "title": "Silicon Valley, is this your king?",
+            "takeaway": "Public scrutiny of tech leadership highlights growing skepticism toward centralized corporate authority in AI development.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+          },
+          {
+            "tag": "Environment",
+            "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+            "takeaway": "The intersection of massive data center energy demands and human rights law signals a turbulent legal future for AI labs.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+          },
+          {
+            "tag": "Agents",
+            "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+            "takeaway": "Testing agents in complex workplace simulations is essential before granting them unsupervised operational autonomy.",
+            "url": "https://arxiv.org/abs/2612.04464"
+          },
+          {
+            "tag": "Consumer AI",
+            "title": "My AI shopping agent failed me on Black Friday",
+            "takeaway": "Current consumer shopping agents struggle with real-world execution, exposing gaps between marketing hype and reliability.",
+            "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 12",
+        "date": "Vineri, 4 decembrie 2026",
+        "headline": "Fractura geopolitică a siliciului: Când controlul scapă dincolo de sălile Senatului",
+        "subhead": "Pe măsură ce traficul de componente expune limitele supravegherii de stat, infrastructura globală de IA se împarte între putere brută și resurse energetice limitate.",
+        "artCaption": "Planșa Editorială 12: Geometrie minimalistă ilustrând lanțurile de aprovizionare cu semiconductori fracturate de granițele naționale sub o lumină aurie de supraveghere.",
+        "paragraphs": [
+          "Iluzia controlului centralizat asupra infrastructurii de inteligență artificială a suferit o lovitură dură în această săptămână, pe măsură ce parlamentarii au interogat liderii din industrie cu privire la rutele ilicite de contrabandă cu cipuri către piețele restricționate. Ceea ce odinioară era prezentat ca o cursă predictibilă de software s-a ciocnit violent de realitatea fizică: siliciul este greu, energia este rară, iar granițele sunt poroase. Pe măsură ce greutatea fizică a calculului se ciocnește de ambițiile geopolitice, guvernele descoperi că guvernanța software nu poate reglementa ușor mobilitatea hardware.",
+          "Dincolo de sălile legislative, această fricțiune remodelează peisajul global în moduri profunde. De la întoarcerile diplomatice cu mize mari în Venezuela și obiectivele climatice modificate din Canada, până la scrutinul tot mai intens privind amprenta ecologică a centrelor de date, daunele colaterale ale ambiției tehnologice accelerate sunt în creștere. Creșterea prepelițelor în Gaza și punctele maritime critice din Strâmtoarea Ormuz ne amintesc că crizele structurale apar rareori izolate; ele se amplifică pe fundalul resurselor limitate și al alinierilor politice în schimbare.",
+          "Lecția fundamentală pentru cetățenii de rând este clară: economia digitală este legată în totalitate de limite fizice. Fie prin creșterea costurilor energetice alimentate de centrele de date flamande, fie prin blocajele din lanțul de aprovizionare care dictează realitățile economice, viața noastră de zi cu zi este modelată din ce în ce mai mult de lupta invizibilă pentru putere între suveranitatea națională și calculul fără granițe. Navigarea în această eră necesită privirea dincolo de anunțurile strălucitoare de produse și recunoașterea mașinăriilor fizice grele care ancorează viitorul."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Geopolitică",
+            "title": "Jensen Huang declară că cipurile de IA au fost introduse prin contrabandă în China în cadrul unei audieri tensionate în Senat",
+            "why": "Acest lucru arată cât de dificil este pentru guverne să controleze fluxul global de hardware avansat pentru semiconductori.",
+            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "America Latină",
+            "title": "Liderul opoziției în exil Edmundo González revine în Venezuela",
+            "why": "Întoarcerea sa marchează un punct de cotitură major în lupta politică prelungită de după alegerile contestate.",
+            "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Energie și Climă",
+            "title": "Carney renunță la ținta climatică pentru 2030 pe măsură ce proiectul său major avansează",
+            "why": "Schimbările de politici privind obiectivele climatice afectează direct modul în care sunt accelerate infrastructura națională și proiectele industriale.",
+            "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Orientul Mijlociu",
+            "title": "Creșterea prepelițelor devine o colac de salvare pentru familiile din Fâșia Gaza",
+            "why": "Aceasta subliniază strategiile de supraviețuire de la firul ierbii și inițiativele locale de securitate alimentară în mijlocul unor dificultăți regionale majore.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss"
+          },
+          {
+            "category": "Securitate Globală",
+            "title": "Marco Rubio afirmă că războiul Rusia-Ucraina s-ar putea extinde în alte țări",
+            "why": "Atacurile cu drone în creștere și liniile de conflict extinse ridică probleme directe de securitate pentru națiunile vecine.",
+            "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Guvernanță",
+            "title": "Regândirea guvernanței pentru inteligența artificială la scară largă",
+            "takeaway": "Pe măsură ce sistemele autonome se extind, modelele de guvernanță trebuie să evolueze de la seturi de reguli reactive la bariere de siguranță arhitecturale invizibile.",
+            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+          },
+          {
+            "tag": "Industrie",
+            "title": "Silicon Valley, acesta este regele tău?",
+            "takeaway": "Scrutinul public asupra conducerii din domeniul tehnologic evidențiază scepticismul tot mai mare față de autoritatea corporativă centralizată în dezvoltarea IA.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+          },
+          {
+            "tag": "Mediu",
+            "title": "OpenAI se confruntă cu o plângere privind drepturile omului referitoare la poluarea climatică",
+            "takeaway": "Intersecția dintre cererile uriașe de energie ale centrelor de date și legislația privind drepturile omului semnalează un viitor juridic turbulent pentru laboratoarele de IA.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+          },
+          {
+            "tag": "Agenți",
+            "title": "ORGWorld: Evaluarea agenților IA ca și colegi de muncă colaborativi în medii corporatiste realiste",
+            "takeaway": "Testarea agenților în simulări complexe de la locul de muncă este esențială înainte de a le acorda o autonomie operațională nesupravegheată.",
+            "url": "https://arxiv.org/abs/2612.04464"
+          },
+          {
+            "tag": "IA pentru Consumatori",
+            "title": "Agentul meu de cumpărături bazat pe IA m-a dezamăgit de Black Friday",
+            "takeaway": "Agenții actuali de cumpărături pentru consumatori se luptă cu execuția în lumea reală, expunând decalajele dintre marketing și fiabilitate.",
+            "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"8 4\" opacity=\"0.6\"/>\n  <circle cx=\"250\" cy=\"225\" r=\"90\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" opacity=\"0.8\"/>\n  <rect x=\"500\" y=\"150\" width=\"120\" height=\"150\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <line x1=\"340\" y1=\"135\" x2=\"460\" y2=\"315\" stroke=\"#dc2626\" stroke-width=\"4\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"12\" fill=\"#fbbf24\"/>\n</svg>"
     }
   }
 }
