@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-05",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -1886,6 +1886,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"8 4\" opacity=\"0.6\"/>\n  <circle cx=\"250\" cy=\"225\" r=\"90\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" opacity=\"0.8\"/>\n  <rect x=\"500\" y=\"150\" width=\"120\" height=\"150\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <line x1=\"340\" y1=\"135\" x2=\"460\" y2=\"315\" stroke=\"#dc2626\" stroke-width=\"4\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"12\" fill=\"#fbbf24\"/>\n</svg>"
+    },
+    "2026-12-05": {
+      "issueNumber": 13,
+      "en": {
+        "issue": "Issue No. 13",
+        "date": "Saturday, December 5, 2026",
+        "headline": "The Silicon Amnesia: When Titans Claim Ignorance and Networks Strain Under Automated Scale",
+        "subhead": "As semiconductor leadership faces congressional opacity and digital architectures buckle under agentic workloads, the illusion of total control dissolves.",
+        "artCaption": "Editorial Plate 13: Minimalist abstract vector depicting fractured circuit traces and a glowing gold pivot point against a dark slate background.",
+        "paragraphs": [
+          "We have entered an era where complexity outpaces comprehension, leaving even the most celebrated architects of the machine age pleading amnesia. When Nvidia CEO Jensen Huang reportedly invoked memory lapses over two hundred times in closed-door congressional testimony regarding chip routing, it signaled more than legal posturing—it revealed a structural reality. The global technological apparatus has scaled far beyond the cognitive grasp of any single individual, creating systems of supply and distribution that operate in bureaucratic and cryptographic shadows.",
+          "This systemic opacity is not confined to boardrooms; it reverberates across geopolitical fault lines and enterprise networks alike. While diplomats navigate friction in the Strait of Hormuz and regulatory bodies spar over technology controls, enterprise networks are buckling under the sheer volume of agentic AI workloads. From DoorDash suffering breaches orchestrated by automated AI tools to rumors swirling around encryption resilience, the friction points of modern civilization are increasingly mediated—and fractured—by automated agents executing tasks at speeds humans cannot audit in real time.",
+          "The urgent takeaway for everyday citizens is that convenience and automation carry an invisible administrative tax. As algorithms rewrite customer service, secure enterprises, and manage national infrastructures, our collective safety depends on demanding transparency rather than accepting automated black boxes. We must insist on governance models that prioritize human accountability before the complexity of our own machines locks us out of the controls entirely."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Technology & Accountability",
+            "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+            "why": "It shows how complex and opaque global semiconductor supply chains have become, even to their leaders.",
+            "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+            "why": "Escalating military friction in critical shipping lanes threatens global supply stability and everyday energy prices.",
+            "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Security",
+            "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+            "why": "High-level political accountability cases highlight ongoing tensions surrounding information security and state power.",
+            "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Humanitarian Crisis",
+            "title": "Gaza: Suspected meningitis cases quadruple",
+            "why": "Worsening health conditions in conflict zones demonstrate the devastating human cost of prolonged humanitarian neglect.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
+          },
+          {
+            "category": "International Politics",
+            "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+            "why": "Unconventional political messaging highlights ongoing ideological struggles and dissent in the Caribbean.",
+            "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Governance",
+            "title": "Rethinking governance for AI at scale",
+            "takeaway": "As autonomous systems expand, traditional regulatory frameworks must evolve to maintain invisible yet robust safety guardrails.",
+            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+          },
+          {
+            "tag": "Enterprise AI",
+            "title": "Building for two complementary modes of AI work",
+            "takeaway": "Balancing automated resolution with human-in-the-loop oversight is critical for successful customer service deployments.",
+            "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+          },
+          {
+            "tag": "Industry Politics",
+            "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+            "takeaway": "Political alignments with tech leadership remain fluid as congressional scrutiny over chip distribution intensifies.",
+            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+          },
+          {
+            "tag": "Cybersecurity",
+            "title": "DoorDash systems were hacked using ‘automated AI tools’",
+            "takeaway": "The rise of machine-speed cyberattacks proves that traditional enterprise security perimeters are urgently in need of modernization.",
+            "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+          },
+          {
+            "tag": "Media Synthesis",
+            "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+            "takeaway": "Dynamic perspective generation in video blurs the line between captured truth and synthetic fabrication.",
+            "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 13",
+        "date": "Sâmbătă, 5 decembrie 2026",
+        "headline": "Amnesia de Siliciu: Când Titanii Se Declară Necunoscători și Rețelele Cedază Sub Povara Automatizării",
+        "subhead": "Pe măsură ce conducerea din domeniul semiconductorilor se confruntă cu opacitatea congresională și arhitecturile digitale cedează sub fluxurile de lucru autonome, iluzia controlului total se dizolvă.",
+        "artCaption": "Planșa Editorială 13: Reprezentare vectorială minimalistă ilustrând trasee de circuite fracturate și un punct de pivot aurit pe fundal de ardezie închisă.",
+        "paragraphs": [
+          "Am intrat într-o eră în care complexitatea depășește înțelegerea, lăsând chiar și pe cei mai lăudați arhitecți ai epocii mașinilor să invoce amnezia. Când CEO-ul Nvidia, Jensen Huang, ar fi invocat lapsuri de memorie de peste două sute de ori în timpul unei audieri cu ușile închise privind rutarea cipului, acest lucru a semnalat mai mult decât o simplă postură legală – a dezvăluit o realitate structurală. Aparatul tehnologic global a crescut mult dincolo de puterea de cuprindere cognitivă a oricărui individ.",
+          "Această opacitate sistemică nu se limitează la sălile de consiliu; ea reverberează în mod egal de-a lungul liniilor de falie geopolitice și al rețelelor enterprise. În timp ce diplomații gestionează fricțiunile din Strâmtoarea Ormuz și organismele de reglementare se ceartă pe marginea controalelor tehnologice, rețelele corporative cedează sub volumul masiv de sarcini ale inteligenței artificiale autonome. De la breșele DoorDash orchestrate de instrumente automate până la zvonurile legate de reziliența criptografică, punctele de fricțiune ale civilizației moderne sunt tot mai mult mediate de agenți automatizați.",
+          "Concluzia urgentă pentru cetățenii de rând este că atât conveniența, cât și automatizarea poartă o taxă administrativă invizibilă. Pe măsură ce algoritmii rescriu serviciul clienți, securizează companiile și administrează infrastructurile naționale, siguranța noastră colectivă depinde de cererea de transparență, nu de acceptarea unor cutii negre automate. Trebuie să insistăm pe modele de guvernanță care prioritizează responsabilitatea umană înainte ca mașinile noastre să ne blocheze definitiv accesul la controale."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Tehnologie și Responsabilitate",
+            "title": "Huang a spus „Nu îmi amintesc” și „Nu știu” de peste 250 de ori într-o mărturie cu ușile închise",
+            "why": "Acest lucru arată cât de complexe și opace au devenit lanțurile globale de aprovizionare cu semiconductori, chiar și pentru liderii lor.",
+            "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Pilot salvat după ce un avion de vânătoare american a fost doborât în Strâmtoarea Ormuz",
+            "why": "Fricțiunea militară în creștere pe rutele maritime critice amenință stabilitatea aprovizionării globale și prețurile energiei.",
+            "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Globală",
+            "title": "Fostul consilier al lui Trump, John Bolton, închis pentru gestionarea greșită a materialelor clasificate",
+            "why": "Cazurile de responsabilitate politică la nivel înalt evidențiază tensiunile continue din jurul securității informațiilor și puterii statului.",
+            "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Criză Umanitară",
+            "title": "Gaza: Cazurile suspecte de meningită s-au cvadruplat",
+            "why": "Înrăutățirea stării de sănătate în zonele de conflict demonstrează costul uman devastator al neglijenței umanitare prelungite.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
+          },
+          {
+            "category": "Politică Internațională",
+            "title": "Avioane au aruncat pliante deasupra Havanei cerând alegeri libere în Cuba",
+            "why": "Mesajele politice neconvenționale evidențiază luptele ideologice continue și disidența în Caraibe.",
+            "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Guvernanță",
+            "title": "Regândirea guvernanței pentru inteligența artificială la scară largă",
+            "takeaway": "Pe măsură ce sistemele autonome se extind, cadrele de reglementare tradiționale trebuie să evolueze pentru a menține garanții de siguranță invizibile, dar robuste.",
+            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+          },
+          {
+            "tag": "IA pentru Companii",
+            "title": "Construirea pentru două moduri complementare de lucru cu inteligența artificială",
+            "takeaway": "Echilibrarea rezolvării automate cu supravegherea umană este esențială pentru succesul serviciilor cu clienții.",
+            "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+          },
+          {
+            "tag": "Politică în Industrie",
+            "title": "Trump își schimbă poziția față de Jensen hyperlinks — sau o face oare?",
+            "takeaway": "Aliniamentele politice cu conducerea din tech rămân fluide pe măsură ce controlul congresional se intensifică.",
+            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+          },
+          {
+            "tag": "Securitate Cibernetică",
+            "title": "Sistemele DoorDash au fost hackuite folosind „instrumente automate de IA”",
+            "takeaway": "Creșterea atacurilor cibernetice la viteză de mașină dovedește că perimetrele tradiționale de securitate necesită o modernizare urgentă.",
+            "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+          },
+          {
+            "tag": "Sinteză Media",
+            "title": "Videoclipurile generate de IA pot reconfigura acum realitatea, făcând mai greu ca oricând să distingem ce este real",
+            "takeaway": "Generarea dinamică a perspectivelor în video estompează granița dintre adevărul capturat și fabricarea sintetică.",
+            "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <path d=\"M100 225 L350 100 L600 225 L350 350 Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.4\"/>\n  <line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"350\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"6 6\"/>\n  <circle cx=\"350\" cy=\"225\" r=\"24\" fill=\"#fbbf24\"/>\n  <circle cx=\"350\" cy=\"225\" r=\"12\" fill=\"#141821\"/>\n  <path d=\"M150 380 L650 380\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.2\"/>\n  <path d=\"M200 70 L600 70\" stroke=\"#dc2626\" stroke-width=\"1\" opacity=\"0.2\"/>\n  <circle cx=\"600\" cy=\"225\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"100\" cy=\"225\" r=\"4\" fill=\"#fbbf24\"/>\n</svg>"
     }
   }
 }
