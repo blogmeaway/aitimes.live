@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-05",
+  "latestDate": "2026-12-06",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -2044,6 +2044,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <path d=\"M100 225 L350 100 L600 225 L350 350 Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.4\"/>\n  <line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"350\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"6 6\"/>\n  <circle cx=\"350\" cy=\"225\" r=\"24\" fill=\"#fbbf24\"/>\n  <circle cx=\"350\" cy=\"225\" r=\"12\" fill=\"#141821\"/>\n  <path d=\"M150 380 L650 380\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.2\"/>\n  <path d=\"M200 70 L600 70\" stroke=\"#dc2626\" stroke-width=\"1\" opacity=\"0.2\"/>\n  <circle cx=\"600\" cy=\"225\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"100\" cy=\"225\" r=\"4\" fill=\"#fbbf24\"/>\n</svg>"
+    },
+    "2026-12-06": {
+      "issueNumber": 14,
+      "en": {
+        "issue": "Issue No. 14",
+        "date": "Sunday, December 6, 2026",
+        "headline": "The Architectural Fault Lines of a Digitally Mediated Century",
+        "subhead": "As global infrastructure strains under the weight of automated systems, geopolitical conflict, and cryptographic vulnerabilities, humanity faces a profound reckoning regarding systemic scale and control.",
+        "artCaption": "Editorial Plate 14: Geometric golden nodes fracture across a dark slate digital grid, intercepted by crimson pathways representing cryptographic and infrastructure strain.",
+        "paragraphs": [
+          "This week’s global dispatches reveal a world grappling with the friction points where ancient human strife collides with hyper-accelerated digital acceleration. From infrastructural attacks in Pakistan and volatile political convulsions in Venezuela and Cuba to the chilling realization that foundational internet cryptography harbors inherent structural weaknesses, the overarching theme is one of systemic fragility. We are building networks, institutions, and cognitive tools at a pace that vastly outstrips our capacity to secure or govern them safely.",
+          "Consider the convergence of automated cyberattacks hitting mainstream delivery networks like DoorDash and joint warnings from frontier AI labs regarding baseline internet security flaws. These are not isolated digital anomalies; they are symptoms of an interconnected architecture where efficiency has consistently outranked resilience. Simultaneously, human institutions strain under extreme pressure—whether it is the UN food agency seeking billions to avert agricultural collapse under climate strain or the complex societal debates surrounding creator economies, artificial intelligence verification, and state-level accountability.",
+          "As we navigate this turbulent transition, the imperative for society is clear: we must pivot from raw expansion to architectural hardening. Whether examining the governance of enterprise AI agents or the diplomatic frameworks managing global conflict, our survival depends on designing systems that prioritize transparent human agency, verifiable safety, and institutional restraint before structural collapse forces our hand."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Global Conflict",
+            "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+            "why": "Attacks on critical international mining projects threaten regional stability and disrupt global supply chains.",
+            "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Civil Unrest",
+            "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+            "why": "Escalating political violence in Venezuela deepens humanitarian concerns and obstructs democratic transitions.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss"
+          },
+          {
+            "category": "Climate Crisis",
+            "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+            "why": "Intensifying weather extremes displace local populations and threaten food security across vulnerable regions.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss"
+          },
+          {
+            "category": "Culture & Tech",
+            "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+            "why": "The rise of flawed AI detection tools threatens literary integrity and introduces new forms of systemic bias.",
+            "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+          },
+          {
+            "category": "Global Relief",
+            "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+            "why": "Funding shortfalls for sustainable agricultural initiatives risk plunging millions deeper into chronic food insecurity.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Infrastructure",
+            "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+            "takeaway": "Disclosing fundamental flaws in web encryption highlights urgent risks at the foundation of global digital security.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          },
+          {
+            "tag": "Cybersecurity",
+            "title": "DoorDash systems were hacked using ‘automated AI tools’",
+            "takeaway": "The deployment of autonomous software agents by malicious actors marks a dangerous escalation in enterprise cyber threats.",
+            "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+          },
+          {
+            "tag": "Policy & Geopolitics",
+            "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+            "takeaway": "High-profile political scrutiny over semiconductor leadership exposes the deep entanglement between national security and compute power.",
+            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+          },
+          {
+            "tag": "Enterprise AI",
+            "title": "Raising the stakes for enterprise networks with AI modernization",
+            "takeaway": "Agentic artificial intelligence workloads are pushing corporate digital networks to their absolute operational limits.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+          },
+          {
+            "tag": "Society & Arts",
+            "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+            "takeaway": "Cultural institutions face intense community friction when collaborating with defense-aligned technology contractors.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 14",
+        "date": "Duminică, 6 decembrie 2026",
+        "headline": "Fisurile Arhitecturale ale unui Secol Mediat Digital",
+        "subhead": "Pe măsură ce infrastructura globală cedează sub greutatea sistemelor automate, a conflictelor geopolitice și a vulnerabilităților criptografice, umanitatea se confruntă cu o profundă reflecție asupra scalei sistemice.",
+        "artCaption": "Planșa Editorială 14: Noduri aurii geometrice se fracturează pe o grilă digitală întunecată, intersectate de căi stacojii care simbolizează tensiunea criptografică și infrastructurală.",
+        "paragraphs": [
+          "Dispeceratele globale ale acestei săptămâni dezvăluie o lume care se confruntă cu punctele de fricțiune unde vechile conflicte umane se ciocnesc cu accelerarea digitală hiper-rapidă. De la atacurile infrastructurale din Pakistan și convulsiile politice din Venezuela și Cuba, până la conștientizarea alarmantă că criptografia de bază a internetului ascunde vulnerabilități structurale, tema principală este fragilitatea sistemică. Construim rețele, instituții și instrumente cognitive într-un ritm care depășește cu mult capacitatea noastră de a le securiza sau guverna în siguranță.",
+          "Luați în considerare convergența atacurilor cibernetice automate care lovesc rețelele de livrare precum DoorDash și avertismentele comune lansate de laboratoarele de inteligență artificială cu privire la defectele de securitate ale internetului. Acestea nu sunt anomalii digitale izolate, ci simptome ale unei arhitecturi interconectate unde eficiența a depășit constant reziliența. Simultan, instituțiile umane sunt supuse unor presiuni extreme, fie că este vorba despre agenția ONU pentru alimentație care solicită miliarde pentru a preveni colapsul agricol, sau despre dezbaterile societale complexe legate de economia creatorilor, verificarea prin inteligență artificială și responsabilitatea statului.",
+          "Pe măsură ce navigăm prin această tranziție turbulentă, imperativul societății este clar: trebuie să trecem de la simpla expansiune la consolidarea arhitecturală. Fie că analizăm guvernanța agenților de IA la nivel de întreprindere sau cadrele diplomatice care gestionează conflictele globale, supraviețuirea noastră depinde de proiectarea unor sisteme care prioritizează agenția umană transparentă, siguranța verificabilă și reținerea instituțională înainte ca prăbușirea structurală să ne impună direcția."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Conflict Global",
+            "title": "Trei străini printre cei opt morți într-un atac militant asupra unei mine din Pakistan",
+            "why": "Atacurile asupra proiectelor miniere internaționale critice amenință stabilitatea regională și perturbă lanțurile de aprovizionare globale.",
+            "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Tulburări Civile",
+            "title": "Susținătorii lui Maduro au atacat convoiul lui Machado în drum spre un altar din Venezuela",
+            "why": "Violența politică în escaladare din Venezuela adâncește îngrijorările umanitare și blochează tranzițiile democratice.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss"
+          },
+          {
+            "category": "Criza Climatică",
+            "title": "Ploile abundente declanșează Inundații și alunecări de teren în Ecuador pe măsură ce fenomenul El Nino se intensifică",
+            "why": "Extremele meteorologice în intensificare dislocă populațiile locale și amenință securitatea alimentară în regiunile vulnerabile.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss"
+          },
+          {
+            "category": "Cultură și Tehnologie",
+            "title": "Un scriitor zimbabwian a câștigat un premiu literar prestigios, apoi au apărut acuzațiile de utilizare a IA",
+            "why": "Ascensiunea instrumentelor defectuoase de detectare a IA amenință integritatea literară și introduce noi forme de prejudecată sistemică.",
+            "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+          },
+          {
+            "category": "Ajutor Global",
+            "title": "„Ne lipsește anvergura”: Agenția ONU pentru alimentație solicită aproape 3 miliarde de dolari pentru a ajuta 80 de milioane de oameni să-și producă propria hrană",
+            "why": "Deficitul de finanțare pentru inițiativele agricole sustenabile riscă să arunce milioane de oameni într-o criză cronică de nesiguranță alimentară.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Infrastructură",
+            "title": "OpenAI și Anthropic au descoperit „vulnerabilități” în criptografia internetului",
+            "takeaway": "Dezvăluirea unor defecte fundamentale în criptarea web subliniază riscurile urgente de la baza securității digitale globale.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          },
+          {
+            "tag": "Securitate Cibernetică",
+            "title": "Sistemele DoorDash au fost piratate folosind „instrumente automate de inteligență artificială”",
+            "takeaway": "Utilizarea agenților software autonomi de către actori rău intenționați marchează o escaladare periculoasă a amenințărilor cibernetice corporative.",
+            "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+          },
+          {
+            "tag": "Politică și Geopolitică",
+            "title": "Trump se răzgândește în privința lui Jensen Huang — sau nu?",
+            "takeaway": "Scrutinul politic de nivel înalt asupra conducerii din domeniul semiconductorilor expune legătura profundă dintre securitatea națională și puterea de calcul.",
+            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+          },
+          {
+            "tag": "IA Enterprise",
+            "title": "Creșterea mizelor pentru rețelele corporative prin modernizarea cu inteligență artificială",
+            "takeaway": "Sarcinile de lucru bazate pe agenți de inteligență artificială împing rețelele digitale corporative la limitele lor operaționale absolute.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+          },
+          {
+            "tag": "Societate și Arte",
+            "title": "Un spațiu de artă din Brooklyn se confruntă cu reacții adverse după ce a găzduit petrecerea de sărbători Palantir",
+            "takeaway": "Instituțiile culturale se confruntă cu o puternică rezistență comunitară atunci când colaborează cu antreprenori de tehnologie din sectorul apărării.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <g opacity=\"0.15\" stroke=\"#fbbf24\" stroke-width=\"1\">\n    <line x1=\"0\" y1=\"75\" x2=\"800\" y2=\"75\" />\n    <line x1=\"0\" y1=\"150\" x2=\"800\" y2=\"150\" />\n    <line x1=\"0\" y1=\"225\" x2=\"800\" y2=\"225\" />\n    <line x1=\"0\" y1=\"300\" x2=\"800\" y2=\"300\" />\n    <line x1=\"0\" y1=\"375\" x2=\"800\" y2=\"375\" />\n    <line x1=\"133\" y1=\"0\" x2=\"133\" y2=\"450\" />\n    <line x1=\"266\" y1=\"0\" x2=\"266\" y2=\"450\" />\n    <line x1=\"400\" y1=\"0\" x2=\"400\" y2=\"450\" />\n    <line x1=\"533\" y1=\"0\" x2=\"533\" y2=\"450\" />\n    <line x1=\"666\" y1=\"0\" x2=\"666\" y2=\"450\" />\n  </g>\n  <g fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\">\n    <circle cx=\"400\" cy=\"225\" r=\"120\" opacity=\"0.4\" />\n    <circle cx=\"400\" cy=\"225\" r=\"180\" opacity=\"0.2\" />\n    <path d=\"M220 225 L340 225 L400 135 L460 315 L580 225\" stroke-width=\"3\" />\n  </g>\n  <path d=\"M100 350 L300 180 L500 280 L700 120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" opacity=\"0.8\" />\n  <circle cx=\"300\" cy=\"180\" r=\"6\" fill=\"#dc2626\" />\n  <circle cx=\"500\" cy=\"280\" r=\"6\" fill=\"#dc2626\" />\n  <circle cx=\"400\" cy=\"135\" r=\"6\" fill=\"#fbbf24\" />\n  <circle cx=\"460\" cy=\"315\" r=\"6\" fill=\"#fbbf24\" />\n  <text x=\"50\" y=\"400\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"12\" letter-spacing=\"2\">AI TIMES // PLATE 14.0 — SYSTEMIC FAULT LINES</text>\n</svg>"
     }
   }
 }
