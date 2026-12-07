@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-06",
+  "latestDate": "2026-12-07",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -2202,6 +2202,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <g opacity=\"0.15\" stroke=\"#fbbf24\" stroke-width=\"1\">\n    <line x1=\"0\" y1=\"75\" x2=\"800\" y2=\"75\" />\n    <line x1=\"0\" y1=\"150\" x2=\"800\" y2=\"150\" />\n    <line x1=\"0\" y1=\"225\" x2=\"800\" y2=\"225\" />\n    <line x1=\"0\" y1=\"300\" x2=\"800\" y2=\"300\" />\n    <line x1=\"0\" y1=\"375\" x2=\"800\" y2=\"375\" />\n    <line x1=\"133\" y1=\"0\" x2=\"133\" y2=\"450\" />\n    <line x1=\"266\" y1=\"0\" x2=\"266\" y2=\"450\" />\n    <line x1=\"400\" y1=\"0\" x2=\"400\" y2=\"450\" />\n    <line x1=\"533\" y1=\"0\" x2=\"533\" y2=\"450\" />\n    <line x1=\"666\" y1=\"0\" x2=\"666\" y2=\"450\" />\n  </g>\n  <g fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\">\n    <circle cx=\"400\" cy=\"225\" r=\"120\" opacity=\"0.4\" />\n    <circle cx=\"400\" cy=\"225\" r=\"180\" opacity=\"0.2\" />\n    <path d=\"M220 225 L340 225 L400 135 L460 315 L580 225\" stroke-width=\"3\" />\n  </g>\n  <path d=\"M100 350 L300 180 L500 280 L700 120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" opacity=\"0.8\" />\n  <circle cx=\"300\" cy=\"180\" r=\"6\" fill=\"#dc2626\" />\n  <circle cx=\"500\" cy=\"280\" r=\"6\" fill=\"#dc2626\" />\n  <circle cx=\"400\" cy=\"135\" r=\"6\" fill=\"#fbbf24\" />\n  <circle cx=\"460\" cy=\"315\" r=\"6\" fill=\"#fbbf24\" />\n  <text x=\"50\" y=\"400\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"12\" letter-spacing=\"2\">AI TIMES // PLATE 14.0 — SYSTEMIC FAULT LINES</text>\n</svg>"
+    },
+    "2026-12-07": {
+      "issueNumber": 15,
+      "en": {
+        "issue": "Issue No. 15",
+        "date": "Monday, December 7, 2026",
+        "headline": "The Architectural Fracture of Digital Trust",
+        "subhead": "As frontier AI labs expose foundational cryptographic vulnerabilities and global networks strain under autonomous agent traffic, the architecture of digital safety faces its moment of truth.",
+        "artCaption": "Editorial Plate 15: A minimalist geometric representation of a fractured cryptographic lattice dissolving under systemic digital load, rendered in dark slate, warm gold, and crimson.",
+        "paragraphs": [
+          "The infrastructure of the modern internet was never designed to withstand an intelligent ecosystem that can actively interrogate its own foundations. When major artificial intelligence laboratories recently identified systemic weaknesses deeply embedded in internet cryptography, they did more than flag a software bug; they revealed that the mathematical bedrock of digital security carries latent fractures. These vulnerabilities are not superficial misconfigurations that can be patched with a routine update; they are baked into the very equations that secure global financial transactions, state communications, and private data streams.",
+          "This digital vulnerability arrives precisely as network architectures buckle under a profound paradigm shift: the transition from passive data retrieval to autonomous agentic work. From financial systems moving to 23-hour trading loops in Asia to enterprises deploying AI agents that autonomously query enterprise tools and parse internal records, the volume and complexity of non-human traffic have overwhelmed traditional network designs. Meanwhile, geopolitical instability compounds this digital friction—ranging from friendly-fire aerospace incidents near the Strait of Hormuz to shifting political coalitions in the Middle East and ongoing conflicts derailing public health responses in Central Africa.",
+          "The collision of cryptographic fragility and autonomous agent scaling signals a definitive end to the era of invisible digital infrastructure. As platforms grapple with the consequences of synthetic content and foundational security flaws, society must recognize that digital resilience is no longer an invisible background utility. It is the primary theatre of modern stability, requiring a fundamental redesign of how we secure networks before automated autonomy outpaces human oversight."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Global Politics",
+            "title": "Eisenkot says he is ready to form Israeli government",
+            "why": "A new political coalition in Israel could dramatically reshape regional stability and ongoing diplomatic efforts in the Middle East.",
+            "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "International Security",
+            "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+            "why": "Accidental military escalations in critical global shipping lanes heighten the risk of unintended broader conflict.",
+            "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Markets",
+            "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+            "why": "Extended trading hours alter financial rhythms, increasing market exposure and reliance on automated execution systems for everyday investors.",
+            "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Public Health",
+            "title": "Deadly fighting derails Ebola response in DR Congo",
+            "why": "Armed violence disrupting critical disease containment efforts directly threatens vulnerable populations and risks broader regional health crises.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "'They hate you,' Zelensky warns UK about Russia",
+            "why": "Escalating hybrid threats targeting financial markets impact international economic stability and cybersecurity postures worldwide.",
+            "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Cybersecurity",
+            "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+            "takeaway": "Uncovering foundational math flaws in internet security forces an urgent global race to redesign encryption before autonomous systems exploit them.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          },
+          {
+            "tag": "Ecosystems",
+            "title": "Apple could build an App Store for AI agents",
+            "takeaway": "Creating specialized distribution channels for agentic software marks the transition of AI from chat assistants to modular operating system utilities.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+          },
+          {
+            "tag": "Media Economics",
+            "title": "YouTube is demonetizing AI music",
+            "takeaway": "Platform-level demonetization establishes critical economic boundaries between human creative labor and procedural synthetic generation.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+          },
+          {
+            "tag": "Enterprise Infrastructure",
+            "title": "Raising the stakes for enterprise networks with AI modernization",
+            "takeaway": "Autonomous agent workflows generate unprecedented traffic loads that are actively forcing corporations to rebuild their core digital infrastructure.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+          },
+          {
+            "tag": "Research Agents",
+            "title": "OwnPI: Your Own Principal Investigator",
+            "takeaway": "The deployment of autonomous scientific research agents signals a major leap toward AI systems managing sustained, multi-step experimental workflows.",
+            "url": "https://arxiv.org/abs/2612.06341"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 15",
+        "date": "Luni, 7 decembrie 2026",
+        "headline": "Fractura Arhitecturală a Încrederii Digitale",
+        "subhead": "Pe măsură ce laboratoarele de inteligență artificială expun vulnerabilități criptografice fundamentale și rețelele globale cedează sub traficul agenților autonomi, arhitectura securității digitale își înfruntă momentul adevărului.",
+        "artCaption": "Planșa Editorială 15: O reprezentare geometrică minimalistă a unei rețele criptografice fracturate care se dizolvă sub presiunea digitală sistemică, redată în nuanțe de gri-ardezie, aur cald și roșu-crimson.",
+        "paragraphs": [
+          "Infrastructura internetului modern nu a fost niciodată concepută pentru a rezista unui ecosistem inteligent capabil să își interogheze activ propriile baze. Atunci când principalele laboratoare de inteligență artificială au identificat recent slăbiciuni sistemice adânc înrădăcinate în criptografia internetului, ele au făcut mai mult decât să semnaleze o eroare de software; au arătat că fundamentul matematic al securității digitale poartă fracturi latente. Aceste vulnerabilități nu sunt simple probleme superficiale care pot fi remediate printr-o actualizare de rutină, ci sunt încorporate în ecuațiile care protejează tranzacțiile financiare globale, comunicațiile statelor și fluxurile de date private.",
+          "Această vulnerabilitate digitală apare exact în momentul în care arhitecturile de rețea se confruntă cu o schimbare profundă de paradigmă: tranziția de la regăsirea pasivă a datelor la munca agentică autonomă. De la sistemele financiare care trec la tranzacționare aproape continuă în Asia până la întreprinderile care implementează agenți AI capabili să interroge autonom instrumente corporative, volumul și complexitatea traficului non-uman au copleșit designul tradițional al rețelelor. Între timp, instabilitatea geopolitică amplifică această fricțiune digitală — de la incidente militare de foc prietenesc în Strâmtoarea Ormuz până la schimbări de coaliții politice în Orientul Mijlociu și conflicte continue care periclitează răspunsurile la crizele sanitare în Africa Centrală.",
+          "Coliziunea dintre fragilitatea criptografică și scalarea agenților autonomi marchează sfârșitul definitiv al erei infrastructurii digitale invizibile. Pe măsură ce platformele gestionează consecințele conținutului sintetic și ale erorilor fundamentale de securitate, societatea trebuie să recunoască faptul că reziliența digitală nu mai este o utilitate tăcută de fundal, ci teatrul principal al stabilității moderne, care necesită o regândire radicală a modului în care securizăm rețelele înainte ca autonomia automatizată să depășească supravegherea umană."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Politică Globală",
+            "title": "Eisenkot declară că este pregătit să formeze guvernul israelian",
+            "why": "O nouă coaliție politică în Israel ar putea remonta dramatic stabilitatea regională și eforturile diplomatice în curs din Orientul Mijlociu.",
+            "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Internațională",
+            "title": "Avionul de vânătoare doborât lângă Ormuz a fost un incident de „foc prietenesc”, afirmă armata SUA",
+            "why": "Escaladările militare accidentale în rutele maritime critice globale sporesc riscul unui conflict extins neintenționat.",
+            "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Piețe Globale",
+            "title": "Noile sesiuni de tranzacționare de 23 de ore pe Wall Street au debutat în Asia",
+            "why": "Extinderea orelor de tranzacționare modifică ritmurile financiare, crescând expunerea pieței și dependența de sisteme de execuție automată pentru investitorii de rând.",
+            "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Sănătate Publică",
+            "title": "Luptele sângeroase blochează răspunsul la Ebola în R.D. Congo",
+            "why": "Violențele armate care perturbă eforturile critice de contenție a bolilor amenință direct populațiile vulnerabile și riscă declanșarea unei crize sanitare regionale majore.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "„Vă urăsc”, avertizează Zelenski Marea Britanie cu privire la Rusia",
+            "why": "Amenințările hibride în creștere care vizează piețele financiare afectează stabilitatea economică internațională și posturile de securitate cibernetică din întreaga lume.",
+            "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Securitate Cibernetică",
+            "title": "OpenAI și Anthropic au descoperit „vulnerabilități” în criptografia internetului",
+            "takeaway": "Descoperirea unor defecte matematice fundamentale în securitatea internetului impune o cursă globală urgentă pentru regândirea criptării înainte ca sistemele autonome să le exploateze.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          },
+          {
+            "tag": "Ecosisteme",
+            "title": "Apple ar putea construi un App Store dedicat agenților AI",
+            "takeaway": "Crearea unor canale de distribuție specializate pentru software-ul bazat pe agenți marchează tranziția inteligenței artificiale de la simpli roboți de chat la utilități modulare de sistem de operare.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+          },
+          {
+            "tag": "Economia Media",
+            "title": "YouTube demonetizează muzica generată de AI",
+            "takeaway": "Demonetizarea la nivel de platformă stabilește granițe economice esențiale între munca creativă umană și generația sintetică procedurală.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+          },
+          {
+            "tag": "Infrastructură Enterprise",
+            "title": "Creșterea mizelor pentru rețelele corporative prin modernizarea cu inteligență artificială",
+            "takeaway": "Fluxurile de lucru ale agenților autonomi generează volume de trafic fără precedent care forțează activ companiile să își reconstruiască infrastructura digitală de bază.",
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+          },
+          {
+            "tag": "Agenți de Cercetare",
+            "title": "OwnPI: Propriul tău Cercetător Principal",
+            "takeaway": "Implementarea agenților de cercetare științifică autonomi semnalează un salt major către sisteme AI capabile să gestioneze fluxuri de lucru experimentale susținute și multi-etapice.",
+            "url": "https://arxiv.org/abs/2612.06341"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><g transform=\"translate(400,225)\"><circle r=\"160\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.4\"/><circle r=\"120\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.7\"/><circle r=\"80\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\" /><line x1=\"-180\" y1=\"0\" x2=\"180\" y2=\"0\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.5\"/><line x1=\"0\" y1=\"-180\" x2=\"0\" y2=\"180\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.5\"/><polygon points=\"0,-120 104,60 -104,60\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" transform=\"rotate(35)\"/><polygon points=\"0,120 -104,-60 104,-60\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.5\" transform=\"rotate(15)\"/><circle cx=\"0\" cy=\"0\" r=\"8\" fill=\"#dc2626\"/><circle cx=\"120\" cy=\"-40\" r=\"4\" fill=\"#fbbf24\"/><circle cx=\"-100\" cy=\"80\" r=\"5\" fill=\"#fbbf24\"/></g></svg>"
     }
   }
 }
