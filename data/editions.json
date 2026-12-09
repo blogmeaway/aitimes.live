@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-08",
+  "latestDate": "2026-12-09",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -2518,6 +2518,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"10 5\" opacity=\"0.6\"/>\n  <line x1=\"250\" y1=\"80\" x2=\"250\" y2=\"370\" stroke=\"#dc2626\" stroke-width=\"3\" opacity=\"0.5\"/>\n  <line x1=\"550\" y1=\"80\" x2=\"550\" y2=\"370\" stroke=\"#dc2626\" stroke-width=\"3\" opacity=\"0.5\"/>\n  <circle cx=\"250\" cy=\"225\" r=\"45\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"4\"/>\n  <circle cx=\"550\" cy=\"225\" r=\"45\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"4\"/>\n  <polygon points=\"400,120 440,225 400,330 360,225\" fill=\"#fbbf24\" opacity=\"0.15\"/>\n  <polygon points=\"400,150 425,225 400,300 375,225\" fill=\"#dc2626\" opacity=\"0.25\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"12\" fill=\"#fbbf24\"/>\n  <text x=\"400\" y=\"410\" font-family=\"monospace\" font-size=\"12\" fill=\"#fbbf24\" text-anchor=\"middle\" letter-spacing=\"4\">AI TIMES — ISSUE 16</text>\n</svg>"
+    },
+    "2026-12-09": {
+      "issueNumber": 17,
+      "en": {
+        "issue": "Issue No. 17",
+        "date": "Wednesday, December 9, 2026",
+        "headline": "The Great Threshold: When Industry Leaders Admit the Steering Wheel Has Slipped",
+        "subhead": "As Microsoft warns that humanity faces a critical safety deficit, the race for artificial intelligence confronts its ultimate governance crisis.",
+        "artCaption": "Editorial Plate 17: A minimalist geometric representation of a glowing control lattice fracturing under overwhelming velocity, framed in dark slate and warm gold.",
+        "paragraphs": [
+          "For years, the discourse surrounding artificial intelligence was dominated by projections of incremental capability and utopian promises. Today, however, the narrative has pivoted sharply toward the architecture of containment. Warnings from high-ranking technology executives that humanity is losing collective control over advanced systems signal a fundamental departure from techno-optimism into a sobering recognition of systemic vulnerability. When the builders themselves sound alarms about safety margins, it is no longer a philosophical debate; it is an urgent structural reality.",
+          "This growing anxiety is not confined to corporate boardrooms or theoretical safety labs. Across the global stage, geopolitical tensions are intersecting directly with technological supremacy. From federal crackdowns on illicit chip smuggling routes to secure international borders, and from escalating cyber restrictions on cryptographic research to the sudden friction of state elections turning toward radical shifts, the physical and digital worlds are colliding. The friction points reveal an infrastructure struggling to secure its own foundations while racing headlong into greater complexity.",
+          "The path forward demands a radical recalibration of how society approaches technological deployment. Recognizing that we are operating on borrowed time means abandoning passive observation in favor of robust, enforceable guardrails. As automated agents begin to reshape everything from hardware design to global supply chains, the imperative is clear: technological acceleration without cooperative international governance is an invitation to systemic collapse. The true test of this era will not be how fast we can build, but whether we retain the wisdom to govern what we create."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Technology Safety",
+            "title": "World on borrowed time with AI safety, Microsoft warns",
+            "why": "High-level warnings from industry giants indicate that existing safety frameworks may be failing to keep pace with rapid system capabilities.",
+            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+            "why": "Cracks in supply chain security and illicit chip diversion threaten global tech parity and invite stricter export controls.",
+            "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Security",
+            "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+            "why": "Rising regional anxieties underscore how fragile international security architectures feel in the face of shifting military tactics.",
+            "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Health",
+            "title": "It&apos;s the first study to gauge what actually happened with HIV deaths after USAID cuts",
+            "why": "Hard data on international aid cuts reveals the tangible, life-and-death consequences of shifting government funding priorities.",
+            "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia"
+          },
+          {
+            "category": "Humanitarian Crisis",
+            "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+            "why": "Plummeting international relief funds leave vulnerable populations exposed to escalating regional catastrophes.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168963"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Safety Policy",
+            "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+            "takeaway": "A landmark preventive move that sets new precedents for how frontier labs handle dual-use cybersecurity capabilities.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+          },
+          {
+            "tag": "Industry Governance",
+            "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+            "takeaway": "Brad Smith's public remarks mark a profound psychological shift among corporate executives regarding systemic risk.",
+            "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+          },
+          {
+            "tag": "Spatial AI",
+            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "takeaway": "Niantic's Vega model accelerates 3D mapping from photos and sensors, pushing physical-digital integration forward.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Research Outlook",
+            "title": "OpenAI&apos;s chief scientist: “We must establish a stopping point”",
+            "takeaway": "Internal calls for upper limits on capability scaling highlight growing anxiety over unbridled competitive arms races.",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          },
+          {
+            "tag": "Hardware & Chips",
+            "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+            "takeaway": "Law enforcement actions expose the high-stakes gray market operating around advanced AI hardware resources.",
+            "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 17",
+        "date": "Miercuri, 9 decembrie 2026",
+        "headline": "Marele Prag: Când liderii industriei recunosc că volanul a scăpat de sub control",
+        "subhead": "Pe măsură ce Microsoft avertizează că omenirea se confruntă cu un deficit critic de siguranță, cursa pentru inteligența artificială întâmpină criza sa supremă de guvernanță.",
+        "artCaption": "Planșa Editorială 17: O reprezentare geometrică minimalistă a unei rețele de control strălucitoare care se fracturează sub o viteză copleșitoare, încadrată în gri ardezie închis și auriu cald.",
+        "paragraphs": [
+          "Timp de ani de zile, discursul din jurul inteligenței artificiale a fost dominat de proiecții ale unor capabilități incrementale și promisiuni utopice. Astăzi însă, narațiunea a pivotat brusc către arhitectura de contenție. Avertismentele venite din partea unor directori executivi de rang înalt că omenirea pierde controlul colectiv asupra sistemelor avansate semnalează o îndepărtare fundamentală de la tecno-optimism spre o recunoaștere sobră a vulnerabilității sistemice. Când constructorii înșiși trag semnale de alarmă cu privire la marjele de siguranță, nu mai vorbim despre o dezbatere filozofică, ci despre o realitate structurală urgentă.",
+          "Această anxietate tot mai mare nu se limitează la săli de consiliu corporatiste sau la laboratoare teoretice de siguranță. Pe scena globală, tensiunile geopolitice se intersectează direct cu supremația tehnologică. De la acțiuni federale împotriva rutelor ilicite de contrabandă cu cipuri până la granițe internaționale securizate și de la restricții cibernetice în ascensiune asupra cercetării criptografice până la schimbările politice bruște din statele europene, lumea fizică și cea digitală se ciocnesc. Punctele de fricțiune scot la iveală o infrastructură care se luptă să își asigure propriile fundații în timp ce se îndreaptă cu viteză spre o complexitate sporită.",
+          "Calea de urmat cere o recalibrare radicală a modului în care societatea abordează implementarea tehnologică. Faptul că operăm contra cronometru înseamnă că trebuie să abandonăm observarea pasivă în favoarea unor bariere de protecție robuste și aplicabile. Pe măsură ce agenții automatizați încep să remodeleze totul, de la designul hardware la lanțurile globale de aprovizionare, imperativul este clar: accelerarea tehnologică fără o guvernanță internațională cooperantă reprezintă o invitație la un colaps sistemic. Adevăratul test al acestei ere nu va fi cât de repede putem construi, ci dacă păstrăm înțelepciunea de a guverna ceea ce creăm."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Siguranța Tehnologică",
+            "title": "Lumea funcționează pe timp împrumutat în privința siguranței AI, avertizează Microsoft",
+            "why": "Avertismentele de la nivel înalt din partea giganților din industrie indică faptul că cadrele de siguranță existente s-ar putea să nu țină pasul cu capacitățile rapide ale sistemelor.",
+            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Un director legat de Megaspeed a fost acuzat că a deviat spre China cipuri Nvidia de miliarde de dolari",
+            "why": "Fisurile din securitatea lanțului de aprovizionare și deturnarea ilicită de cipuri amenință paritatea tehnologică globală și provoacă controale mai stricte la export.",
+            "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Globală",
+            "title": "Estonia pune sub semnul întrebării dacă NATO este pregătită să respingă amenințarea rusă până în 2030",
+            "why": "Creșterea anxietăților regionale subliniază cât de fragile par arhitecturile de securitate internațională în fața schimbării tacticilor militare.",
+            "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Sănătate Globală",
+            "title": "Este primul studiu care măsoară ce s-a întâmplat efectiv cu decesele cauzate de HIV după reducerile USAID",
+            "why": "Datele concrete privind reducerile ajutoarelor internaționale dezvăluie consecințele tangibile, de viață și de moarte, ale schimbării priorităților de finanțare guvernamentale.",
+            "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia"
+          },
+          {
+            "category": "Criză Umanitară",
+            "title": "Somalia: Viețile copiilor sunt în pericol pe măsură ce finanțarea umanitară scade drastic, avertizează ONU",
+            "why": "Prăbușirea fondurilor de ajutor internațional lasă populațiile vulnerabile expuse la catastrofe regionale în curs de escaladare.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168963"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Politici de Siguranță",
+            "title": "Anthropic blochează Claude de la cercetarea în securitate cibernetică ce ar putea sparge criptarea",
+            "takeaway": "O măsură preventivă istorică ce stabilește noi precedente pentru modul în care laboratoarele de frontieră gestionează capabilitățile cibernetice cu dublă utilizare.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+          },
+          {
+            "tag": "Guvernanța Industriei",
+            "title": "Microsoft spune că „omenirea a pierdut controlul” asupra AI și este timpul să se facă ceva în această privință",
+            "takeaway": "Declarațiile publice ale lui Brad Smith marchează o schimbare psihologică profundă în rândul directorilor corporativi cu privire la riscul sistemic.",
+            "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+          },
+          {
+            "tag": "AI Spațial",
+            "title": "Creatorul Pokémon Go a construit un model de AI care oglindește lumea reală",
+            "takeaway": "Modelul Vega al companiei Niantic accelerează cartografierea 3D din fotografii și senzori, impulsionând integrarea fizico-digitală.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Perspectiva Cercetării",
+            "title": "Directorul științific al OpenAI: „Trebuie să stabilim un punct de oprire”",
+            "takeaway": "Apelurile interne pentru limite superioare în scalarea capabilităților scot în evidență o anxietate tot mai mare legată de cursele competiționale scăpate de sub control.",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          },
+          {
+            "tag": "Hardware și Cipuri",
+            "title": "Departamentul de Justiție leagă Megaspeed de presupusa contrabandă cu cipuri Nvidia",
+            "takeaway": "Acțiunile de aplicare a legii scot la iveală piața neagră cu mize mari care operează în jurul resurselor hardware avansate de AI.",
+            "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-dasharray=\"6 6\" opacity=\"0.4\"/>\n  <line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-dasharray=\"6 6\" opacity=\"0.4\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" opacity=\"0.7\"/>\n  <polygon points=\"400,125 500,275 300,275\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"8\" fill=\"#fbbf24\"/>\n  <circle cx=\"500\" cy=\"150\" r=\"5\" fill=\"#dc2626\"/>\n  <circle cx=\"300\" cy=\"300\" r=\"5\" fill=\"#dc2626\"/>\n</svg>"
     }
   }
 }
