@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -2676,6 +2676,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-dasharray=\"6 6\" opacity=\"0.4\"/>\n  <line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-dasharray=\"6 6\" opacity=\"0.4\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" opacity=\"0.7\"/>\n  <polygon points=\"400,125 500,275 300,275\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"8\" fill=\"#fbbf24\"/>\n  <circle cx=\"500\" cy=\"150\" r=\"5\" fill=\"#dc2626\"/>\n  <circle cx=\"300\" cy=\"300\" r=\"5\" fill=\"#dc2626\"/>\n</svg>"
+    },
+    "2026-12-10": {
+      "issueNumber": 18,
+      "en": {
+        "issue": "Issue No. 18",
+        "date": "Thursday, December 10, 2026",
+        "headline": "The Friction of Frontier Silicon: When Speed Outruns Sovereignty",
+        "subhead": "As Nvidia reels from export-control espionage probes and laboratory chiefs warn of an uncontrolled arms race, computing power has officially outstripped the legal scaffolds meant to contain it.",
+        "artCaption": "Editorial Plate 18: Monolithic microchip architectures fracture across geopolitical fault lines under a warning amber beacon.",
+        "paragraphs": [
+          "The symbol of hyper-growth arrived at its financial zero-point this week when Nvidia reduced chief executive Jensen Huang's compensation to a single dollar amid widening regulatory inquiries into illicit semiconductor diversion. For years, the global consensus operated on a comforting illusion: that mathematical architectures and computing silicon could remain frictionless global commodities, transcending national borders even as state competition tightened. That fiction has disintegrated. When export controls, backdoor proxy networks, and federal indictments collide on trading desks, compute is no longer mere tech infrastructure—it is the ultimate instrument of 21st-century statecraft.",
+          "Concurrently, inside the research frontier itself, the architects of artificial intelligence are voicing the quiet anxieties once reserved for outside skeptics. In an uncharacteristically stark admission, OpenAI chief scientist Jakub Pachocki cautioned that humanity must establish a definitive 'stopping point' before an untethered technological arms race forecloses deliberative oversight. At the same time, cryptographic networks scramble to deploy post-quantum defenses before automated cryptanalysis renders existing encryption obsolete, while enterprise agent swarms are quietly embedded into daily bureaucratic workflows. We are witnessing a paradox where the infrastructure accelerates faster than our cognitive and civic tools can measure.",
+          "The friction we see today—from supply-chain espionage to frantic safety interventions on public chat systems—is the sound of institutional brakes engaging against runaway acceleration. Real human sovereignty cannot survive if critical decisions about algorithmic capabilities and silicon distribution are negotiated solely between boardrooms and intelligence ministries. As winter storms batter vulnerable populations in Gaza and climate anomalies strain civic grids from Paraguay to the Pacific, our technological priorities demand a reckoning: computational power must either serve collective ecological resilience and transparent civic life, or it will merely accelerate the volatility of a fracturing world."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Technology Review, The Verge, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Climate Crisis",
+            "title": "Super El Niño triggers unprecedented global climate disruptions",
+            "why": "Intensifying ocean temperatures are exacerbating catastrophic winter storms and heatwaves, straining regional agricultural yields and household energy bills worldwide.",
+            "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Silicon Geopolitics",
+            "title": "Nvidia slashes CEO compensation to $1 amid export diversion investigation",
+            "why": "Regulatory fallout over high-end AI microchips demonstrates how trade restrictions directly reshape the hardware powering tomorrow's software and investments.",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Humanitarian Alert",
+            "title": "Severe winter storms devastate displaced families across Gaza",
+            "why": "Extreme cold and flooding amplify the urgent danger to millions living without adequate shelter, highlighting severe gaps in international aid delivery.",
+            "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss"
+          },
+          {
+            "category": "Digital Security",
+            "title": "Coordinated cyberattacks compromise major retail and postal services in Australia",
+            "why": "Mass breaches of essential commercial networks place personal banking data, package deliveries, and retail supply chains at immediate risk.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss"
+          },
+          {
+            "category": "Global Welfare",
+            "title": "United Nations issues multi-billion dollar survival appeal for Myanmar and Sudan",
+            "why": "Escalating displacement and regional conflicts threaten millions with acute starvation unless civic donations and state commitments are urgently renewed.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168971"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Safety Governance",
+            "title": "OpenAI chief scientist warns of arms race and calls for clear development boundaries",
+            "takeaway": "Leading architects acknowledge that technical containment requires binding international thresholds before competitive pressures remove all human pauses.",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          },
+          {
+            "tag": "Infrastructure Security",
+            "title": "Critical urgency and complexity mount around post-quantum cryptographic transitions",
+            "takeaway": "Global financial and state databases must overhaul their encryption foundations before advancing quantum and neural decoders crack legacy safeguards.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+          },
+          {
+            "tag": "Spatial Models",
+            "title": "Niantic Spatial debuts real-time 3D world mapping engine built on sensor data",
+            "takeaway": "Autonomous systems are gaining the capability to construct persistent, high-fidelity physical world models from ordinary consumer camera feeds.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Enterprise Autonomy",
+            "title": "Google initiates enterprise-wide rollout of autonomous Gemini workspace agents",
+            "takeaway": "Routine administrative drafting, calendar mediation, and inter-app workflows are transitioning from manual human labor to autonomous agentic execution.",
+            "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+          },
+          {
+            "tag": "Code Provenance",
+            "title": "Researchers introduce git-signoff framework to enforce human accountability in agentic code",
+            "takeaway": "As autonomous bots generate the majority of enterprise software, cryptographic human verification emerges as the primary defense against systemic bugs.",
+            "url": "https://arxiv.org/abs/2612.13894"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 18",
+        "date": "Joi, 10 decembrie 2026",
+        "headline": "Fricțiunea siliciului de frontieră: Când viteza depășește suveranitatea",
+        "subhead": "În timp ce Nvidia se confruntă cu anchete de spionaj privind controlul exporturilor, iar cercetătorii cer un punct de oprire, puterea de calcul depășește cadrele juridice construite pentru a o regla.",
+        "artCaption": "Planșa Editorială 18: Structuri monolitice de siliciu se fracturează peste falii geopolitice sub avertizarea unui semnal luminos de chihlimbar.",
+        "paragraphs": [
+          "Simbolul creșterii exponențiale a atins un prag simbolic zero în această săptămână, când Nvidia a redus salariul directorului său general, Jensen Huang, la un singur dolar, pe fondul extinderii investigațiilor federale privind devierea neautorizată de semiconductori avansați. Timp de decenii, piața globală a funcționat sub o iluzie convenabilă: aceea că microprocesoarele și arhitecturile matematice pot rămâne mărfuri universale, imune la tensiunile dintre marii poli de putere. Această certitudine s-a destrămat. Când controalele la export și mandatele judiciare zguduie bursele, puterea de calcul devine cel mai disputat instrument de securitate al secolului XXI.",
+          "Simultan, chiar în interiorul laboratoarelor de avangardă, arhitecții inteligenței artificiale încep să exprime public temerile rezervate până de curând criticilor externi. Într-un apel neobișnuit de direct, cercetătorul-șef al OpenAI, Jakub Pachocki, a avertizat că omenirea trebuie să stabilească o limită fermă înainte ca o cursă a înarmării algoritmice să anuleze orice decizie democratică. În același interval, sistemele criptografice se grăbesc să adopte protocoale post-cuantice înainte ca decodificatoarele automate să compromită siguranța datelor, în timp ce agenți autonomi preiau tot mai multe responsabilități de birou. Ne aflăm în fața unei asimetrii evidente: capacitățile de calcul avansează mult mai repede decât mecanismele noastre de control.",
+          "Fricțiunile vizibile astăzi — de la spionajul lanțurilor de aprovizionare până la intervențiile de siguranță aplicate asistenților digitali — reprezintă reacția firească a instituțiilor care încearcă să încetinească o accelerație haotică. Suveranitatea civică nu poate fi prezervată dacă hotărârile legate de limitele inteligenței de calcul sunt luate exclusiv în consilii de administrație și agenții guvernamentale închise. În vreme ce furtunile aspre afectează taberele de refugiați din Gaza, iar dereglările climatice pun presiune pe rețelele electrice din America de Sud, utilitatea tehnologiei trebuie reașezată pe baze solide: puterea de calcul trebuie să sprijine reziliența umană și transparența, nu să adâncească dezechilibrele globale."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Technology Review, The Verge, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Criză Climatică",
+            "title": "Fenomenul extrem El Niño generează perturbări climatice severe la nivel global",
+            "why": "Creșterea temperaturilor oceanice intensifică furtunile violente de iarnă, afectând producția agricolă și costurile zilnice ale energiei pentru populație.",
+            "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitica Tehnologiei",
+            "title": "Nvidia reduce remunerația directorului la un dolar în urma anchetelor privind exporturile",
+            "why": "Înăsprirea sancțiunilor comerciale asupra microprocesoarelor pentru inteligență artificială afectează lanțurile globale de hardware și stabilitatea piețelor financiare.",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Urgență Umanitară",
+            "title": "Furtunile puternice de iarnă agravează suferința populației strămutate din Gaza",
+            "why": "Inundațiile și temperaturile scăzute pun în pericol viețile a sute de mii de civili care trăiesc în adăposturi improvizate fără încălzire.",
+            "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss"
+          },
+          {
+            "category": "Securitate Cibernetică",
+            "title": "Atacuri cibernetice extinse vizează marile rețele de retail și poștă din Australia",
+            "why": "Compromiterea sistemelor comerciale expune datele bancare ale consumatorilor și creează întârzieri majore în livrarea bunurilor esențiale.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss"
+          },
+          {
+            "category": "Sprijin Global",
+            "title": "ONU solicită fonduri urgente de două miliarde de dolari pentru crizele din Myanmar și Sudan",
+            "why": "Creșterea numărului de persoane strămutate riscă să provoace crize alimentare acute dacă țările donatoare nu intervin rapid.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168971"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Guvernanță Algoritmică",
+            "title": "Cercetătorul-șef al OpenAI cere stabilirea unui punct clar de oprire în dezvoltarea modelelor",
+            "takeaway": "Proiectanții de top subliniază că securitatea sistemelor avansate depinde de limite convenite la nivel global, înainte ca viteza concurenței să elimine orice pauză critică.",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          },
+          {
+            "tag": "Securitate Cibernetică",
+            "title": "Trecerea către criptografia post-cuantică devine urgentă pe fondul noilor riscuri de decodare",
+            "takeaway": "Infrastructurile bancare și guvernamentale trebuie să actualizeze algoritmii de protecție înainte ca tehnicile computaționale avansate să spargă cheile clasice.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+          },
+          {
+            "tag": "Modele Spațiale",
+            "title": "Creatorii Pokémon Go lansează Vega, un model AI capabil să recreeze lumea fizică în 3D",
+            "takeaway": "Sistemele autonome pot acum construi hărți tridimensionale fidele ale spațiului real din simple fotografii și semnale de senzori obișnuiți.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Agenți de Muncă",
+            "title": "Google lansează la nivel global agentul Gemini pentru automatizarea fluxurilor de lucru",
+            "takeaway": "Activitățile administrative cotidiene și comunicarea între platforme încep să fie gestionate continuu de agenți software autonomi.",
+            "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+          },
+          {
+            "tag": "Audit Software",
+            "title": "Protocolul git-signoff introduce verificarea umană obligatorie pentru codul scris de agenți",
+            "takeaway": "Odată cu explozia codului generat de boți, semnăturile criptografice ale programatorilor umani redevin principala garanție a securității digitale.",
+            "url": "https://arxiv.org/abs/2612.13878"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><defs><linearGradient id=\"plate18Grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#1e293b\"/><stop offset=\"100%\" stop-color=\"#0f172a\"/></linearGradient><linearGradient id=\"goldLine\" x1=\"0%\" y1=\"50%\" x2=\"100%\" y2=\"50%\"><stop offset=\"0%\" stop-color=\"#fbbf24\" stop-opacity=\"0.1\"/><stop offset=\"50%\" stop-color=\"#fbbf24\" stop-opacity=\"0.9\"/><stop offset=\"100%\" stop-color=\"#fbbf24\" stop-opacity=\"0.1\"/></linearGradient></defs><g opacity=\"0.2\"><path d=\"M0 75 H800 M0 150 H800 M0 225 H800 M0 300 H800 M0 375 H800\" stroke=\"#475569\" stroke-width=\"1\" stroke-dasharray=\"4 6\"/><path d=\"M100 0 V450 M200 0 V450 M300 0 V450 M400 0 V450 M500 0 V450 M600 0 V450 M700 0 V450\" stroke=\"#475569\" stroke-width=\"1\" stroke-dasharray=\"4 6\"/></g><rect x=\"260\" y=\"85\" width=\"280\" height=\"280\" rx=\"8\" fill=\"url(#plate18Grad)\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"290\" y=\"115\" width=\"220\" height=\"220\" rx=\"4\" fill=\"#090d16\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-opacity=\"0.6\"/><g stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.7\"><path d=\"M290 150 H240 M290 190 H230 M290 230 H220 M290 270 H230 M290 310 H240\"/><path d=\"M510 150 H560 M510 190 H570 M510 230 H580 M510 270 H570 M510 310 H560\"/><path d=\"M330 115 V65 M370 115 V55 M410 115 V50 M450 115 V55 M470 115 V65\"/><path d=\"M330 335 V385 M370 335 V395 M410 335 V400 M450 335 V395 M470 335 V385\"/></g><path d=\"M340 115 L430 205 L370 265 L460 335\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"430\" cy=\"205\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"370\" cy=\"265\" r=\"4\" fill=\"#dc2626\"/><line x1=\"120\" y1=\"225\" x2=\"680\" y2=\"225\" stroke=\"url(#goldLine)\" stroke-width=\"1.5\"/><polygon points=\"400,20 412,38 388,38\" fill=\"#fbbf24\"/><text x=\"400\" y=\"228\" font-family=\"monospace\" font-size=\"11\" fill=\"#fbbf24\" text-anchor=\"middle\" letter-spacing=\"4\">LIMIT OF ACCELERATION</text><text x=\"400\" y=\"425\" font-family=\"serif\" font-size=\"12\" fill=\"#94a3b8\" text-anchor=\"middle\" font-style=\"italic\">AI TIMES &bull; Editorial Plate 18 &bull; Dec 10, 2026</text></svg>"
     }
   }
 }
