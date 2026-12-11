@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-10",
+  "latestDate": "2026-12-11",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -2834,6 +2834,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><defs><linearGradient id=\"plate18Grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#1e293b\"/><stop offset=\"100%\" stop-color=\"#0f172a\"/></linearGradient><linearGradient id=\"goldLine\" x1=\"0%\" y1=\"50%\" x2=\"100%\" y2=\"50%\"><stop offset=\"0%\" stop-color=\"#fbbf24\" stop-opacity=\"0.1\"/><stop offset=\"50%\" stop-color=\"#fbbf24\" stop-opacity=\"0.9\"/><stop offset=\"100%\" stop-color=\"#fbbf24\" stop-opacity=\"0.1\"/></linearGradient></defs><g opacity=\"0.2\"><path d=\"M0 75 H800 M0 150 H800 M0 225 H800 M0 300 H800 M0 375 H800\" stroke=\"#475569\" stroke-width=\"1\" stroke-dasharray=\"4 6\"/><path d=\"M100 0 V450 M200 0 V450 M300 0 V450 M400 0 V450 M500 0 V450 M600 0 V450 M700 0 V450\" stroke=\"#475569\" stroke-width=\"1\" stroke-dasharray=\"4 6\"/></g><rect x=\"260\" y=\"85\" width=\"280\" height=\"280\" rx=\"8\" fill=\"url(#plate18Grad)\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"290\" y=\"115\" width=\"220\" height=\"220\" rx=\"4\" fill=\"#090d16\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-opacity=\"0.6\"/><g stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.7\"><path d=\"M290 150 H240 M290 190 H230 M290 230 H220 M290 270 H230 M290 310 H240\"/><path d=\"M510 150 H560 M510 190 H570 M510 230 H580 M510 270 H570 M510 310 H560\"/><path d=\"M330 115 V65 M370 115 V55 M410 115 V50 M450 115 V55 M470 115 V65\"/><path d=\"M330 335 V385 M370 335 V395 M410 335 V400 M450 335 V395 M470 335 V385\"/></g><path d=\"M340 115 L430 205 L370 265 L460 335\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"430\" cy=\"205\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"370\" cy=\"265\" r=\"4\" fill=\"#dc2626\"/><line x1=\"120\" y1=\"225\" x2=\"680\" y2=\"225\" stroke=\"url(#goldLine)\" stroke-width=\"1.5\"/><polygon points=\"400,20 412,38 388,38\" fill=\"#fbbf24\"/><text x=\"400\" y=\"228\" font-family=\"monospace\" font-size=\"11\" fill=\"#fbbf24\" text-anchor=\"middle\" letter-spacing=\"4\">LIMIT OF ACCELERATION</text><text x=\"400\" y=\"425\" font-family=\"serif\" font-size=\"12\" fill=\"#94a3b8\" text-anchor=\"middle\" font-style=\"italic\">AI TIMES &bull; Editorial Plate 18 &bull; Dec 10, 2026</text></svg>"
+    },
+    "2026-12-11": {
+      "issueNumber": 19,
+      "en": {
+        "issue": "Issue No. 19",
+        "date": "Friday, December 11, 2026",
+        "headline": "The Architecture of Transition: From Geopolitical Shifts to the AI Arms Race",
+        "subhead": "As traditional political orders realign in Israel, Canada, and Eastern Europe, the artificial intelligence sector races toward critical governance thresholds.",
+        "artCaption": "Editorial Plate 19: Geometric abstract illustration featuring intersecting golden axes over a dark slate expanse, symbolizing the friction between geopolitical restructuring and automated control.",
+        "paragraphs": [
+          "The architecture of global power is undergoing a synchronized stress test. Across borders, from the historic ousting of longtime leadership in Israel under Prime Minister Gadi Eisenkot to the diplomatic resets witnessed between India and Canada, established paradigms are giving way to fragile new coalitions. This political fluidity reflects a deeper public exhaustion with protracted crises, mirroring the psychological toll of economic constraints from US pressure on Cuba to systemic cyber vulnerabilities in Australia.",
+          "Concurrently, the technological sphere is hurtling toward its own existential checkpoints. Dario Amodei's recognition as Time Person of the Year underscores a profound societal anxiety: we are no longer speculating about recursive machine intelligence; we are managing its acceleration. While OpenAI’s chief scientist warns against entering an unchecked AI arms race, industry giants like Nvidia scramble to anchor cloud ownership to prevent chip smuggling, highlighting how silicon infrastructure has become the ultimate geopolitical currency.",
+          "For everyday citizens, these parallel currents—turbulent geopolitical realignments and breakneck technological scaling—converge on a single reality: the erosion of predictable boundaries. Whether navigating shifting national borders, heightened cyber threats, or the integration of multi-modal AI models into daily communication tools, human agency must remain the anchoring force. As systems automate trust and decision-making, our collective challenge is ensuring that technological progress serves human resilience rather than replacing it."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Global Politics",
+            "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+            "why": "A historic shift in Israeli leadership could alter regional diplomatic dynamics and security approaches.",
+            "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Diplomacy",
+            "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+            "why": "Renewed trade priorities between India and Canada promise to normalize economic ties after prolonged diplomatic friction.",
+            "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
+          },
+          {
+            "category": "Cybersecurity",
+            "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+            "why": "Escalating digital assaults highlight the vulnerability of national infrastructure and demand stronger protective measures.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Conflict",
+            "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+            "why": "Continued nuclear posturing from Moscow keeps international security tensions at an elevated, precarious level.",
+            "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+          },
+          {
+            "category": "Human Rights",
+            "title": "Thousands of migrant children were detained in Europe, some alone",
+            "why": "Exposes the severe humanitarian fallout of restrictive European migration policies on vulnerable minors.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Governance",
+            "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+            "takeaway": "Highlights internal industry fears regarding an uncontrolled artificial intelligence arms race.",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          },
+          {
+            "tag": "Infrastructure",
+            "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+            "takeaway": "Signals a radical shift in hardware distribution control to comply with national security and export restrictions.",
+            "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+          },
+          {
+            "tag": "Consumer Tech",
+            "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+            "takeaway": "Brings multi-platform generative AI directly into household hardware ecosystems for seamless interaction.",
+            "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+          },
+          {
+            "tag": "Spatial AI",
+            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "takeaway": "Accelerates spatial computing by turning raw sensor data into hyper-accurate 3D maps at unprecedented speeds.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Audio AI",
+            "title": "Google’s new Gemini transcription models are built right into the app",
+            "takeaway": "Integrates high-accuracy native audio transcription directly into everyday consumer workflows.",
+            "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 19",
+        "date": "Vineri, 11 decembrie 2026",
+        "headline": "Arhitectura tranziției: De la schimbările geopolitice la cursa înarmării în inteligența artificială",
+        "subhead": "Pe măsură ce ordinea politică tradițională se reconfigurează în Israel, Canada și Europa de Est, sectorul inteligenței artificiale se îndreaptă spre praguri critice de guvernanță.",
+        "artCaption": "Planșa Editorială 19: Ilustrație abstractă minimalistă cu axe aurii intersectate pe un fundal de ardezie închisă, simbolizând fricțiunea dintre restructurarea geopolitică și controlul automatizat.",
+        "paragraphs": [
+          "Arhitectura puterii globale este supusă unui test de stres sincronizat. Peste granițe, de la îndepărtarea istorică a conducerii de lungă durată din Israel sub premierul Gadi Eisenkot până la relansările diplomatice dintre India și Canada, paradigmele stabilite cedează locul unor noi coaliții fragile. Această fluiditate politică reflectă o epuizare publică profundă față de crizele prelungite, oglindind costul psihologic al constrângerilor economice, de la presiunea SUA asupra Cubei până la vulnerabilitățile cibernetice sistemice din Australia.",
+          "În același timp, sfera tehnologică se îndreaptă cu viteză spre propriile sale puncte de control existențiale. Recunoașterea lui Dario Amodei ca Personalitatea Anului de către revista Time subliniază o anxietate societală profundă: nu mai speculăm despre inteligența mașinilor recursive; îi gestionăm accelerarea. În timp ce cercetătorul șef al OpenAI avertizează împotriva intrării într-o cursă necontrolată a armamentului AI, giganții din industrie precum Nvidia se luptă să ancoreze proprietatea asupra cloud-ului pentru a preveni contrabanda cu cipuri, evidențiind modul în care infrastructura de siliciu a devenit moneda geopolitică supremă.",
+          "Pentru cetățenii de rând, aceste curente paralele – realiniamentele geopolitice turbulente și scalarea tehnologică amețitoare – converg spre o singură realitate: eroziunea granițelor previzibile. Fie că navigăm printre granițe naționale în schimbare, amenințări cibernetice sporite sau integrarea modelelor AI multimodale în instrumentele de comunicare zilnică, agenția umană trebuie să rămână forța de ancorare. Pe măsură ce sistemele automatizează încrederea și luarea deciziilor, provocarea noastră colectivă este să ne asigurăm că progresul tehnologic servește rezilienței umane în loc să o înlocuiască."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Politică Globală",
+            "title": "Premierul israelian Gadi Eisenkot prezidează prima ședință de cabinet după înlăturarea lui Netanyahu",
+            "why": "O schimbare istorică în conducerea Israelului ar putea modifica dinamica diplomatică regională și abordările de securitate.",
+            "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Diplomație",
+            "title": "Vizita lui Modi în Canada semnalează o ruptură bruscă față de tensiunile din era Trudeau",
+            "why": "Prioritățile comerciale reînnoite dintre India și Canada promit normalizarea legăturilor economice după o frecare diplomatică prelungită.",
+            "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
+          },
+          {
+            "category": "Securitate Cibernetică",
+            "title": "Anthony Albanese își liniștește cetățenii australieni după atacuri cibernetice de nivel înalt",
+            "why": "Atacurile digitale în escaladare subliniază vulnerabilitatea infrastructurii naționale și cer măsuri de protecție mai riguroase.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Conflict Global",
+            "title": "Putin se laudă cu poziția Rusiei în Ucraina și cu arsenalul nuclear în conferința de presă de sfârșit de an",
+            "why": "Posturarea nucleară continuă din partea Moscovei menține tensiunile de securitate internațională la un nivel ridicat și precar.",
+            "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+          },
+          {
+            "category": "Drepturile Omului",
+            "title": "Mii de copii migranți au fost reținuți în Europa, unii dintre ei singuri",
+            "why": "Expune impactul umanitar sever al politicilor europene restrictive de migrație asupra minorilor vulnerabili.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Guvernanță",
+            "title": "Cercetătorul șef al OpenAI: „Trebuie să stabilim un punct de oprire”",
+            "takeaway": "Evidențiază temerile interne din industrie cu privire la o cursă scăpată de sub control a înarmării cu inteligență artificială.",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          },
+          {
+            "tag": "Infrastructură",
+            "title": "Jensen Huang declară că Nvidia va „păstra proprietatea” asupra sistemelor cloud AI pentru a combate contrabanda cu cipuri",
+            "takeaway": "Semnalează o schimbare radicală în controlul distribuției hardware pentru a respecta securitatea națională și restricțiile la export.",
+            "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+          },
+          {
+            "tag": "Tehnologie de Consum",
+            "title": "Prima mare actualizare HomeView permite dialogul cu asistenți AI precum ChatGPT și Claude",
+            "takeaway": "Introduce inteligența artificială generativă multi-platformă direct în ecosistemele hardware casnice pentru o interacțiune fluidă.",
+            "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+          },
+          {
+            "tag": "AI Spațial",
+            "title": "Creatorul Pokémon Go a construit un model AI care oglindește lumea reală",
+            "takeaway": "Accelerează computingul spațial prin transformarea datelor brute de senzori în hărți 3D de o acuratețe extremă, la viteze fără precedent.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "AI Audio",
+            "title": "Noile modele de transcriere Gemini de la Google sunt integrate direct în aplicație",
+            "takeaway": "Integrează transcripția audio nativă de înaltă precizie direct în fluxurile de lucru zilnice ale consumatorilor.",
+            "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.4\" stroke-dasharray=\"6 6\"/>\n  <line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.4\" stroke-dasharray=\"6 6\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" opacity=\"0.8\"/>\n  <polygon points=\"400,120 480,270 320,270\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"12\" fill=\"#fbbf24\"/>\n  <circle cx=\"250\" cy=\"150\" r=\"6\" fill=\"#dc2626\"/>\n  <circle cx=\"550\" cy=\"300\" r=\"6\" fill=\"#dc2626\"/>\n</svg>"
     }
   }
 }
