@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-12",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -2992,6 +2992,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.4\" stroke-dasharray=\"6 6\"/>\n  <line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.4\" stroke-dasharray=\"6 6\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" opacity=\"0.8\"/>\n  <polygon points=\"400,120 480,270 320,270\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"12\" fill=\"#fbbf24\"/>\n  <circle cx=\"250\" cy=\"150\" r=\"6\" fill=\"#dc2626\"/>\n  <circle cx=\"550\" cy=\"300\" r=\"6\" fill=\"#dc2626\"/>\n</svg>"
+    },
+    "2026-12-12": {
+      "issueNumber": 20,
+      "en": {
+        "issue": "Issue No. 20",
+        "date": "Saturday, December 12, 2026",
+        "headline": "The Friction of Fragile Truces and Native Sight",
+        "subhead": "As world powers negotiate seasonal pauses amid persistent violence, artificial cognition cross-fades into sensory fluency.",
+        "artCaption": "Editorial Plate 20: Fractured geometry representing diplomatic negotiations intersected by continuous digital sensor streams.",
+        "paragraphs": [
+          "The paradox of modern diplomacy lies in its reliance on symbolic temporality. As holiday ceasefire initiatives between Ukraine and Russia are drafted under the aegis of political transitions, the cold physics of the battlefield continues to shatter civilian buses and command structures alike. Truces announced across digital channels offer brief psychological respites, yet the institutional machinery driving attrition remains rigidly entrenched, exposing the vast delta between diplomatic pronouncements and human survival.",
+          "Concurrently, the systems through which civilization observes its own existence are completing an architectural leap. The emergence of unified multimodal networks—systems that digest audio, video, and spatial geometry as native tokens rather than fragmented approximations—means computational perception is shedding its clunky translators. When artificial intelligence ceases to transcribe the physical world into piecemeal text and instead navigates raw sensor streams, the boundary between physical territory and algorithmic oversight evaporates.",
+          "The collective human challenge of late 2026 is navigating this friction: our political orders remain prone to sudden breaches, administrative shutdowns, and violent escalations, while our tools achieve effortless environmental coherence. If we construct synthetic eyes capable of mapping every city block and detecting every synthetic artifact, yet fail to protect the sanctuary of civic trust and individual safety, we will merely have built a sharper lens through which to witness our own vulnerability."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Technology Review, The Verge, arXiv CS.AI",
+        "people": [
+          {
+            "category": "Geopolitics",
+            "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+            "why": "A temporary pause in fighting could open windows for prisoner repatriations and offer exhausted civilian populations brief humanitarian relief.",
+            "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Governance",
+            "title": "Senate passes funding bill to avert US government shutdown",
+            "why": "Averting a shutdown prevents disruptions to federal paychecks, airport security operations, and essential civic public programs.",
+            "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Cybersecurity",
+            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+            "why": "Critical vulnerabilities in cross-border immigration databases show that personal identification data remains poorly guarded worldwide.",
+            "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Civil Rights",
+            "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+            "why": "Hate crimes directed at places of worship emphasize the ongoing danger of domestic radicalization to community safety.",
+            "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Affairs",
+            "title": "Indonesia elects new vice president as authorities probe alleged plot",
+            "why": "Power consolidations and espionage inquiries in Southeast Asia's largest economy signal shifting regional stability.",
+            "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Multimodal AI",
+            "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+            "takeaway": "Direct sensor perception drastically reduces latency and hallucinations in real-time robotic and analytical operations.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          },
+          {
+            "tag": "Spatial Models",
+            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "takeaway": "Instant 3D spatial mapping bridges the gap between static street cartography and dynamic digital twins.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Provenance",
+            "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+            "takeaway": "Combining statistical watermarking with cryptographic manifestos creates an essential defense against synthetic disinformation.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+          },
+          {
+            "tag": "Regulation",
+            "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+            "takeaway": "Antitrust and executive accountability hearings will determine how aggressively Western powers police corporate AI dominance.",
+            "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+          },
+          {
+            "tag": "AI Auditing",
+            "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+            "takeaway": "Rigorous algorithmic audits prove that generative screening cannot replace human judgment without severe evaluation bias.",
+            "url": "https://arxiv.org/abs/2612.15599"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 20",
+        "date": "Sâmbătă, 12 decembrie 2026",
+        "headline": "Fricțiunea armistițiilor fragile și vederea nativă a mașinii",
+        "subhead": "În timp ce marile puteri negociază pauze de sărbători pe fondul violențelor, sistemele artificiale dobândesc percepție senzorială directă.",
+        "artCaption": "Planșa Editorială 20: Geometrie fracturată ce simbolizează negocierile diplomatice intersectate de fluxuri digitale de date senzoriale.",
+        "paragraphs": [
+          "Paradoxul diplomației contemporane constă în refugiul său în temporalități simbolice. În vreme ce inițiativele de încetare a focului de Crăciun și Anul Nou între Ucraina și Rusia sunt schițate sub influența noilor tranziții politice, realitatea brutală a războiului continuă să lovească autobuze de civili și infrastructuri strategice. Armistițiile proclamate pe ecrane oferă scurte răgazuri psihologice, dar mecanismele de uzură rămân neschimbate, subliniind discrepanța dintre declarațiile oficiale și supraviețuirea de zi cu zi.",
+          "În mod simultan, sistemele prin care civilizația își observă propria existență finalizează un salt structural. Apariția rețelelor multimodale capabile să proceseze sunetul, imaginea și geometria spațială în mod nativ—fără a le traduce mai întâi în aproximări textuale—marchează dispariția lentilelor intermediare. Când inteligența artificială nu mai fragmentează lumea fizică, ci o percepe fluid prin fluxuri continue de date, granița dintre spațiul concret și supravegherea algoritmică devine insesizabilă.",
+          "Marea provocare a finalului de an 2026 este gestionarea acestei contradicții: instituțiile noastre democratice rămân vulnerabile la breșe de securitate, blocaje administrative și violență extremistă, în timp ce instrumentele digitale ating o coerență vizuală aproape impecabilă. Dacă vom construi ochi sintetici capabili să cartografieze fiecare clădire și să certifice fiecare pixel, dar vom eșua în protejarea securității civice elementare, vom obține doar o imagine mai limpede a propriei noastre fragilități."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Technology Review, The Verge, arXiv CS.AI",
+        "people": [
+          {
+            "category": "Geopolitică",
+            "title": "Ucraina și Rusia semnalează susținerea pentru armistițiul de Crăciun și Anul Nou propus de Trump",
+            "why": "O pauză temporară a ostilităților poate facilita schimburile de prizonieri și aduce o ușurare indispensabilă civililor din zonele de conflict.",
+            "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Guvernanță",
+            "title": "Senatul SUA adoptă legea bugetară pentru a preveni blocarea guvernului federal",
+            "why": "Evitarea suspendării activității federale garantează plata funcționarilor, siguranța aeroportuară și funcționarea serviciilor publice esențiale.",
+            "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Cibernetică",
+            "title": "Pașapoartele prințului Harry, lui Meghan Markle și ale unor foști premieri, compromise într-o breșă de securitate",
+            "why": "Vulnerabilitățile grave din bazele de date vamale demonstrează că identitatea digitală a cetățenilor rămâne insuficient protejată la nivel global.",
+            "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Drepturi Civice",
+            "title": "O persoană ucisă într-un atac țintit asupra comunității musulmane la o moschee din Milwaukee",
+            "why": "Atacurile motivate de ură împotriva locașurilor de cult pun în lumină pericolul persistent al radicalizării extremiste asupra siguranței publice.",
+            "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Politică Globală",
+            "title": "Indonezia alege un nou vicepreședinte pe fondul unei anchete privind un presupus complot de spionaj",
+            "why": "Reconfigurările de putere și dosarele de spionaj intern din cea mai mare economie a Asiei de Sud-Est pot afecta stabilitatea regională.",
+            "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "IA Multimodală",
+            "title": "OpenAI anunță că modelul GPT-6.3 Astra înțelege nativ semnalele audio și video",
+            "takeaway": "Percepția nativă scade timpii de reacție și reduce erorile în sarcinile de analiză video și robotică avansată.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          },
+          {
+            "tag": "Modele Spațiale",
+            "title": "Creatorul jocului Pokémon Go lansează un model de inteligență artificială care reproduce lumea fizică",
+            "takeaway": "Cartografierea 3D accelerată transformă mediul fizic într-un model digital interactiv cu aplicații urbane masive.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Autenticitate Media",
+            "title": "Detectorul SynthID de la Google integrează verificarea metadatelor C2PA",
+            "takeaway": "Combinarea filigranelor invizibile cu certificatele criptografice oferă o barieră tehnică vitală împotriva dezinformării online.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+          },
+          {
+            "tag": "Reglementare",
+            "title": "Senatoarea Elizabeth Warren pregătește măsuri dure pentru giganții din industria inteligenței artificiale",
+            "takeaway": "Acțiunile comisiilor bancare și legislative vor stabili limitele concentrării economice în rândul marilor furnizori de infrastructură AI.",
+            "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+          },
+          {
+            "tag": "Audit Algoritmic",
+            "title": "Sunt rezultatele evaluărilor simple artefacte de design? Concluzii din auditul filtrelor de CV-uri bazate pe IA",
+            "takeaway": "Cercetarea demonstrează că trierea generativă a candidaților nu poate înlocui decizia umană fără a introduce distorsiuni majore.",
+            "url": "https://arxiv.org/abs/2612.15599"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><circle cx=\"400\" cy=\"225\" r=\"170\" stroke=\"#fbbf24\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.2\"/><circle cx=\"400\" cy=\"225\" r=\"110\" stroke=\"#fbbf24\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 4\"/><polygon points=\"260,330 400,100 540,330\" stroke=\"#fbbf24\" stroke-width=\"2.5\" fill=\"none\" opacity=\"0.85\"/><polygon points=\"280,310 400,130 520,310\" stroke=\"#dc2626\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.75\"/><line x1=\"80\" y1=\"225\" x2=\"720\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.4\"/><line x1=\"400\" y1=\"30\" x2=\"400\" y2=\"420\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.4\"/><rect x=\"385\" y=\"210\" width=\"30\" height=\"30\" fill=\"#dc2626\" opacity=\"0.9\" transform=\"rotate(45 400 225)\"/><circle cx=\"400\" cy=\"225\" r=\"6\" fill=\"#fbbf24\"/><path d=\"M160,370 L240,290 L320,350 L400,270 L480,350 L560,290 L640,370\" stroke=\"#fbbf24\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"/><line x1=\"220\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"520\" y1=\"120\" x2=\"580\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"400\" y=\"410\" font-family=\"monospace\" font-size=\"11\" fill=\"#fbbf24\" text-anchor=\"middle\" letter-spacing=\"4\" opacity=\"0.7\">AI TIMES ARCHIVE • DECEMBER 2026 • CODEX XXI</text></svg>"
     }
   }
 }
