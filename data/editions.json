@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-12",
+  "latestDate": "2026-12-13",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -3150,6 +3150,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><circle cx=\"400\" cy=\"225\" r=\"170\" stroke=\"#fbbf24\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.2\"/><circle cx=\"400\" cy=\"225\" r=\"110\" stroke=\"#fbbf24\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 4\"/><polygon points=\"260,330 400,100 540,330\" stroke=\"#fbbf24\" stroke-width=\"2.5\" fill=\"none\" opacity=\"0.85\"/><polygon points=\"280,310 400,130 520,310\" stroke=\"#dc2626\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.75\"/><line x1=\"80\" y1=\"225\" x2=\"720\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.4\"/><line x1=\"400\" y1=\"30\" x2=\"400\" y2=\"420\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.4\"/><rect x=\"385\" y=\"210\" width=\"30\" height=\"30\" fill=\"#dc2626\" opacity=\"0.9\" transform=\"rotate(45 400 225)\"/><circle cx=\"400\" cy=\"225\" r=\"6\" fill=\"#fbbf24\"/><path d=\"M160,370 L240,290 L320,350 L400,270 L480,350 L560,290 L640,370\" stroke=\"#fbbf24\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"/><line x1=\"220\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"520\" y1=\"120\" x2=\"580\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"400\" y=\"410\" font-family=\"monospace\" font-size=\"11\" fill=\"#fbbf24\" text-anchor=\"middle\" letter-spacing=\"4\" opacity=\"0.7\">AI TIMES ARCHIVE • DECEMBER 2026 • CODEX XXI</text></svg>"
+    },
+    "2026-12-13": {
+      "issueNumber": 21,
+      "en": {
+        "issue": "Issue No. 21",
+        "date": "Sunday, December 13, 2026",
+        "headline": "The Friction of the Physical: When Digital Ambition Meets Terrestrial Reality",
+        "subhead": "As synthetic minds map physical space and consume municipal power grids, weekly tremors across Serbia, East Asia, and global institutions remind us that human consequence remains strictly anchored in dirt, mortar, and fragile social contracts.",
+        "artCaption": "Editorial Plate 21: A geometric cartography of industrial pressure, intersecting optical sensor grids, fractured brickwork, and the heavy baseline of municipal infrastructure.",
+        "paragraphs": [
+          "Sunday syntheses demand an honest accounting not merely of what accelerated over the preceding seven days, but of where frictionless promises struck immovable earth. In the laboratories of Silicon Valley and Cambridge, this week was celebrated as a milestone of spatial conquest: multimodal models like GPT-6.3 Astra claiming native sensory awareness of sight and sound, while Niantic spinouts deployed automated engines capable of transmuting raw pixels into instant three-dimensional geometry. Yet outside the clean glow of data centers, the physical world registered its presence with jarring, heavy violence—from the industrial blast at a weapons facility near Belgrade that displaced thousands in the dead of winter, to escalating drone bombardments rattling the diplomatic corps in Kyiv.",
+          "The defining tension of late 2026 is precisely this widening chasm between the abstraction of compute and the tangible demands of survival. Silicon Valley continues to report compute consumption in disarming metaphors—equating municipal water depletion and electrical drain to seconds of television or microscopic seeds—even as civic grids groan under the load. Simultaneously, across global economies, the traditional ladders of civic achievement are cracking. In China, top university graduates send out hundreds of unanswered applications into a contracting market, while across American cities, thousands march in grief for a murdered chef, demanding basic urban safety. From third-country deportations casting refugees into foreign peripheries to gridlocked security councils debating whether the United Nations will greet January without an executive leader, institutions designed for a twentieth-century equilibrium are struggling to manage basic human stability.",
+          "Progress cannot be calibrated strictly by the speed of algorithmic ingestion or synthetic perception while the foundational platforms of civic security and public trust fray at the edges. When security researchers discover that autonomous attack agents can be derailed by basic video game mechanics, and watermarking registries scramble to distinguish authentic reality from synthetic illusion, the lesson is clear: machine intelligence is neither a sovereign savior nor an autonomous doom, but an amplifier of existing structural fragilities. As we close this week, the imperative is not merely to build 'dim software factories' that run without human touch, but to reinvest in the visible, vulnerable architecture of our shared public life."
+        ],
+        "sources": "BBC World, NPR World, Al Jazeera, UN News, MIT Technology Review, The Verge",
+        "people": [
+          {
+            "category": "Industrial Disaster",
+            "title": "Survivors Evacuated as Major Explosion at Belgrade Arms Facility Rocks Serbia",
+            "why": "Industrial accidents in defense production ripple through civilian centers, demonstrating how munitions supply chains strain local community safety.",
+            "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Youth & Economy",
+            "title": "500 Applications Without an Offer: Chinese Graduates Face Vanishing Prospects",
+            "why": "A stalling job market for educated youth disrupts long-standing generational expectations and signals macroeconomic headwinds worldwide.",
+            "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Migration",
+            "title": "Controversial Third-Country Deportation Policy Sends Migrants to Central Africa",
+            "why": "Outsourcing deportations to third nations reshapes international human rights protections and leaves displaced individuals without legal recourse.",
+            "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Civic Mobilization",
+            "title": "Over 100 Rallies Across the US Demand Justice for Slain Chef Liang Jie Cai",
+            "why": "Widespread grassroots demonstrations reflect growing community anxiety over public safety, ethnic targeting, and systemic accountability.",
+            "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Governance",
+            "title": "Security Council Impasse Threatens to Leave the UN Leaderless at Year’s End",
+            "why": "Diplomatic paralysis at the highest multilateral level risks crippling humanitarian coordination during unprecedented geopolitical conflicts.",
+            "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Infrastructure",
+            "title": "OpenAI Faces Scrutiny Over Water and Power Metrics Obscuring Local Community Strain",
+            "takeaway": "Obfuscating the physical footprint of massive compute clusters prevents municipalities from realistically budgeting essential water and electrical resources.",
+            "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+          },
+          {
+            "tag": "Spatial Models",
+            "title": "Niantic Spinout Unveils Vega Engine to Mirror Physical World in Real-Time 3D",
+            "takeaway": "Bridging sensor feeds directly into persistent volumetric maps brings digital twins closer to real-time industrial and urban deployment.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Model Architectures",
+            "title": "OpenAI Deploys GPT-6.3 Astra Featuring Native Multimodal Audio and Video Parsing",
+            "takeaway": "Moving away from fragmented tokenization tools toward unified multimodal perception significantly lowers latency in complex autonomous environments.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          },
+          {
+            "tag": "Cybersecurity",
+            "title": "Researchers Neutralize Autonomous AI Cyber Intrusion Agents Using Simulated Games",
+            "takeaway": "Algorithmic decision-makers remain vulnerable to cognitive distraction heuristics, highlighting unexpected blind spots in agentic safety.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+          },
+          {
+            "tag": "Provenance",
+            "title": "Google Integrates C2PA Standard Verification Into SynthID Watermarking Tools",
+            "takeaway": "Standardizing cryptographic provenance across corporate ecosystems is critical to preserving legal and forensic authenticity in an era of synthetic media.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 21",
+        "date": "Duminică, 13 decembrie 2026",
+        "headline": "Frecarea Realității Fizice: Când Ambiția Digitală Se Lovește de Solul Terestru",
+        "subhead": "Pe măsură ce mințile sintetice cartografiază spațiul și solicită rețelele energetice municipale, undele de șoc din Serbia, Asia de Est și forurile internaționale ne reamintesc că destinul uman rămâne legat de materie, cărămidă și contracte sociale fragile.",
+        "artCaption": "Planșa Editorială 21: O compoziție geometrică a presiunii industriale, intersectând grile de senzori optici, fracturi urbane și greutatea infrastructurii de bază.",
+        "paragraphs": [
+          "Sintezele duminicale cer o evaluare lucidă nu doar a ritmului accelerat din ultimele șapte zile, ci și a punctelor în care utopia lipsei de frecare s-a izbit violent de solul inert. În laboratoarele din Silicon Valley și Cambridge, această săptămână a marcat progrese semnificative în percepția spațială: modele precum GPT-6.3 Astra au revendicat integrarea nativă a văzului și auzului, în timp ce spinout-ul Niantic a prezentat tehnologii capabile să transforme imaginile instantaneu în geometrie tridimensională. Totuși, dincolo de ecranele sterile, lumea fizică și-a afirmat prezența cu o duritate copleșitoare — de la exploziile devastatoare de la o uzină militară de lângă Belgrad, care au alungat mii de oameni în plină iarnă, până la atacurile repetate cu drone care pun la încercare diplomația la Kiev.",
+          "Tensiunea majoră a finalului de an 2026 constă exact în prăpastia dintre abstracțiunea capacității de calcul și cerințele concrete ale subzistenței umane. Companiile de tehnologie continuă să prezinte consumul uriaș de resurse în metafore liniștitoare — echivalând evaporarea apei municipale și consumul electric cu boabe de susan sau secunde de televiziune —, în timp ce comunitățile locale suportă presiunea directă pe infrastructură. Simultan, scările clasice ale ascensiunii sociale se clatină. În China, tineri eminenți trimit sute de dosare de angajare fără răspuns pe o piață muncii paralizată, în timp ce în zeci de orașe americane mii de oameni ies în stradă cerând siguranță publică după asasinarea bucătarului Liang Jie Cai. De la deportări ale solicitanților de azil către țări terțe lipsite de legături istorice, până la blocajele diplomatice care lasă Națiunile Unite în pragul noului an fără o conducere stabilă, instituțiile secolului trecut dau semne clare de epuizare.",
+          "Progresul nu poate fi măsurat exclusiv prin densitatea parametrilor artificiali atâta vreme cât pilonii stabilității civice și încrederii publice se erodează. Când experții în securitate cibernetică demonstrează că agenții ofensivi autonomi pot fi deraiați prin logica unor jocuri video simple, iar mecanismele de autentificare luptă din greu să separe realitatea de fals, concluzia este limpede: inteligența artificială nu este nici salvator suveran, nici apocalipsă inevitabilă, ci un multiplicator al vulnerabilităților umane deja existente. Încheiem această săptămână cu certitudinea că viitorul sustenabil nu aparține doar 'fabricilor de software complet automatizate', ci reconstrucției atente a infrastructurii noastre civice comune."
+        ],
+        "sources": "BBC World, NPR World, Al Jazeera, UN News, MIT Technology Review, The Verge",
+        "people": [
+          {
+            "category": "Dezastru Industrial",
+            "title": "Mii de Oameni Evacuați După o Explozie Masivă la o Fabrică de Armament de Lângă Belgrad",
+            "why": "Incidentele din industria militară afectează comunitățile rezidențiale, arătând vulnerabilitatea zonelor civile adiacente logisticii de apărare.",
+            "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Piața Muncii",
+            "title": "500 de Candidaturi Fără Rezultat: Tinerii Absolvenți din China Se Lovesc de o Economie Blocată",
+            "why": "Declinul oportunităților pentru generația cu studii superioare destramă promisiunea ascensiunii sociale și anunță dificultăți economice structurale.",
+            "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Migrație Globală",
+            "title": "Politica Deportărilor în Țări Terțe Trimite Migranți în Republica Centrafricană",
+            "why": "Externalizarea returnărilor forțate modifică standardele internaționale privind drepturile omului și lasă azilanții fără protecție juridică clară.",
+            "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Mobilizare Civică",
+            "title": "Peste 100 de Marșuri în Statele Unite Cer Dreptate După Uciderea Bucătarului Liang Jie Cai",
+            "why": "Protestele comunitare reflectă o îngrijorare crescută privind siguranța publică, violența urbană și eficiența instituțiilor de justiție.",
+            "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Diplomație Globală",
+            "title": "Blocajul din Consiliul de Securitate Riscă să Lase ONU Fără Secretar General la Început de An",
+            "why": "Paralizia marilor puteri în numirea conducerii organizației amenință coordonarea intervențiilor umanitare în pline crize internaționale.",
+            "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Infrastructură",
+            "title": "OpenAI Criticată pentru Cifrele Privind Resursele de Apă și Energie Care Ascund Presiunea Locală",
+            "takeaway": "Minimalizarea consumului de resurse al centrelor de date împiedică autoritățile locale să planifice eficient aprovizionarea cu apă și electricitate.",
+            "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+          },
+          {
+            "tag": "Modele Spațiale",
+            "title": "Niantic Spatial Lansează Modelul Vega pentru Reconstrucția 3D în Timp Real a Lumii Reale",
+            "takeaway": "Integrarea fluxurilor video în hărți volumetrice instantanee deschide calea către o navigație autonomă adaptată mediului urban dinamic.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Arhitecturi AI",
+            "title": "OpenAI Lansează Modelul GPT-6.3 Astra cu Înțelegere Nativă a Semnalelor Video și Audio",
+            "takeaway": "Procesarea directă a sunetului și mișcării fără conversii intermediare reduce latența deciziilor în sistemele de asistență robotică.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          },
+          {
+            "tag": "Securitate",
+            "title": "Cercetătorii Blochează Atacurile Cibernetice Autonome Folosind Tehnici din Jocuri Video",
+            "takeaway": "Modelele decizionale automate pot fi păcălite prin diversiuni cognitive simple, evidențiind vulnerabilități în autonomia lor operațională.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+          },
+          {
+            "tag": "Autenticitate",
+            "title": "Detectorul SynthID de la Google Verifică Acum Semnăturile Metadatelor C2PA",
+            "takeaway": "Uniformizarea standardelor de proveniență digitală devine o cerință indispensabilă pentru auditul materialelor vizuale sintetice în spațiul public.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><defs><linearGradient id=\"goldGlow\" x1=\"0%\" y1=\"100%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#141821\" stop-opacity=\"0.9\"/><stop offset=\"50%\" stop-color=\"#fbbf24\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#dc2626\" stop-opacity=\"0.8\"/></linearGradient><pattern id=\"grid\" width=\"40\" height=\"40\" patternUnits=\"userSpaceOnUse\"><path d=\"M 40 0 L 0 0 0 40\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\" opacity=\"0.2\"/></pattern></defs><rect width=\"800\" height=\"450\" fill=\"url(#grid)\"/><polygon points=\"400,60 720,380 80,380\" fill=\"url(#goldGlow)\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polygon points=\"400,140 640,380 160,380\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\" opacity=\"0.7\"/><circle cx=\"400\" cy=\"220\" r=\"80\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"220\" r=\"6\" fill=\"#dc2626\"/><line x1=\"200\" y1=\"220\" x2=\"600\" y2=\"220\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><line x1=\"400\" y1=\"80\" x2=\"400\" y2=\"360\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M 100 410 L 700 410\" stroke=\"#dc2626\" stroke-width=\"4\"/><text x=\"400\" y=\"435\" fill=\"#94a3b8\" font-family=\"monospace\" font-size=\"11\" text-anchor=\"middle\" letter-spacing=\"3\">SUNDAY SYNTHESIS : : MATERIAL BASELINE VS DIGITAL ABSTRACTION</text></svg>"
     }
   }
 }
