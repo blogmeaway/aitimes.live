@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-13",
+  "latestDate": "2026-12-14",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -3308,6 +3308,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><defs><linearGradient id=\"goldGlow\" x1=\"0%\" y1=\"100%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#141821\" stop-opacity=\"0.9\"/><stop offset=\"50%\" stop-color=\"#fbbf24\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#dc2626\" stop-opacity=\"0.8\"/></linearGradient><pattern id=\"grid\" width=\"40\" height=\"40\" patternUnits=\"userSpaceOnUse\"><path d=\"M 40 0 L 0 0 0 40\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\" opacity=\"0.2\"/></pattern></defs><rect width=\"800\" height=\"450\" fill=\"url(#grid)\"/><polygon points=\"400,60 720,380 80,380\" fill=\"url(#goldGlow)\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polygon points=\"400,140 640,380 160,380\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\" opacity=\"0.7\"/><circle cx=\"400\" cy=\"220\" r=\"80\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"220\" r=\"6\" fill=\"#dc2626\"/><line x1=\"200\" y1=\"220\" x2=\"600\" y2=\"220\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><line x1=\"400\" y1=\"80\" x2=\"400\" y2=\"360\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M 100 410 L 700 410\" stroke=\"#dc2626\" stroke-width=\"4\"/><text x=\"400\" y=\"435\" fill=\"#94a3b8\" font-family=\"monospace\" font-size=\"11\" text-anchor=\"middle\" letter-spacing=\"3\">SUNDAY SYNTHESIS : : MATERIAL BASELINE VS DIGITAL ABSTRACTION</text></svg>"
+    },
+    "2026-12-14": {
+      "issueNumber": 22,
+      "en": {
+        "issue": "Issue No. 22",
+        "date": "Monday, December 14, 2026",
+        "headline": "The Architecture of Strain: Infrastructure, Isolation, and the Digital Mirror",
+        "subhead": "As physical shocks and assertive borders shake global stability, our automated systems race to map, verify, and contain the fracture.",
+        "artCaption": "Editorial Plate 22: Minimalist geometric vectors illustrating tectonic geological displacement intersecting with precise digital gridlines.",
+        "paragraphs": [
+          "Monday morning arrives under the weight of tectonic and political fractures across the globe. From the freezing rubble in northwestern China following a devastating earthquake to the mounting casualties from industrial explosions in Serbia, physical vulnerability remains an unyielding constant of the human condition. Simultaneously, geopolitical fault lines harden as the Trump administration signals an assertive 'America First' posture ahead of the G20 summit, explicitly declaring the twilight of traditional globalism.",
+          "Yet, beneath these macro headlines, a parallel transformation unfolds within our computational systems. As reported across recent artificial intelligence literature and development logs, researchers are racing to establish cryptographic rigor, native multi-modal processing like OpenAI's GPT-6.3 Astra, and spatial mapping models like Niantic's Vega. These tools are no longer mere novelties; they represent desperate attempts to mirror, understand, and manage an increasingly volatile physical reality. Whether it is autonomous agents deploying video games to distract cyberattacks or algorithms attempting to formalize complex mathematics, the digital sphere is furiously building defenses against real-world chaos.",
+          "The underlying tension of our era is clear: we possess unprecedented technological capability to map and simulate the world, yet our political and physical foundations remain perilously fragile. For everyday citizens, the takeaway is an urgent call for structural resilience. As automated factories, energy transparency demands, and geopolitical realignments reshape our daily routines, humanity must ensure that our digital mirrors do not blind us to the physical needs of our communities."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Global Disaster",
+            "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+            "why": "Highlights the ongoing vulnerability of human settlements to sudden natural disasters under severe weather conditions.",
+            "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+            "why": "Signals a profound shift in international diplomacy and trade policies that will directly affect global markets and alliances.",
+            "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
+          },
+          {
+            "category": "Industrial Safety",
+            "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+            "why": "Demonstrates how industrial accidents can uproot entire communities and strain emergency infrastructure overnight.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Civic Leadership",
+            "title": "Nithya Raman sworn in as Los Angeles mayor",
+            "why": "Marks a change in municipal leadership for a major urban center facing acute social and economic challenges.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss"
+          },
+          {
+            "category": "Civil Rights",
+            "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+            "why": "Draws attention to sectarian violence and the social safety of minority populations in rapidly developing nations.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Models & Audio",
+            "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+            "takeaway": "Natively processing audio and video removes traditional pipeline friction, signaling a leap toward seamless multi-modal AI integration.",
+            "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+          },
+          {
+            "tag": "Cybersecurity",
+            "title": "Researchers derailed AI cyberattacks with video games",
+            "takeaway": "Using game environments to distract malicious AI agents highlights novel behavioral countermeasures for autonomous cyber threats.",
+            "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+          },
+          {
+            "tag": "Spatial Computing",
+            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "takeaway": "Niantic's Vega model accelerates 3D environment mapping from sensor data, pushing augmented reality infrastructure closer to real-time utility.",
+            "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+          },
+          {
+            "tag": "Verification",
+            "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+            "takeaway": "Integrating C2PA standards into detection tools improves cross-platform provenance tracking for synthetic media.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Formal Verification",
+            "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+            "takeaway": "Rigorous auditing of automated mathematical proofs ensures that machine-generated formal objects correctly reflect intended human concepts.",
+            "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 22",
+        "date": "Luni, 14 decembrie 2026",
+        "headline": "Arhitectura Tensiunii: Infrastructură, Izolare și Oglinda Digitală",
+        "subhead": "Pe măsură ce șocurile fizice și granițele ferme zguduie stabilitatea globală, sistemele noastre automate se întrec în a cartografia, verifica și conține fractura.",
+        "artCaption": "Planșa Editorială 22: Vectori geometrici minimalisti ilustrând deplasarea tectonică geologică intersectată cu linii digitale precise.",
+        "paragraphs": [
+          "Dimineața de luni sosește sub povara fracturilor tectonice și politice de pe glob. De la dărâmăturile înghețate din nord-vestul Chinei în urma unui cutremur devastator, până la bilanțul în creștere al victimelor din exploziile industriale din Serbia, vulnerabilitatea fizică rămâne o constantă implacabilă a condiției umane. Simultan, liniile de falie geopolitice se întăresc, administrația Trump semnalând o poziție asertivă de tip „America First” înaintea summitului G20, declarând explicit apusul globalizării tradiționale.",
+          "Totuși, sub aceste titluri macro, o transformare paralelă se desfășoară în sistemele noastre computaționale. Așa cum rezumă literatura recentă privind inteligența artificială, cercetătorii se întrec în stabilirea rigorii criptografice, a procesării multimodale native precum GPT-6.3 Astra de la OpenAI și a modelelor de cartografiere spațială precum Vega de la Niantic. Aceste instrumente nu mai sunt simple noutăți; ele reprezintă încercări disperate de a oglindi, înțelege și gestiona o realitate fizică din ce în ce mai volatilă.",
+          "Tensiunea subiacentă a epocii noastre este clară: posedăm o capacitate tehnologică fără precedent de a cartografia și simula lumea, în timp ce fundamentele noastre politice și fizice rămân periculos de fragile. Pentru cetățenii de rând, concluzia este un apel urgent la reziliență structurală, asigurându-ne că oglinzile noastre digitale nu ne orbesc în fața nevoilor fizice ale comunităților."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Dezastru Global",
+            "title": "Cutremurul din China ucide 61 de oameni în timp ce salvatorii caută supraviețuitori pe o vreme geroasă",
+            "why": "Subliniază vulnerabilitatea continuă a așezărilor umane în fața dezastrelor naturale bruște în condiții meteorologice severe.",
+            "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Era globalizării s-a încheiat, spune administrația Trump înaintea summitului G20",
+            "why": "Semnalează o schimbare profundă în diplomația internațională și politicile comerciale care vor afecta direct piețele și alianțele globale.",
+            "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
+          },
+          {
+            "category": "Siguranță Industrială",
+            "title": "Bilanțul morților în urma exploziei din Serbia crește la 14, mii de oameni fiind în continuare strămutați",
+            "why": "Demonstrează modul în care accidentele industriale pot dezrădăcina comunități întregi și pot suprasolicita infrastructura de urgență peste noapte.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Conducere Civică",
+            "title": "Nithya Raman a depus jurământul ca primar al orașului Los Angeles",
+            "why": "Marchează o schimbare în conducerea municipală a unui mare centru urban care se confruntă cu provocări sociale și economice acute.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss"
+          },
+          {
+            "category": "Drepturile Civile",
+            "title": "„Uciderea” studenților la fermă marchează un alt an sumbru pentru musulmanii din India",
+            "why": "Atrage atenția asupra violenței sectare și a siguranței sociale a populațiilor minoritare din națiunile în curs de dezvoltare rapidă.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Modele și Audio",
+            "title": "OpenAI spune că GPT-6.3 Astra înțelege acum în mod nativ video și audio",
+            "takeaway": "Procesarea nativă a conținutului audio și video elimină fricțiunea conductelor tradiționale, semnalând un salt către o integrare multimodală fluidă a IA.",
+            "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+          },
+          {
+            "tag": "Securitate Cibernetică",
+            "title": "Cercetătorii au deturnat atacurile cibernetice ale IA folosind jocuri video",
+            "takeaway": "Utilizarea mediilor de joc pentru a distrage agenții IA malțioși evidențiază măsuri de contracarare comportamentală inovatoare pentru amenințările cibernetice autonome.",
+            "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+          },
+          {
+            "tag": "Calcul Spațial",
+            "title": "Creatorul Pokémon Go a construit un model de IA care oglindește lumea reală",
+            "takeaway": "Modelul Vega al companiei Niantic accelerează cartografierea mediului 3D din datele senzorilor, aducând infrastructura de realitate augmentată mai aproape de utilitatea în timp real.",
+            "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+          },
+          {
+            "tag": "Verificare",
+            "title": "Detectorul SynthID al Google verifică acum metadatele C2PA",
+            "takeaway": "Integrarea standardelor C2PA în instrumentele de detectare îmbunătățește urmărirea provenienței pe mai multe platforme pentru conținutul sintetic.",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          },
+          {
+            "tag": "Verificare Formală",
+            "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+            "takeaway": "Auditul riguros al demonstrațiilor matematice automate asigură că obiectele formale generate de mașini reflectă corect conceptele umane vizate.",
+            "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M100 350 L300 150 L500 280 L700 100\" stroke=\"#dc2626\" stroke-width=\"3\" fill=\"none\"/><path d=\"M150 400 L350 200 L550 330 L750 150\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-dasharray=\"6 6\" fill=\"none\"/><circle cx=\"300\" cy=\"150\" r=\"8\" fill=\"#fbbf24\"/><circle cx=\"500\" cy=\"280\" r=\"8\" fill=\"#dc2626\"/><circle cx=\"700\" cy=\"100\" r=\"8\" fill=\"#fbbf24\"/><line x1=\"300\" y1=\"150\" x2=\"300\" y2=\"400\" stroke=\"#ffffff\" stroke-opacity=\"0.1\" stroke-dasharray=\"2 4\"/><line x1=\"500\" y1=\"280\" x2=\"500\" y2=\"400\" stroke=\"#ffffff\" stroke-opacity=\"0.1\" stroke-dasharray=\"2 4\"/><text x=\"60\" y=\"80\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"14\" letter-spacing=\"2\">AI TIMES — PLATE 22</text><text x=\"60\" y=\"410\" fill=\"#ffffff\" fill-opacity=\"0.5\" font-family=\"monospace\" font-size=\"12\">STRUCTURAL STRAIN &amp; DIGITAL MAPPING // 2026</text></svg>"
     }
   }
 }
