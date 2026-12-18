@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-17",
+  "latestDate": "2026-12-18",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -3782,6 +3782,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"skyGrad\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#0b0f19\"/><stop offset=\"60%\" stop-color=\"#141821\"/><stop offset=\"100%\" stop-color=\"#1f2937\"/></linearGradient><linearGradient id=\"goldGlow\" x1=\"0\" y1=\"1\" x2=\"0\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#fbbf24\" stop-opacity=\"0.8\"/><stop offset=\"100%\" stop-color=\"#fbbf24\" stop-opacity=\"0.05\"/></linearGradient><linearGradient id=\"crimsonBeam\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#dc2626\" stop-opacity=\"0.9\"/><stop offset=\"100%\" stop-color=\"#991b1b\" stop-opacity=\"0.2\"/></linearGradient></defs><rect width=\"800\" height=\"450\" fill=\"url(#skyGrad)\"/><g opacity=\"0.2\"><line x1=\"50\" y1=\"0\" x2=\"50\" y2=\"450\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"150\" y1=\"0\" x2=\"150\" y2=\"450\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"250\" y1=\"0\" x2=\"250\" y2=\"450\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"350\" y1=\"0\" x2=\"350\" y2=\"450\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"450\" y1=\"0\" x2=\"450\" y2=\"450\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"550\" y1=\"0\" x2=\"550\" y2=\"450\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"650\" y1=\"0\" x2=\"650\" y2=\"450\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"750\" y1=\"0\" x2=\"750\" y2=\"450\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"0\" y1=\"100\" x2=\"800\" y2=\"100\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"0\" y1=\"200\" x2=\"800\" y2=\"200\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"0\" y1=\"300\" x2=\"800\" y2=\"300\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/><line x1=\"0\" y1=\"400\" x2=\"800\" y2=\"400\" stroke=\"#4b5563\" stroke-width=\"0.5\" stroke-dasharray=\"3,3\"/></g><path d=\"M-20 340 L180 260 L420 380 L620 230 L820 310 L820 450 L-20 450 Z\" fill=\"#0d1117\"/><path d=\"M-20 380 L220 310 L500 410 L680 290 L820 360 L820 450 L-20 450 Z\" fill=\"#080b10\" opacity=\"0.7\"/><polygon points=\"260,330 380,80 440,80 560,330 480,330 410,160 340,330\" fill=\"url(#goldGlow)\"/><line x1=\"410\" y1=\"60\" x2=\"410\" y2=\"340\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-opacity=\"0.6\"/><polygon points=\"120,450 160,280 210,280 240,450\" fill=\"#1e293b\"/><polygon points=\"580,450 630,250 670,250 710,450\" fill=\"#1e293b\"/><path d=\"M80 220 L280 140 L400 240\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"6,4\" opacity=\"0.85\"/><path d=\"M420 240 L580 120 L740 200\" fill=\"none\" stroke=\"url(#crimsonBeam)\" stroke-width=\"2.5\"/><circle cx=\"410\" cy=\"80\" r=\"8\" fill=\"#fbbf24\"/><circle cx=\"410\" cy=\"80\" r=\"16\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.4\"/><circle cx=\"410\" cy=\"80\" r=\"28\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"0.5\" opacity=\"0.2\"/><circle cx=\"280\" cy=\"140\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"580\" cy=\"120\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"160\" cy=\"280\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"650\" cy=\"250\" r=\"3.5\" fill=\"#94a3b8\"/><line x1=\"0\" y1=\"320\" x2=\"800\" y2=\"320\" stroke=\"#fbbf24\" stroke-width=\"0.75\" stroke-opacity=\"0.35\"/><rect x=\"30\" y=\"30\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.5\"/><text x=\"52\" y=\"40\" fill=\"#94a3b8\" font-family=\"monospace\" font-size=\"9\" letter-spacing=\"1.5\" opacity=\"0.7\">AI TIMES ARCHIVE • ISSUE 24</text><text x=\"750\" y=\"430\" fill=\"#64748b\" font-family=\"monospace\" font-size=\"8\" text-anchor=\"end\">SYNTHETIC/HUMAN RATIO &gt; 1.00</text></svg>"
+    },
+    "2026-12-18": {
+      "issueNumber": 25,
+      "en": {
+        "issue": "Issue No. 25",
+        "date": "Friday, December 18, 2026",
+        "headline": "The Silent Inversion: When Synthetic Fleets Outnumber the Living",
+        "subhead": "As automated agents cross the numerical threshold online, our energy grids and legal architectures face the friction of physical reality.",
+        "artCaption": "Editorial Plate 25: A schematic convergence of computational gridlines and fracturing mechanical balance, rendered in slate, gold, and crimson.",
+        "paragraphs": [
+          "A quiet threshold was breached this week: data confirms that synthetic entities—automated agents, web crawlers, and machine operators—now outnumber biological human beings across the open internet. Almost concurrently, cybersecurity observatories report an unprecedented wave of digital breaches, while energy planners from Louisiana to Brazil confront the staggering physical invoice of compute, demanding dedicated gas turbines and heavy grid allocations just to keep generative engines warm. The digital realm is no longer an auxiliary layer of human communication; it has transformed into a self-reinforcing synthetic ecology.",
+          "The friction between autonomous momentum and institutional governance is turning visceral. While the European Union attempts to curb dopamine-harvesting architectures with record multi-billion fines against algorithmic retention loops, the United States legislature found itself overriding presidential authority over transparency records in a rare reaffirmation of public oversight. Yet behind legislative chambers and courtroom dockets, the ground is shifting faster than statutory ink can dry: computer vision models reconstruct shredded secrets from pen tremors, encrypted envelopes face computational expiration dates, and autonomous workplace agents transition from polite digital assistants into decisive coworkers operating without human sign-off.",
+          "This double acceleration—runaway computational appetite colliding with planetary and legal boundaries—marks the true contour of late 2026. We are constructing an infrastructure that consumes physical resources at industrial scale to populate an immaterial commons where human voices are already in the statistical minority. Retaining civic sovereignty now requires confronting this inversion directly: recognizing that an internet built for autonomous processes must be governed by boundaries anchored in human dignity and collective restraint."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Technology Review, The Verge, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Governance",
+            "title": "US Congress overrides presidential veto on Epstein transparency files",
+            "why": "The rare congressional override marks a major legal milestone for victim advocacy and executive accountability.",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Digital Safety",
+            "title": "Unprecedented spike in global cyber-attacks disrupts critical services",
+            "why": "A rapid surge in automated hacking directly endangers consumer banking, supply chains, and hospital infrastructure.",
+            "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Tech Regulation",
+            "title": "EU fines TikTok $2 billion over addictive feed design and autoplay",
+            "why": "Regulators are setting a precedent by directly punishing algorithmic product designs built to trap user attention.",
+            "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+          },
+          {
+            "category": "Energy & Climate",
+            "title": "Data center boom in Brazil sparks concerns over natural gas emissions",
+            "why": "Expanding tech facilities threaten local clean-energy targets by reviving demand for fossil-fuel power generation.",
+            "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
+          },
+          {
+            "category": "Institutional Reform",
+            "title": "British Prime Minister proposes abolishing unelected House of Lords",
+            "why": "Replacing the 700-year-old upper chamber with an elected senate could fundamentally reshape UK democracy.",
+            "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Ecology of the Web",
+            "title": "Bots officially outnumber humans on the public internet",
+            "takeaway": "When non-human actors dominate network traffic, human attention becomes an anomaly in an automated data economy.",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+          },
+          {
+            "tag": "Compute Infrastructure",
+            "title": "Meta data center in Louisiana requires seven new gas-fired power plants",
+            "takeaway": "The insatiable electricity appetite of advanced clusters is turning tech firms into major drivers of fossil expansion.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+          },
+          {
+            "tag": "Surveillance Risk",
+            "title": "Viral tests show GPT-6.3 Astra decoding handwriting and PINs from subtle motion",
+            "takeaway": "Subtle behavioral micro-signals captured on cameras are becoming legible vulnerabilities for frontier visual models.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+          },
+          {
+            "tag": "Cryptographic Privacy",
+            "title": "Signal Foundation warns AI capabilities could break private messaging by 2028",
+            "takeaway": "Endpoint machine intelligence threatens to invalidate mathematical guarantees of communication privacy within years.",
+            "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+          },
+          {
+            "tag": "Enterprise Agents",
+            "title": "ArXiv report maps transition of AI agents from assistants to autonomous coworkers",
+            "takeaway": "Agent autonomy shifts organizational liability from individual workers to complex algorithmic decision pipelines.",
+            "url": "https://arxiv.org/abs/2612.27320"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 25",
+        "date": "Vineri, 18 decembrie 2026",
+        "headline": "Inversiunea tăcută: Când mașinile devin majoritare în spațiul public",
+        "subhead": "Pe măsură ce agenții sintetici depășesc numeric utilizatorii umani online, infrastructura fizică și legile noastre se confruntă cu limitele realității.",
+        "artCaption": "Planșa Editorială 25: O convergență schematică între rețele computaționale și echilibre mecanice în derivă, realizată în ardezie, aur și purpuriu.",
+        "paragraphs": [
+          "Un prag discret, dar decisiv, a fost depășit în această săptămână: datele confirmă că entitățile sintetice — boții autonomi, sistemele de indexare și operatorii mașină — îi depășesc pentru prima dată numeric pe oamenii conectați la internetul deschis. Concomitent, observatoarele de securitate cibernetică înregistrează un val fără precedent de ofensive digitale automatizate, în timp ce furnizorii de energie din Louisiana până în Brazilia primesc factura brută a calculului intensiv, cerând reactivarea turbinelor pe gaz fosil doar pentru a menține în funcțiune centrele generative.",
+          "Tensiunea dintre această inerție tehnologică și cadrele democratice devine palpabilă. În timp ce Uniunea Europeană aplică amenzi record de miliarde împotriva algoritmilor concepuți să inducă dependență psihologică, Congresul american a trecut peste vetoul prezidențial într-un rar act de reinstaurare a transparenței publice. Cu toate acestea, dincolo de sălile legislative, terenul faptic se transformă mai rapid decât cerneala codurilor de legi: modelele de vedere computațională decodifică mișcările infime ale pixului pentru a citi documente mărunțite, iar agenții organizaționali trec de la rolul de asistenți la cel de colegi autonomi fără aprobare umană prealabilă.",
+          "Această dublă accelerație — pofta energetică de nestăvilit și erodarea lentă a spațiului privat — trasează conturul real al finalului de an 2026. Clădim o infrastructură grea care arde resurse naturale la scară industrială pentru a susține un teritoriu imaterial în care vocile noastre devin o minoritate statistică. Protejarea autonomiei umane cere acum o confruntare lucidă cu această inversare: înțelegerea faptului că un spațiu digital colonizat de mașini trebuie supus unor limite ancorate ferm în demnitatea colectivă."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Technology Review, The Verge, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Guvernanță",
+            "title": "Congresul SUA anulează vetoul prezidențial privind desecretizarea dosarelor Epstein",
+            "why": "Depășirea rară a vetoului executiv marchează un moment crucial pentru transparența instituțională și drepturile victimelor.",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Cibernetică",
+            "title": "Val istoric de atacuri cibernetice paralizează servicii publice și companii mari",
+            "why": "Creșterea vertiginoasă a atacurilor automatizate pune în pericol direct băncile, spitalele și lanțurile de aprovizionare.",
+            "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Reglementare Digitală",
+            "title": "Uniunea Europeană amendează TikTok cu 2 miliarde de dolari pentru design adictiv",
+            "why": "Autoritățile sancționează pentru prima dată la scară majoră mecanismele de reținere forțată a atenției tinerilor.",
+            "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+          },
+          {
+            "category": "Energie și Climă",
+            "title": "Explozia centrelor de date din Brazilia stârnește temeri privind emisiile de gaz",
+            "why": "Cererea masivă de curent a industriei AI riscă să compromită tranziția verde prin reintroducerea combustibililor fosili.",
+            "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
+          },
+          {
+            "category": "Reformă Instituțională",
+            "title": "Premierul britanic propune desființarea Camerei Lorzilor nealese",
+            "why": "Înlocuirea camerei superioare vechi de 700 de ani cu un Senat ales ar transforma profund sistemul politic britanic.",
+            "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Ecologia Rețelei",
+            "title": "Boții îi depășesc oficial ca număr pe oamenii conectați la internet",
+            "takeaway": "Când actorii artificiali devin majoritari, atenția umană rămâne o simplă resursă pasivă într-un ecosistem automatizat.",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+          },
+          {
+            "tag": "Infrastructură Energetică",
+            "title": "Centrul de date Meta din Louisiana necesită șapte noi centrale electrice pe gaz",
+            "takeaway": "Apetitul energetic al marilor modele AI transformă corporațiile din tehnologie în principali clienți ai industriei fosile.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+          },
+          {
+            "tag": "Risc de Supraveghere",
+            "title": "Testele virale arată cum GPT-6.3 Astra poate deduce coduri PIN și scris de mână din imagini",
+            "takeaway": "Micromișcările comportamentale filmate întâmplător devin puncte de vulnerabilitate critică în fața vederii sintetice.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+          },
+          {
+            "tag": "Confidențialitate",
+            "title": "Fundația Signal avertizează că inteligența artificială poate lichida mesajele private în doi ani",
+            "takeaway": "Capacitățile automate de intruziune amenință să facă caducă protecția matematică a conversațiilor particulare.",
+            "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+          },
+          {
+            "tag": "Agenți Organizaționali",
+            "title": "Raport ArXiv: Agenții AI trec de la statutul de asistenți la cel de colegi independenți",
+            "takeaway": "Autonomia agenților transferă responsabilitatea juridică de la angajatul uman la algoritmi opaci de decizie.",
+            "url": "https://arxiv.org/abs/2612.27320"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><circle cx=\"400\" cy=\"225\" r=\"160\" stroke=\"#fbbf24\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.2\" stroke-dasharray=\"4 6\"/><path d=\"M100 380 L280 140 L520 140 L700 380 Z\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"280\" y1=\"140\" x2=\"280\" y2=\"380\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"2 4\"/><line x1=\"520\" y1=\"140\" x2=\"520\" y2=\"380\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-dasharray=\"2 4\"/><line x1=\"100\" y1=\"380\" x2=\"700\" y2=\"380\" stroke=\"#475569\" stroke-width=\"2.5\"/><g stroke=\"#dc2626\" stroke-width=\"2\"><line x1=\"220\" y1=\"220\" x2=\"320\" y2=\"220\"/><line x1=\"270\" y1=\"180\" x2=\"270\" y2=\"260\"/><circle cx=\"270\" cy=\"220\" r=\"26\" fill=\"none\" stroke-width=\"1.5\"/></g><g stroke=\"#fbbf24\" stroke-width=\"2\"><line x1=\"480\" y1=\"220\" x2=\"580\" y2=\"220\"/><line x1=\"530\" y1=\"180\" x2=\"530\" y2=\"260\"/><polygon points=\"530,195 555,245 505,245\" fill=\"none\" stroke-width=\"1.5\"/></g><circle cx=\"400\" cy=\"140\" r=\"6\" fill=\"#fbbf24\"/><circle cx=\"400\" cy=\"380\" r=\"6\" fill=\"#dc2626\"/><line x1=\"400\" y1=\"140\" x2=\"400\" y2=\"380\" stroke=\"#f8fafc\" stroke-width=\"1\" opacity=\"0.4\"/><path d=\"M280 280 C340 310, 460 310, 520 280\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.8\"/><text x=\"400\" y=\"80\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"monospace\" font-size=\"11\" letter-spacing=\"4\">PARITY THRESHOLD // BOT MAJORITY INDEX 2026</text><text x=\"130\" y=\"410\" fill=\"#dc2626\" font-family=\"monospace\" font-size=\"10\" letter-spacing=\"2\">PHYSICAL INFRASTRUCTURE</text><text x=\"540\" y=\"410\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"10\" letter-spacing=\"2\">AUTONOMOUS WORKLOADS</text></svg>"
     }
   }
 }
