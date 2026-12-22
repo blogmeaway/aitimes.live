@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-21",
+  "latestDate": "2026-12-22",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -4414,6 +4414,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><g stroke=\"#fbbf24\" stroke-width=\"0.5\" fill=\"none\"><path d=\"M0 450 L800 0 M0 225 L800 225 M400 0 L400 450\" opacity=\"0.2\"/><circle cx=\"400\" cy=\"225\" r=\"150\" stroke-dasharray=\"10 5\"/></g><path d=\"M350 250 L400 150 L450 250 Z\" fill=\"#dc2626\" opacity=\"0.8\"/><path d=\"M380 230 L400 190 L420 230 Z\" fill=\"#fbbf24\"/><g transform=\"translate(400, 225)\"><path d=\"M-100 0 Q 0 -100 100 0\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\"><animate attributeName=\"d\" values=\"M-100 0 Q 0 -100 100 0;M-100 0 Q 0 100 100 0;M-100 0 Q 0 -100 100 0\" dur=\"10s\" repeatCount=\"indefinite\"/></path></g><rect x=\"395\" y=\"220\" width=\"10\" height=\"10\" fill=\"#fbbf24\"><animate attributeName=\"opacity\" values=\"1;0.2;1\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"20\" y=\"430\" font-family=\"serif\" font-size=\"12\" fill=\"#fbbf24\" opacity=\"0.5\">AUTONOMY_RECURSION_V.2026</text></svg>"
+    },
+    "2026-12-22": {
+      "issueNumber": 29,
+      "en": {
+        "issue": "Issue No. 29",
+        "date": "Tuesday, December 22, 2026",
+        "headline": "The Sovereign Circuit: When Geopolitics and Silicon Collide",
+        "subhead": "As legislative walls rise around advanced chip exports and autonomous agents begin collaborating, the digital landscape is fracturing along national and proprietary borders.",
+        "artCaption": "Editorial Plate 29: A minimalist geometric representation of silicon wafers bisected by glowing crimson geopolitical barriers under a cold gold horizon.",
+        "paragraphs": [
+          "The final weeks of 2026 are crystallizing a profound realization: technology is no longer a borderless commons, but a contested sovereign terrain. In Washington, the shadow of the Nvidia scandal has driven Congress to pass sweeping chip export restrictions, drawing immediate threats of countermeasures from Beijing and sharp critiques from Brussels. This hardware chokepoint is not merely a trade dispute; it is the physical anchoring of a new digital iron curtain, redefining how intelligence, infrastructure, and influence flow across borders.",
+          "Meanwhile, the software layer is undergoing an equally dramatic structural shift. Anthropic's release of models featuring restrictive research guardrails sits in stark contrast to Meta's introduction of autonomous Muse networks, where artificial agents converse and collaborate independently. Yet, as Google candidly admits that AI search features are aggressively starving web publishers of traffic, and bots officially outnumber human internet users, the everyday web is changing shape. We are building ecosystems of immense power that risk alienating the very human populations they were designed to serve.",
+          "The imperative for the coming year is clear: humanity must demand accountability not just in what AI can compute, but in who controls the conduits of intelligence. If chips become the new oil and autonomous networks become the new public squares, civil society must ensure that openness and transparency are not lost in the scramble for technological dominance."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Technology & Trade",
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "why": "Stricter export controls could slow down technological development and alter global pricing for electronics and computing power.",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Security",
+            "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+            "why": "Regional security tensions in Europe remain precarious as investigations into potential sabotage continue.",
+            "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Middle East Diplomacy",
+            "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+            "why": "High-level geopolitical summits between US and Israeli leadership directly shape regional stability and conflict trajectories.",
+            "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Climate & Environment",
+            "title": "As super El Niño peaks, impact will last through 2027",
+            "why": "Extreme weather patterns driven by the El Niño cycle will affect global agriculture, energy grids, and food prices throughout the coming year.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169045"
+          },
+          {
+            "category": "Global Governance",
+            "title": "UN Security Council backs interim secretary-general",
+            "why": "Leadership transitions at the United Nations impact international diplomacy and multilateral crisis management as 2027 approaches.",
+            "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Search Evolution",
+            "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+            "takeaway": "This acknowledgment confirms that generative search is actively starving traditional web publishers of vital organic traffic and ad revenue.",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          },
+          {
+            "tag": "Agentic Networks",
+            "title": "Meta Muses can now talk to each other",
+            "takeaway": "Enabling personal AI agents to autonomously communicate marks a major milestone toward decentralized, multi-agent consumer ecosystems.",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          },
+          {
+            "tag": "AI Governance",
+            "title": "Nvidia scandal propels Congress to crack down on chip exports",
+            "takeaway": "A rare bipartisan legislative alignment demonstrates how national security concerns are permanently reshaping high-tech semiconductor supply chains.",
+            "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+          },
+          {
+            "tag": "Model Safety",
+            "title": "Anthropic debuts new models with controversial restrictions on AI research",
+            "takeaway": "Imposing rigid operational guardrails on advanced reasoning models highlights the escalating tension between open scientific progress and safety.",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+          },
+          {
+            "tag": "Digital Demographics",
+            "title": "Bots have taken over the internet. The data confirms it",
+            "takeaway": "Crossing the threshold where automated software outnumbers human web traffic demands a fundamental redesign of digital trust and security.",
+            "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 29",
+        "date": "Marți, 22 decembrie 2026",
+        "headline": "Circuitul Suveran: Când geopolitica și siliciul intră în coliziune",
+        "subhead": "Pe măsură ce barierele legislative se ridică în jurul exporturilor de cipuri avansate și agenții autonomi începe să colaboreze, peisajul digital se fragmentează de-a lungul granițelor naționale și proprietare.",
+        "artCaption": "Planșa Editorială 29: O reprezentare geometrică minimalistă a plachetelor de siliciu intersectate de bariere geopolitice luminoase de culoare crimson sub un orizont de aur rece.",
+        "paragraphs": [
+          "Ultimele săptămâni din 2026 cristalizează o realizare profundă: tehnologia nu mai este un bun comun fără frontiere, ci un teren suveran disputat. La Washington, umbra scandalului Nvidia a determinat Congresul să adopte restricții ample privind exportul de cipuri, atrăgând amenințări imediate de contramăsuri din partea Beijingului și critice aspre de la Bruxelles. Acest punct critic de hardware nu este doar o dispută comercială; este ancorarea fizică a unei noi cortine de fier digitale, redefinind modul în care inteligența, infrastructura și influența circulă peste granițe.",
+          "Între timp, stratul software suferă o schimbare structurală la fel de dramatică. Lansarea modelelor Anthropic care conțin restricții de cercetare controversate contrastează puternic cu introducerea de către Meta a rețelelor autonome Muse, unde agenții artificiali conversează și colaborează independent. Totuși, pe măsură ce Google recunoaște sincer că funcțiile de căutare bazate pe inteligență artificială înfometează agresiv site-urile web de trafic, iar boții depășesc oficial utilizatorii umani pe internet, web-ul cotidian își schimbă forma. Construim ecosisteme de o putere imensă care riscă să alieneze chiar populațiile umane pentru care au fost concepute.",
+          "Imperativul pentru anul care vine este clar: umanitatea trebuie să ceară responsabilitate nu doar în ceea ce poate calcula inteligența artificială, ci și în cine controlează conductele de inteligență. Dacă cipurile devin noul petrol și rețelele autonome devin noile piețe publice, societatea civilă trebuie să se asigure că deschiderea și transparența nu se pierd în cursa pentru dominație tehnologică."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Tehnologie și Comerț",
+            "title": "Congresul SUA aprobă restricții la exportul de cipuri AI în urma scandalului Nvidia",
+            "why": "Controalele mai stricte la export ar putea încetini dezvoltarea tehnologică și ar putea modifica prețurile globale pentru electronice și putere de calcul.",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Globală",
+            "title": "Bilanțul victimelor exploziei din Serbia urcă la 20, în timp ce Rusia neagă implicarea",
+            "why": "Tensiunile de securitate regională din Europa rămân precare pe măsură ce investigațiile privind un posibil sabotaj continuă.",
+            "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Diplomație în Orientul Mijlociu",
+            "title": "Noul prim-ministru israelian Eisenkot se va întâlni cu Trump pentru prima dată, cu Iranul pe ordinea de zi",
+            "why": "Summiturile geopolitice la nivel înalt dintre conducerea SUA și cea israeliană modelează direct stabilitatea regională și traiectoriile conflictelor.",
+            "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Climă și Mediu",
+            "title": "Pe măsură ce superul El Niño atinge apogeul, impactul va dura până în 2027",
+            "why": "Modelele meteorologice extreme generate de ciclul El Niño vor afecta agricultura globală, rețelele energetice și prețurile alimentelor pe tot parcursul anului viitor.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169045"
+          },
+          {
+            "category": "Guvernanță Globală",
+            "title": "Consiliul de Securitate al ONU susține secretarul general interimar",
+            "why": "Tranzițiile de leadership la Națiunile Unite influențează diplomația internațională și gestionarea crizelor multilaterale pe măsură ce se apropie 2027.",
+            "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Evoluția Căutării",
+            "title": "Google admite că căutarea AI face ca „mult mai puțini oameni” să viziteze site-urile web",
+            "takeaway": "Această recunoaștere confirmă faptul că căutarea generativă privează în mod activ editorii web tradiționali de trafic organic vital și de venituri din publicitate.",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          },
+          {
+            "tag": "Rețele Agentice",
+            "title": "Muzii Meta pot acum să vorbească între ei",
+            "takeaway": "Permiterea agenților AI personali să comunice autonom marchează o piatră de hotar majoră către ecosisteme de consum decentralizate, multi-agent.",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          },
+          {
+            "tag": "Guvernanță AI",
+            "title": "Scandalul Nvidia propulsează Congresul să ia măsuri drastice împotriva exporturilor de cipuri",
+            "takeaway": "O aliniere legislativă bipartizană rară demonstrează modul în care preocupările legate de securitatea națională remodelează definitiv lanțurile de aprovizionare cu semiconductori de înaltă tehnologie.",
+            "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+          },
+          {
+            "tag": "Siguranța Modelelor",
+            "title": "Anthropic debutează cu noi modele care au restricții controversate privind cercetarea AI",
+            "takeaway": "Impunerea unor bariere operaționale rigide modelelor avansate de raționament evidențiază tensiunea în creștere dintre progresul științific deschis și siguranță.",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+          },
+          {
+            "tag": "Demografie Digitală",
+            "title": "Boții au preluat internetul. Datele confirmă acest lucru",
+            "takeaway": "Trecerea pragului în care software-ul automatizat depășește traficul web uman necesită o reproiectare fundamentală a încrederii și securității digitale.",
+            "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M100 350 L700 350\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.4\"/><path d=\"M250 100 L250 400\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"10 5\"/><path d=\"M550 80 L550 380\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"10 5\"/><rect x=\"300\" y=\"180\" width=\"200\" height=\"120\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"240\" r=\"35\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/><line x1=\"300\" y1=\"180\" x2=\"250\" y2=\"130\" stroke=\"#fbbf24\" stroke-width=\"1\"/><line x1=\"500\" y1=\"300\" x2=\"550\" y2=\"350\" stroke=\"#fbbf24\" stroke-width=\"1\"/><circle cx=\"400\" cy=\"240\" r=\"8\" fill=\"#dc2626\"/></svg>"
     }
   }
 }
