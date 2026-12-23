@@ -1,5 +1,5 @@
 {
-  "latestDate": "2026-12-22",
+  "latestDate": "2026-12-23",
   "editions": {
     "2026-11-21": {
       "issueNumber": 1,
@@ -4572,6 +4572,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M100 350 L700 350\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.4\"/><path d=\"M250 100 L250 400\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"10 5\"/><path d=\"M550 80 L550 380\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"10 5\"/><rect x=\"300\" y=\"180\" width=\"200\" height=\"120\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"240\" r=\"35\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/><line x1=\"300\" y1=\"180\" x2=\"250\" y2=\"130\" stroke=\"#fbbf24\" stroke-width=\"1\"/><line x1=\"500\" y1=\"300\" x2=\"550\" y2=\"350\" stroke=\"#fbbf24\" stroke-width=\"1\"/><circle cx=\"400\" cy=\"240\" r=\"8\" fill=\"#dc2626\"/></svg>"
+    },
+    "2026-12-23": {
+      "issueNumber": 30,
+      "en": {
+        "issue": "Issue No. 30",
+        "date": "Wednesday, December 23, 2026",
+        "headline": "The Calculus of Control in an Automated Age",
+        "subhead": "As geopolitical friction meets autonomous systems and institutional consolidation, society faces a quiet structural transformation.",
+        "artCaption": "Editorial Plate 30: Geometric abstract representing automated decision pathways intersecting with shifting geopolitical boundaries under a golden horizon.",
+        "paragraphs": [
+          "We enter the closing stretch of 2026 amid a curious paradox: humanity is simultaneously decentralizing its technical capabilities through agentic automation while centralizing physical power through traditional statecraft and real estate acquisitions. From the diplomatic maneuvering in Washington and Jerusalem to the quiet expansion of AI models into clinical diagnostics and financial infrastructure, the underlying architecture of daily life is shifting. Machines are no longer merely tools we consult; they are the gatekeepers of our operational rhythms.",
+          "Consider the friction points captured in this week’s dispatches. While international news is dominated by high-stakes negotiations, holiday travel crunches, and shifting regional coalitions, the more profound tremor is occurring in the laboratories and code repositories. Mathematicians are challenging AI labs to prove their high-level problem-solving claims, enterprises are wrestling with physical and digital infrastructure limits, and state actors are drawing lines over export controls. The race is no longer just for superior compute; it is for institutional and cognitive sovereignty.",
+          "For the everyday citizen, this intersection of high-altitude geopolitics and rapid automation feels increasingly distant yet intensely personal. Whether it is navigating a holiday transit system strained by weather and logistics, or watching automated data processing reshape job markets and enterprise frameworks, the imperative is clear. We must cultivate a deep literacy in how digital systems operate, ensuring that human agency remains the ultimate arbiter in a world increasingly run by autonomous algorithms."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Diplomacy",
+            "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+            "why": "It raises questions about government asset transfers and private institutional influence at the heart of federal power.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+            "why": "A cooling of immediate military tensions offers temporary relief to global markets and regional stability during the holidays.",
+            "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Conflict",
+            "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+            "why": "Ongoing warfare continues to devastate civilian infrastructure and disrupt holiday peace for millions in Eastern Europe.",
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Climate & Weather",
+            "title": "Dozens killed in second deadly mudslide in Peru in a week",
+            "why": "Extreme weather driven by El Niño patterns highlights the escalating human cost of global climate volatility.",
+            "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Health",
+            "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+            "why": "Public health victories demonstrate the life-saving impact of sustained international surveillance and medical response.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Scientific AI",
+            "title": "AI in science: 5 existential questions, answered",
+            "takeaway": "Autonomous systems are shifting from passive research assistants to independent generators of scientific hypotheses.",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          },
+          {
+            "tag": "Verification",
+            "title": "Mathematicians challenge OpenAI to show its receipts",
+            "takeaway": "The academic community is demanding rigorous proof and transparent methodology rather than unverified claims of mathematical breakthroughs.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+          },
+          {
+            "tag": "Infrastructure",
+            "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+            "takeaway": "New systems architecture breakthroughs are solving critical RAM bottlenecks for running multiple stateful AI agents locally.",
+            "url": "https://arxiv.org/abs/2612.35695"
+          },
+          {
+            "tag": "Security",
+            "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+            "takeaway": "As financial institutions adopt multi-agent teams, securing privileged workflows against indirect prompt injection becomes paramount.",
+            "url": "https://arxiv.org/abs/2612.35728"
+          },
+          {
+            "tag": "Consumer Tech",
+            "title": "This $99 phone has a vibe-codable OS",
+            "takeaway": "Low-cost hardware coupled with AI-driven software creation is democratizing personalized operating systems for everyday users.",
+            "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 30",
+        "date": "Miercuri, 23 decembrie 2026",
+        "headline": "Calculul Controlului într-O Eră Automatizată",
+        "subhead": "Pe măsură ce fricțiunea geopolitică întâlnește sistemele autonome și consolidarea instituțională, societatea se confruntă cu o tăcută transformare structurală.",
+        "artCaption": "Planșa Editorială 30: Abstracție geometrică reprezentând căile decizionale automate care se intersectează cu granițele geopolitice în schimbare sub un orizont de aur.",
+        "paragraphs": [
+          "Intrăm în perioada de final a anului 2026 în mijlocul unui paradox curios: umanitatea își descentralizează simultan capacitățile tehnice prin automatizarea bazată pe agenți, în timp ce centralizează puterea fizică prin arta guvernanței tradiționale și achiziții imobiliare. De la manevrele diplomatice din Washington și Ierusalim până la extinderea silențioasă a modelelor de inteligență artificială în diagnosticarea clinică și infrastructura financiară, arhitectura de bază a vieții cotidiene se modifică. Mașinile nu mai sunt doar instrumente pe care le consultăm; ele devin paznicii ritmurilor noastre operaționale.",
+          "Să luăm în considerare punctele de fricțiune surprinse în știrile acestei săptămâni. În timp ce știrile internaționale sunt dominate de negocieri cu mize mari, aglomerații de călătorie de sărbători și coaliții regionale în schimbare, seismul cel mai profund se produce în laboratoare și depozite de cod. Matematicienii provoacă laboratoarele de AI să își demonstreze afirmațiile de rezolvare a problemelor de nivel înalt, întreprinderile se luptă cu limitele infrastructurii fizice și digitale, iar actorii statali trasează linii privitoare la controalele exporturilor. Cursa nu mai este doar pentru un plus de putere de calcul; este pentru suveranitate instituțională și cognitivă.",
+          "Pentru cetățeanul de rând, această intersecție dintre geopolitica de înaltă altitudine și automatizarea rapidă se simte din ce în ce mai îndepărtată, dar intens personală. Fie că este vorba despre navigarea printr-un sistem de tranzit de sărbători pus la încercare de vreme și logistică, fie că observăm cum procesarea automată a datelor remodelează piețele muncii și cadrele corporative, imperativul este clar. Trebuie să cultivăm o profundă înțelegere a modului în care funcționează sistemele digitale, asigurându-ne că agenția umană rămâne arbitrul suprem într-o lume condusă din ce în ce mai mult de algoritmi autonomi."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Diplomație",
+            "title": "Trump confirmă acordul de vânzare a unei proprietăți istorice de lângă Casa Albă către fundația sa pentru bibliotecă",
+            "why": "Acest lucru ridică semne de întrebare cu privire la transferul de active guvernamentale și influența instituțională privată înima puterii federale.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Niciun plan imediat pentru o nouă acțiune militară în Iran, spune Trump după întâlnirea cu Eisenkot",
+            "why": "O relaxare a tensiunilor militare imediate oferă o ușurare temporară piețelor globale și stabilității regionale în perioada sărbătorilor.",
+            "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Conflict",
+            "title": "Atacurile rusești ucid cel puțin 10 oameni în Ucraina în ajunul armistițiului de Crăciun",
+            "why": "Războiul în curs continuă să distrugă infrastructura civilă și să tulbure pacea sărbătorilor pentru milioane de oameni din Europa de Est.",
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Climă și Vreme",
+            "title": "Zeci de morți în a doua alunecare de teren mortală din Peru într-o săptămână",
+            "why": "Vremea extremă alimentată de fenomenele El Niño subliniază costul uman tot mai mare al volatilității climatice globale.",
+            "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Sănătate Globală",
+            "title": "OMS felicită Kenya pentru eradicarea Ebola, dar susține necesitatea vigilenței",
+            "why": "Victoriile în sănătatea publică demonstrează impactul salvator al supravegherii internaționale susținute și al răspunsului medical.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "AI Științific",
+            "title": "Inteligența artificială în știință: 5 întrebări existențiale, răspunse",
+            "takeaway": "Sistemele autonome trec de la stadiul de asistenți de cercetare pasivi la cel de generatori independenți de ipoteze științifice.",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          },
+          {
+            "tag": "Verificare",
+            "title": "Matematicienii provoacă OpenAI să prezinte dovezi concrete",
+            "takeaway": "Comunitatea academică cere o metodologie riguroasă și transparentă, în locul unor afirmații neverificate privind progrese matematice majore.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+          },
+          {
+            "tag": "Infrastructură",
+            "title": "CoPack-Agents: Recuperarea memoriei fără swap și programare KV conștientă de fază pentru agenți AI co-locați",
+            "takeaway": "Noile inovații în arhitectura de sistem rezolvă blocajele critice de RAM pentru rularea locală a mai multor agenți AI statali.",
+            "url": "https://arxiv.org/abs/2612.35695"
+          },
+          {
+            "tag": "Securitate",
+            "title": "FinMAS: Evaluarea injectării indirecte de prompturi în sistemele financiare multi-agent",
+            "takeaway": "Pe măsură ce instituțiile financiare adoptă echipe multi-agent, securizarea fluxurilor de lucru privilegiate împotriva injectării indirecte devine esențială.",
+            "url": "https://arxiv.org/abs/2612.35728"
+          },
+          {
+            "tag": "Tehnologie",
+            "title": "Acest telefon de 99 de dolari are un sistem de operare programabil prin inteligență artificială",
+            "takeaway": "Hardware-ul accesibil combinat cu crearea de software bazată pe AI democratizează sistemele de operare personalizate pentru utilizatorii de rând.",
+            "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"450\" stroke=\"#1f293d\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n  <line x1=\"400\" y1=\"0\" x2=\"400\" y2=\"450\" stroke=\"#1f293d\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n  <line x1=\"700\" y1=\"0\" x2=\"700\" y2=\"450\" stroke=\"#1f293d\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"160\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.3\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"100\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1\" opacity=\"0.5\"/>\n  <rect x=\"350\" y=\"175\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" transform=\"rotate(45 400 225)\"/>\n  <path d=\"M150 320 L400 120 L650 320\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"3\" opacity=\"0.8\"/>\n  <circle cx=\"400\" cy=\"120\" r=\"6\" fill=\"#dc2626\"/>\n  <circle cx=\"150\" cy=\"320\" r=\"4\" fill=\"#fbbf24\"/>\n  <circle cx=\"650\" cy=\"320\" r=\"4\" fill=\"#fbbf24\"/>\n  <text x=\"60\" y=\"410\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"12\" letter-spacing=\"2\">AI TIMES // PLATE 30</text>\n</svg>"
     }
   }
 }
