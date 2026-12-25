@@ -1,159 +1,6 @@
 {
-  "latestDate": "2026-12-24",
+  "latestDate": "2026-12-25",
   "editions": {
-    "2026-11-24": {
-      "issueNumber": 2,
-      "en": {
-        "issue": "Issue No. 02",
-        "date": "Tuesday, November 24, 2026",
-        "headline": "The Sovereign Silicon Loop: When Geopolitics and Elite Impunity Collide at the Edge of Compute",
-        "subhead": "The rapid reinstatement of Jensen Huang under political pressure reveals how semiconductor monopolies operate beyond conventional corporate governance.",
-        "artCaption": "Editorial Plate 02: A minimalist vector composition featuring fractured gold processor grids bound by crimson diplomatic threads against a deep slate void.",
-        "paragraphs": [
-          "Modern technological dominance is no longer negotiated in corporate boardrooms; it is arbitrated at the intersection of state power and single-point-of-failure hardware. The high-stakes drama surrounding the return of Nvidia's CEO exposes the raw mechanics of elite impunity in the artificial intelligence era. When national leaders openly intervene to orchestrating corporate comebacks to preserve stock surges and competitive edges, traditional governance dissolves into raw geopolitical pragmatism.",
-          "This friction echoes across global headlines today, from escalating tensions in the Strait of Hormuz and multiplying NATO-Russia flashpoints to communities suing over critical mineral extraction in the DRC. Beneath each of these seemingly disparate crises lies a singular structural reality: the relentless scramble for physical security, energy, and foundational infrastructure. AI data centers now compete directly with global electrical grids, turning computational capability into a scarce sovereign asset rather than a neutral commercial tool.",
-          "As we navigate this landscape, everyday citizens must recognize that the decisions shaping silicon supply chains and compute monopolies directly dictate geopolitical stability and economic inflation. The centralization of technological destiny into the hands of a few interconnected entities means that human well-being remains tethered to the vulnerabilities of hyper-concentrated hardware. True resilience requires dispersing this power before the next shock wave reshapes our digital reality."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
-        "people": [
-          {
-            "category": "Silicon Politics",
-            "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-            "why": "Demonstrates how political leaders directly influence foundational AI corporate governance and market valuations.",
-            "url": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Global Energy",
-            "title": "Hormuz oil traffic is down 40 percent: Are Iran’s tanker attacks working?",
-            "why": "Direct disruptions to maritime energy routes threaten the massive power grids required to run global data centers.",
-            "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working?"
-          },
-          {
-            "category": "Resource Extraction",
-            "title": "Bleeding, birth defects: Congo residents sue over alleged mining pollution",
-            "why": "Highlights the hidden human and environmental toll of mining the copper and cobalt essential for modern electronics.",
-            "url": "https://www.npr.org/2026/11/24/nx-s1-6042912/drc-congo-mining-china-copper-colbalt-critical-minerals"
-          },
-          {
-            "category": "Geopolitical Security",
-            "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-            "why": "Escalating orbital militarization threatens the satellite networks underpinning global communication and positioning.",
-            "url": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Civic Rights",
-            "title": "India's 'cockroach' party leader says he was stopped from flying to UK",
-            "why": "Illustrates how digital border controls and passport flag systems increasingly restrict freedom of movement.",
-            "url": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Industry Ethics",
-            "title": "Trump engineered a risky comeback for Jensen Huang",
-            "why": "Signals a dangerous precedent where executive misconduct is excused to protect national technological supremacy."
-          },
-          {
-            "tag": "Infrastructure",
-            "title": "AI data centers throw another wrench into chaotic UN climate talks",
-            "why": "Underscores the collision between aggressive AI scaling commitments and global carbon reduction targets."
-          },
-          {
-            "tag": "Software Automation",
-            "title": "Claude AI can review pull requests and ship fixes on its own now",
-            "why": "Marks a pivotal shift toward autonomous software engineering agents deploying production code without human gatekeepers."
-          },
-          {
-            "tag": "Capabilities",
-            "title": "The most misunderstood graph in AI just got a major update",
-            "why": "METR evaluation data shows rapid capability scaling contrasted with lingering weaknesses in complex judgment tasks."
-          },
-          {
-            "tag": "Sensory AI",
-            "title": "This smell startup says its AI nose is as good as a human’s",
-            "why": "Expands machine perception into molecular olfaction, unlocking new synthetic biology and consumer applications."
-          }
-        ]
-      },
-      "ro": {
-        "issue": "Ediția Nr. 02",
-        "date": "Marți, 24 noiembrie 2026",
-        "headline": "Bucla de Siliciu Suverană: Când Geopolitica și Impunitatea Elitelor Se Ciocnesc la Limita Puterii de Calcul",
-        "subhead": "Reinstalarea rapidă a lui Jensen Huang sub presiune politică relevă modul în care monopolurile de semiconductori operează dincolo de guvernanța corporativă convențională.",
-        "artCaption": "Planșa Editorială 02: O compoziție vectorială minimalistă prezentând grile de procesoare aurii fracturate și unite prin fire diplomatice de culoare roșu aprins pe un fundal de ardezie adâncă.",
-        "paragraphs": [
-          "Dominanța tehnologică modernă nu mai este negociată în săli de consiliu corporatiste; ea este arbitrată la intersecția dintre puterea statului și hardware-ul care reprezintă un punct unic de eșec. Drama cu mize mari din jurul revenirii directorului general al Nvidia expune mecanica brută a impunității elitelor în era inteligenței artificiale. Atunci când liderii naționali intervin deschis pentru a orchestra reveniri corporatiste în vederea protejării creșterilor bursiere și a avantajelor competitive, guvernanța tradițională se dizolvă în pragmatism geopolitic pur.",
-          "Această fricțiune rezonează în titlurile globale de astăzi, de la escaladarea tensiunilor din Strâmtoarea Hormuz și înmulțirea punctelor fierbinți NATO-Rusia până la procesele intentate de comunități împotriva poluării miniere critice din RDC. Sub fiecare dintre aceste crize aparent disparate se află o realitate structurală singulară: cursa neîncetată pentru securitate fizică, energie și infrastructură fundamentală. Centrele de date AI concurează acum direct cu rețelele electrice globale, transformând capacitatea de calcul într-un activ suveran rar, mai degrabă decât într-un instrument comercial neutru.",
-          "Pe măsură ce navigăm prin acest peisaj, cetățenii de rând trebuie să recunoască faptul că deciziile care modelează lanțurile de aprovizionare cu siliciu și monopolurile de calcul dictează direct stabilitatea geopolitică și inflația economică. Centralizarea destinului tehnologic în mâinile câtorva entități interconectate înseamnă că bunăstarea umană rămâne legată de vulnerabilitățile unui hardware hiper-concentrat. Adevărata reziliență necesită dispersarea acestei puteri înainte ca următorul șoc să ne remodeleze realitatea digitală."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
-        "people": [
-          {
-            "category": "Politica Siliciului",
-            "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-            "why": "Demonstrează modul în care liderii politici influențează direct guvernanța corporativă AI fundamentală și evaluările de piață.",
-            "url": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Energie Globală",
-            "title": "Hormuz oil traffic is down 40 percent: Are Iran’s tanker attacks working?",
-            "why": "Perturbarile directe ale rutelor energetice maritime amenință rețelele electrice masive necesare funcționării centrelor de date globale.",
-            "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working?"
-          },
-          {
-            "category": "Extracția de Resurse",
-            "title": "Bleeding, birth defects: Congo residents sue over alleged mining pollution",
-            "why": "Subliniază costul uman și de mediu ascuns al mineritului de cupru și cobalt esențial pentru electronicele moderne.",
-            "url": "https://www.npr.org/2026/11/24/nx-s1-6042912/drc-congo-mining-china-copper-colbalt-critical-minerals"
-          },
-          {
-            "category": "Securitate Geopolitică",
-            "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-            "why": "Militarizarea orbitală în escaladare amenință rețelele de sateliți care stau la baza comunicațiilor și poziționării globale.",
-            "url": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Drepturi Civice",
-            "title": "India's 'cockroach' party leader says he was stopped from flying to UK",
-            "why": "Ilustrează modul în care controalele digitale ale frontierelor și sistemele de marcare a pașapoartelor restrâng din ce în ce mai mult libertatea de mișcare.",
-            "url": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Etică în Industrie",
-            "title": "Trump engineered a risky comeback for Jensen Huang",
-            "why": "Semnalează un precedent periculos în care abaterile directorilor executivi sunt scuzate pentru a proteja supremația tehnologică națională.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated"
-          },
-          {
-            "tag": "Infrastructură",
-            "title": "AI data centers throw another wrench into chaotic UN climate talks",
-            "why": "Subliniază coliziunea dintre angajamentele agresive de scalare a AI și obiectivele globale de reducere a emisiilor de carbon.",
-            "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit"
-          },
-          {
-            "tag": "Automatizare Software",
-            "title": "Claude AI can review pull requests and ship fixes on its own now",
-            "why": "Marchează o schimbare esențială către agenți autonomi de inginerie software care implementează cod de producție fără intermediari umani.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests"
-          },
-          {
-            "tag": "Capabilități",
-            "title": "The most misunderstood graph in AI just got a major update",
-            "why": "Datele de evaluare METR arată o scalare rapidă a capacităților contrastată cu slăbiciuni persistente în sarcini de judecată complexă.",
-            "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/"
-          },
-          {
-            "tag": "Percepție Senzorială",
-            "title": "This smell startup says its AI nose is as good as a human’s",
-            "why": "Extinde percepția mașinilor în olfecția moleculară, deschizând noi aplicații în biologia sintetică și bunurile de consum.",
-            "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/"
-          }
-        ]
-      },
-      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><g transform=\"translate(150, 75)\"><rect x=\"0\" y=\"0\" width=\"500\" height=\"300\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-opacity=\"0.3\"/><line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"300\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.4\"/><line x1=\"250\" y1=\"0\" x2=\"250\" y2=\"300\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.4\"/><line x1=\"400\" y1=\"0\" x2=\"400\" y2=\"300\" stroke=\"#fbbf24\" stroke-width=\"1\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.4\"/><rect x=\"180\" y=\"110\" width=\"140\" height=\"80\" fill=\"#141821\" stroke=\"#fbbf24\" stroke-width=\"3\"/><circle cx=\"250\" cy=\"150\" r=\"20\" fill=\"#dc2626\"/><path d=\"M-50 50 L180 130\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\"/><path d=\"M320 170 L550 250\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"100\" cy=\"100\" r=\"4\" fill=\"#fbbf24\"/><circle cx=\"400\" cy=\"200\" r=\"4\" fill=\"#fbbf24\"/></g></svg>"
-    },
     "2026-11-25": {
       "issueNumber": 3,
       "en": {
@@ -4730,6 +4577,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M100 350 C 300 250, 500 250, 700 150\" stroke=\"#fbbf24\" stroke-width=\"3\" fill=\"none\" opacity=\"0.8\"/><path d=\"M150 400 C 350 300, 550 300, 750 200\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\" opacity=\"0.6\"/><circle cx=\"400\" cy=\"225\" r=\"80\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-dasharray=\"6 6\" opacity=\"0.5\"/><circle cx=\"400\" cy=\"225\" r=\"40\" fill=\"#dc2626\" opacity=\"0.9\"/><line x1=\"0\" y1=\"380\" x2=\"800\" y2=\"380\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.3\"/><text x=\"50\" y=\"80\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"14\" letter-spacing=\"2\">AI TIMES — PLATE 31</text></svg>"
+    },
+    "2026-12-25": {
+      "issueNumber": 32,
+      "en": {
+        "issue": "Issue No. 32",
+        "date": "Friday, December 25, 2026",
+        "headline": "The Fragile Equilibrium: Holiday Truces in an Age of Future Shock",
+        "subhead": "As traditional pauses meet the relentless acceleration of digital surveillance and geopolitical tension, we find ourselves caught in a permanent state of transition.",
+        "artCaption": "Editorial Plate 32: A geometric study of a star fracturing into a digital grid, symbolizing the tension between human tradition and the cold logic of the machine.",
+        "paragraphs": [
+          "On this Christmas Day, the world observes a curious duality: the ancient rhythm of a holiday truce in Ukraine and the high-tech anxiety of a world bracing for the next systemic disruption. While the guns fall silent for forty-eight hours, the underlying engines of our civilization—from the chip manufacturing plants targeted by new trade restrictions to the data centers orbiting our planet—continue their indifferent churn. We are witnessing a collision between the human desire for a 'moment of peace' and the technological reality of 'constant combat alert.'",
+          "The signals from this week are unmistakable. In Canada, a warning of cyber-attacks has driven citizens back to the tactile security of physical cash, a stark reminder that our digital progress remains brittle. Simultaneously, the ethics of surveillance are being tested at the US-Mexico border, where advanced technology watches but does not always save. This 'future shock' is no longer a theoretical concept from 1970s sociology; it is the lived experience of a global population navigating a world where AI models now write poetry and propose scientific conjectures that human biologists are only beginning to decode.",
+          "The takeaway for the closing days of 2026 is that peace is no longer merely the absence of kinetic war, but the resilience of our systems against digital and structural collapse. As we look toward the temporary leadership of the UN’s first female Secretary-General and the shifting alliances of the chip wars, the human element remains the only true anchor. We must ensure that the 'agentic operating systems' we build serve to alleviate the 'darkness and cold' lamented by the world's moral leaders, rather than simply optimizing the surveillance of our shared struggle."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Technology Review, The Verge, ArXiv",
+        "people": [
+          {
+            "category": "Diplomacy",
+            "title": "Fragile Christmas truce holds in Ukraine despite mutual accusations",
+            "why": "It shows that even in total war, symbolic human traditions still provide a temporary, if brittle, pause in violence.",
+            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Cybersecurity",
+            "title": "Canadians flock to ATMs following government cyber-attack warnings",
+            "why": "This highlights the growing public fear that our digital banking infrastructure is vulnerable to systemic collapse.",
+            "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "Trump to sign bill restricting China's access to advanced US chips",
+            "why": "This move solidifies the 'silicon curtain' between superpowers, affecting global tech supply chains for years to come.",
+            "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+          },
+          {
+            "category": "Global Governance",
+            "title": "Catherine Pollard named first female UN Secretary-General for interim term",
+            "why": "A historic milestone for gender representation in global leadership, even if the appointment is currently temporary.",
+            "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
+          },
+          {
+            "category": "Human Rights",
+            "title": "UN rights chief criticizes US plan to deport Somali refugees",
+            "why": "It signals a tightening of borders that challenges international norms on refugee protection and human rights.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169073"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Future Shock",
+            "title": "AI is inducing a state of extreme 'future shock' in the general public",
+            "takeaway": "The pace of AI development is outstripping the human capacity to psychologically process societal change.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Infrastructure",
+            "title": "The rise of orbital data centers: Moving compute to the night sky",
+            "takeaway": "To avoid local opposition and energy constraints, the industry is literally looking to space for its next server farms.",
+            "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+          },
+          {
+            "tag": "Agentic OS",
+            "title": "Rabbit R1 attempts 'rebirth' with new agentic operating system",
+            "takeaway": "The shift from simple chatbots to autonomous agents that can navigate apps marks the next phase of consumer AI.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+          },
+          {
+            "tag": "Research Safety",
+            "title": "OpenAI resumes testing of experimental EIM-1 model after security pause",
+            "takeaway": "Testing models that can autonomously access the internet requires unprecedented safety protocols to prevent unintended actions.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+          },
+          {
+            "tag": "Surveillance",
+            "title": "Advanced border surveillance data reveals gaps in local investigations",
+            "takeaway": "High-tech monitoring creates a massive data trail that often fails to aid local accountability or humanitarian efforts.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 32",
+        "date": "Vineri, 25 decembrie 2026",
+        "headline": "Echilibrul Fragil: Armistiții de Sărbători în Era Șocului Viitorului",
+        "subhead": "Într-o lume în care tradiția se lovește de accelerarea digitală, pacea devine o formă de reziliență sistemică.",
+        "artCaption": "Planșa Editorială 32: Un studiu geometric al unei stele care se fragmentează într-o rețea digitală, simbolizând tensiunea dintre tradiția umană și logica rece a mașinii.",
+        "paragraphs": [
+          "De acest Crăciun, lumea observă o dualitate curioasă: ritmul străvechi al unui armistițiu în Ucraina și anxietatea tehnologică a unei lumi care se pregătește pentru următoarea perturbare sistemică. În timp ce armele tac pentru patruzeci și opt de ore, motoarele civilizației noastre—de la fabricile de cipuri vizate de noi restricții comerciale până la centrele de date care orbitează planeta—își continuă activitatea indiferentă. Asistăm la o coliziune între dorința umană pentru un „moment de liniște” și realitatea tehnologică a unei „alerte de luptă constante”.",
+          "Semnalele din această săptămână sunt inconfundabile. În Canada, avertismentele privind atacurile cibernetice i-au împins pe cetățeni înapoi către securitatea tactilă a numerarului fizic, o amintire dură a faptului că progresul nostru digital rămâne fragil. Simultan, etica supravegherii este testată la granița dintre SUA și Mexic, unde tehnologia avansată monitorizează, dar nu reușește întotdeauna să salveze vieți. Acest „șoc al viitorului” nu mai este un concept teoretic; este experiența trăită a unei populații care navighează într-o lume în care modelele AI scriu poezie și propun ipoteze științifice pe care biologii abia încep să le descifreze.",
+          "Concluzia acestor ultime zile din 2026 este că pacea nu mai înseamnă doar absența războiului cinetic, ci și reziliența sistemelor noastre împotriva colapsului digital și structural. Pe măsură ce privim către conducerea temporară a primei femei Secretar General al ONU și către alianțele schimbătoare ale războaielor pentru cipuri, elementul uman rămâne singura ancoră adevărată. Trebuie să ne asigurăm că sistemele de operare „agentice” pe care le construim servesc la alinarea suferinței umane, nu doar la optimizarea supravegherii luptei noastre comune."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Technology Review, The Verge, ArXiv",
+        "people": [
+          {
+            "category": "Diplomație",
+            "title": "Armistițiul fragil de Crăciun rezistă în Ucraina în ciuda acuzațiilor reciproce",
+            "why": "Demonstrează că, chiar și în război total, tradițiile umane simbolice oferă încă o pauză temporară în violență.",
+            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Cibernetică",
+            "title": "Canadienii iau cu asalt bancomatele după avertismentele de atacuri cibernetice",
+            "why": "Subliniază teama publică tot mai mare că infrastructura noastră bancară digitală este vulnerabilă la un colaps sistemic.",
+            "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Trump va semna legea care restricționează accesul Chinei la cipuri americane avansate",
+            "why": "Această mișcare consolidează 'cortina de siliciu' între superputeri, afectând lanțurile de aprovizionare tehnologică pentru ani de zile.",
+            "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+          },
+          {
+            "category": "Guvernanță Globală",
+            "title": "Catherine Pollard numită prima femeie Secretar General al ONU pentru un mandat interimar",
+            "why": "O piatră de hotar istorică pentru reprezentarea de gen în conducerea globală, chiar dacă numirea este momentan temporară.",
+            "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
+          },
+          {
+            "category": "Drepturile Omului",
+            "title": "Șeful ONU pentru drepturile omului critică planul SUA de a deporta refugiații somalezi",
+            "why": "Semnalează o înăsprire a frontierelor care sfidează normele internaționale privind protecția refugiaților.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169073"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Șocul Viitorului",
+            "title": "Inteligența Artificială provoacă o stare de 'șoc al viitorului' extrem în rândul publicului",
+            "takeaway": "Ritmul dezvoltării AI depășește capacitatea umană de a procesa psihologic schimbările societale rapide.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Infrastructură",
+            "title": "Ascensiunea centrelor de date orbitale: Mutarea calculului pe cerul nopții",
+            "takeaway": "Pentru a evita opoziția locală și restricțiile energetice, industria se mută la propriu în spațiu.",
+            "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+          },
+          {
+            "tag": "OS Agentic",
+            "title": "Rabbit R1 încearcă o 'renaștere' cu un nou sistem de operare bazat pe agenți",
+            "takeaway": "Trecerea de la simple chatbot-uri la agenți autonomi care pot naviga prin aplicații marchează următoarea fază a AI-ului de consum.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+          },
+          {
+            "tag": "Siguranța Cercetării",
+            "title": "OpenAI reia testarea modelului experimental EIM-1 după o pauză de securitate",
+            "takeaway": "Testarea modelelor care pot accesa autonom internetul necesită protocoale de siguranță fără precedent.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+          },
+          {
+            "tag": "Supraveghere",
+            "title": "Datele avansate de supraveghere a frontierelor relevă lacune în investigațiile locale",
+            "takeaway": "Monitorizarea high-tech creează un flux masiv de date care adesea nu ajută la tragerea la răspundere sau la eforturile umanitare.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M400 50L430 150L530 150L450 210L480 310L400 250L320 310L350 210L270 150L370 150Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/><line x1=\"400\" y1=\"250\" x2=\"400\" y2=\"450\" stroke=\"#dc2626\" stroke-width=\"1\" opacity=\"0.5\"/><circle cx=\"400\" cy=\"250\" r=\"5\" fill=\"#dc2626\"/><path d=\"M0 350Q200 300 400 350T800 350\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.3\"/><g stroke=\"#dc2626\" stroke-width=\"0.5\"><line x1=\"430\" y1=\"150\" x2=\"600\" y2=\"50\"/><line x1=\"530\" y1=\"150\" x2=\"700\" y2=\"200\"/><line x1=\"480\" y1=\"310\" x2=\"650\" y2=\"400\"/><line x1=\"320\" y1=\"310\" x2=\"150\" y2=\"400\"/><line x1=\"270\" y1=\"150\" x2=\"100\" y2=\"200\"/><line x1=\"370\" y1=\"150\" x2=\"200\" y2=\"50\"/></g><rect x=\"395\" y=\"245\" width=\"10\" height=\"10\" fill=\"#dc2626\" transform=\"rotate(45 400 250)\"/></svg>"
     }
   }
 }

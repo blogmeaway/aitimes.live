@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aitimes.live/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://aitimes.live/editions/2026-12-25.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aitimes.live/editions/2026-12-24.html</loc>
@@ -177,12 +183,6 @@
   <url>
     <loc>https://aitimes.live/editions/2026-11-25.html</loc>
     <lastmod>2026-11-25</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://aitimes.live/editions/2026-11-24.html</loc>
-    <lastmod>2026-11-24</lastmod>
     <changefreq>never</changefreq>
     <priority>0.8</priority>
   </url>
