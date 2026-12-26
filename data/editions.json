@@ -1,164 +1,6 @@
 {
-  "latestDate": "2026-12-25",
+  "latestDate": "2026-12-26",
   "editions": {
-    "2026-11-25": {
-      "issueNumber": 3,
-      "en": {
-        "issue": "Issue No. 03",
-        "date": "Wednesday, November 25, 2026",
-        "headline": "The Myth of the Autonomous Hand: When Silicon Leadership Collides with Political Reality",
-        "subhead": "As boardroom dramas over executive returns collide with shifting geopolitical fault lines, the tech sector is learning that synthetic power cannot insulate itself from human gravity.",
-        "artCaption": "Editorial Plate 03: Minimalist intersecting golden vectors bending under the weight of a heavy crimson horizon, symbolizing the friction between artificial intelligence leadership and geopolitical reality.",
-        "paragraphs": [
-          "The intersection of artificial intelligence, high-stakes corporate governance, and state power is producing a new class of reality checks for the tech elite. Across the globe, from the sudden political friction surrounding Nvidia's leadership shifts to the quiet administrative pressures straining enterprise networks, the illusion of digital exceptionalism is fracturing. Technology is no longer an isolated sandbox of pure innovation; it is deeply entangled in the messy, human mechanics of supply chains, regulatory probes, and public accountability.",
-          "Consider the recent turmoil surrounding corporate leadership and public scrutiny. Headlines are dominated by questions of political influence, viral deepfakes mocking executive realities, and the tangible human costs embedded in the supply chains driving the electric vehicle and semiconductor booms—from the DRC mining lawsuits to labor disputes in Bangladesh. Meanwhile, platforms are scrambling to institute hard lines against synthetic media, as seen with Tidal's upcoming bans and the New York Times urging caution over generative Photoshop updates. These friction points signal a collective pivot: society is no longer blindly absorbing technological acceleration; it is demanding boundaries.",
-          "For the everyday citizen, this tension manifests as a quiet reckoning between convenience and control. As autonomous agent systems grow more complex and enterprise networks buckle under the weight of AI modernization, the imperative is clear. We are moving past the honeymoon phase of unchecked automation into an era where systemic governance, ethical supply chains, and transparent authorship matter more than raw compute power. The future will not be defined by how fast machines can scale, but by how responsibly human institutions govern them."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
-        "people": [
-          {
-            "category": "Technology & Politics",
-            "title": "US attorney general dodges questions about Nvidia investigation",
-            "why": "Political entanglements in the tech sector directly impact market stability, stock values, and public trust in corporate governance.",
-            "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Labor Economics",
-            "title": "Bangladesh garment workers win 36% pay rise after weeks of protest",
-            "why": "Grassroots labor organizing continues to reshape global supply chains, proving that human workers still hold vital leverage.",
-            "url": "https://www.aljazeera.com/news/2026/11/25/bangladesh-garment-workers-win-36-pay-rise-after-weeks-of-protest?traffic_source=rss"
-          },
-          {
-            "category": "Critical Minerals",
-            "title": "The human cost of the electric vehicle boom is at the center of a lawsuit in Congo",
-            "why": "The green energy transition faces severe legal and moral challenges over the exploitation of local mining communities.",
-            "url": "https://www.npr.org/2026/11/24/nx-s1-6042912/drc-congo-mining-china-copper-colbalt-critical-minerals"
-          },
-          {
-            "category": "Geopolitics & Security",
-            "title": "UK warns companies of potential Russian sabotage threat",
-            "why": "Heightened hybrid warfare risks require everyday businesses to bolster their physical and digital security infrastructure.",
-            "url": "https://www.aljazeera.com/news/2026/11/25/uk-warns-companies-of-potential-russian-sabotage-threat"
-          },
-          {
-            "category": "Humanitarian Relief",
-            "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
-            "why": "Ongoing global conflicts and systemic health crises continue to displace hundreds of thousands, demanding urgent international aid.",
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168871"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Infrastructure",
-            "title": "Raising the stakes for enterprise networks with AI modernization",
-            "takeaway": "Agentic AI deployments are placing unprecedented strain on corporate network architecture, forcing a rapid infrastructure upgrade.",
-            "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-          },
-          {
-            "tag": "Industry & Ethics",
-            "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-            "takeaway": "Corporate leaders are actively pushing back against narratives that entangle executive appointments with partisan political patronage.",
-            "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology"
-          },
-          {
-            "tag": "Content Integrity",
-            "title": "Tidal will start banning AI-generated music next month",
-            "takeaway": "Streaming platforms are drawing a hard line against synthetic noise, preparing to purge millions of AI-generated tracks.",
-            "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
-          },
-          {
-            "tag": "Creative Tools",
-            "title": "The New York Times warns photographers not to update Photoshop over AI features",
-            "takeaway": "Media organizations are establishing strict operational protocols to counter opaque generative editing features in standard software.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
-          },
-          {
-            "tag": "Governance",
-            "title": "Irreducible Governance Structure for Autonomous Agent Systems",
-            "takeaway": "New computer science research underscores the urgent need for mathematically sound governance and fair allocation frameworks in multi-agent networks.",
-            "url": "https://arxiv.org/abs/2611.31284"
-          }
-        ]
-      },
-      "ro": {
-        "issue": "Ediția Nr. 03",
-        "date": "Miercuri, 25 noiembrie 2026",
-        "headline": "Mitul Mâinii Autonome: Când Leadershipul din Silicon Valley se Ciocnește de Realitatea Politică",
-        "subhead": "Pe măsură ce dramele din boarduri privind revenirile executive se intersectează cu falii geopolitice, sectorul tehnologic învață că puterea sintetică nu se poate izola de gravitația umană.",
-        "artCaption": "Planșa Editorială 03: Vectori aurii geometrici se intersectează și se curbează sub greutatea unui orizont de culoarea roșu-crimson, simbolizând fricțiunea dintre conducerea inteligenței artificiale și realitatea geopolitică.",
-        "paragraphs": [
-          "Intersecția dintre inteligența artificială, guvernanța corporativă de înaltă mize și puterea statului generează o nouă clasă de teste ale realității pentru elita tehnologică. La nivel global, de la fricțiunea politică bruscă din jurul schimbărilor de conducere de la Nvidia până la presiunile administrative tăcute care suprasolicită rețelele enterprise, iluzia excepționalismului digital se fracturează. Tehnologia nu mai este un sandbox izolat de inovație pură; ea este profund implicată în mecanismele umane dezordonate ale lanțurilor de aprovizionare, anchetelor de reglementare și responsabilității publice.",
-          "Luați în considerare recenta turbulență din jurul conducerii corporative și al scrutinului public. Titlurile sunt dominate de chestiuni legate de influența politică, deepfake-uri virale care ironizează realitățile executive și costurile umane tangibile integrate în lanțurile de aprovizionare care alimentează boom-ul vehiculelor electrice și al semiconductorilor – de la procesele miniere din DRC până la litigiile de muncă din Bangladesh. Între timp, platformele se străduiesc să impună limite stricte împotriva mass-mediei sintetice, așa cum se vede în interdicțiile viitoare ale Tidal sau în recomandarea The New York Times de prudență privind actualizările generative din Photoshop. Aceste puncte de fricțiune semnalează o cotitură colectivă: societatea nu mai absoarbe orbește accelerarea tehnologică; ea cere limite.",
-          "Pentru cetățeanul de rând, această tensiune se manifestă ca o confruntare silențioasă între comoditate și control. Pe măsură ce sistemele de agenți autonomi devin tot mai complexe, iar rețelele enterprise cedează sub greutatea modernizării AI, imperativul este clar. Trecem de la faza de lună de miere a automatizării necontrolate la o eră în care guvernanța sistemică, lanțurile de aprovizionare etice și autoria transparentă contează mai mult decât puterea brută de calcul. Viitorul nu va fi definit de cât de repede pot scala mașinile, ci de cât de responsabil le guvernează instituțiile umane."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
-        "people": [
-          {
-            "category": "Tehnologie și Politică",
-            "title": "Procurorul general al SUA evită întrebările despre investigația Nvidia",
-            "why": "Implicarea politică în sectorul tech afectează direct stabilitatea pieței, cotațiile bursiere și încrederea publică în guvernanța corporativă.",
-            "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Economia Muncii",
-            "title": "Muncitorii din confecții din Bangladesh obțin o creștere salarială de 36% după săptămâni de proteste",
-            "why": "Organizarea sindicală de bază continuă să remodeleze lanțurile globale de aprovizionare, demonstrând că lucrătorii umani dețin în continuare o pârghie vitală.",
-            "url": "https://www.aljazeera.com/news/2026/11/25/bangladesh-garment-workers-win-36-pay-rise-after-weeks-of-protest?traffic_source=rss"
-          },
-          {
-            "category": "Minerale Critice",
-            "title": "Costul uman al boom-ului vehiculelor electrice, în centrul unui proces în Congo",
-            "why": "Tranziția spre energia verde se confruntă cu provocări legale și morale majore legate de exploatarea comunităților miniere locale.",
-            "url": "https://www.npr.org/2026/11/24/nx-s1-6042912/drc-congo-mining-china-copper-colbalt-critical-minerals"
-          },
-          {
-            "category": "Geopolitică și Securitate",
-            "title": "Marea Britanie avertizează companiile cu privire la o potențială amenințare de sabotaj rus",
-            "why": "Riscurile crescute de război hibrid impun întreprinderilor obișnuite să își consolideze infrastructura de securitate fizică și digitală.",
-            "url": "https://www.aljazeera.com/news/2026/11/25/uk-warns-companies-of-potential-russian-sabotage-threat"
-          },
-          {
-            "category": "Ajutor Umanitar",
-            "title": "Știri globale pe scurt: criză de vaccinuri în Yemen, ajutoare pentru Ucraina, un alt lucrător UNRWA ucis",
-            "why": "Conflictele globale continue și crizele sanitare sistemice continuă să disloce sute de mii de oameni, necesitând ajutor internațional urgent.",
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168871"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Infrastructură",
-            "title": "Mize mai mari pentru rețelele enterprise odată cu modernizarea AI",
-            "takeaway": "Implementarea agenților AI exercită o presiune fără precedent asupra arhitecturii rețelelor corporative, impunând o modernizare rapidă a infrastructurii.",
-            "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-          },
-          {
-            "tag": "Industrie și Etică",
-            "title": "Jensen Huang le-ar fi spus angajaților Nvidia că este „neadevărat” că Trump l-a reangajat",
-            "takeaway": "Liderii corporativi resping activ relatările care leagă numirile executive de patronajul politic partizan.",
-            "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology"
-          },
-          {
-            "tag": "Integritatea Conținutului",
-            "title": "Tidal va începe să interzică muzica generată de AI luna viitoare",
-            "takeaway": "Platformele de streaming trasează o linie fermă împotriva zgomotului sintetic, pregătindu-se să elimine milioane de piese generate de AI.",
-            "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
-          },
-          {
-            "tag": "Instrumente Creative",
-            "title": "The New York Times avertizează fotografele să nu actualizeze Photoshop din cauza funcțiilor AI",
-            "takeaway": "Organizațiile mass-media stabilesc protocoale operaționale stricte pentru a contracara funcțiile de editare generativă opace din software-ul standard.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
-          },
-          {
-            "tag": "Guvernanță",
-            "title": "Structură de guvernanță ireductibilă pentru sistemele de agenți autonomi",
-            "takeaway": "Noua cercetare în informatică subliniază nevoia urgentă de guvernanță fundamentată matematic și cadre de alocare echitabilă în rețelele multi-agent.",
-            "url": "https://arxiv.org/abs/2611.31284"
-          }
-        ]
-      },
-      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"350\" x2=\"700\" y2=\"350\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"0.8\"/>\n  <path d=\"M 150 350 L 300 180 L 450 260 L 650 120\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"300\" cy=\"180\" r=\"6\" fill=\"#fbbf24\"/>\n  <circle cx=\"450\" cy=\"260\" r=\"6\" fill=\"#fbbf24\"/>\n  <circle cx=\"650\" cy=\"120\" r=\"8\" fill=\"#dc2626\"/>\n  <text x=\"70\" y=\"80\" fill=\"#ffffff\" font-family=\"monospace\" font-size=\"14\" letter-spacing=\"2\" opacity=\"0.5\">PLATE 03 // AUTONOMOUS SYNTHESIS</text>\n</svg>"
-    },
     "2026-11-26": {
       "issueNumber": 4,
       "en": {
@@ -4735,6 +4577,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M400 50L430 150L530 150L450 210L480 310L400 250L320 310L350 210L270 150L370 150Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/><line x1=\"400\" y1=\"250\" x2=\"400\" y2=\"450\" stroke=\"#dc2626\" stroke-width=\"1\" opacity=\"0.5\"/><circle cx=\"400\" cy=\"250\" r=\"5\" fill=\"#dc2626\"/><path d=\"M0 350Q200 300 400 350T800 350\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.3\"/><g stroke=\"#dc2626\" stroke-width=\"0.5\"><line x1=\"430\" y1=\"150\" x2=\"600\" y2=\"50\"/><line x1=\"530\" y1=\"150\" x2=\"700\" y2=\"200\"/><line x1=\"480\" y1=\"310\" x2=\"650\" y2=\"400\"/><line x1=\"320\" y1=\"310\" x2=\"150\" y2=\"400\"/><line x1=\"270\" y1=\"150\" x2=\"100\" y2=\"200\"/><line x1=\"370\" y1=\"150\" x2=\"200\" y2=\"50\"/></g><rect x=\"395\" y=\"245\" width=\"10\" height=\"10\" fill=\"#dc2626\" transform=\"rotate(45 400 250)\"/></svg>"
+    },
+    "2026-12-26": {
+      "issueNumber": 33,
+      "en": {
+        "issue": "Issue No. 33",
+        "date": "Saturday, December 26, 2026",
+        "headline": "The Future Shock of Exponential Automation and the Fracture of Global Stability",
+        "subhead": "As geopolitical ceasefires collapse and artificial intelligence accelerates future shock, humanity stands at a critical juncture between technological marvel and systemic fragility.",
+        "artCaption": "Editorial Plate 33: A minimalist geometric representation of shifting digital architectures and fractured political borders under a rising golden algorithmic horizon.",
+        "paragraphs": [
+          "The closing days of 2026 reveal a profound paradox at the heart of human progress: while advanced computing and machine intelligence push the boundaries of science and personal software, the physical world reels from collapsing ceasefires, severe weather anomalies, and escalating geopolitical friction. From resumed missile strikes in Eastern Europe to transborder security crises in West Africa, human societies are constantly reminded of the fragility of institutional peace. At the same time, the rapid deployment of autonomous agentic systems is triggering a collective psychological future shock, forcing individuals to process unprecedented technological leaps against a backdrop of enduring earthly turmoil.",
+          "This friction is nowhere more visible than in the collision between sovereign security and digital capability. Governments are racing to erect legislative and physical barriers around advanced computing infrastructure—exemplified by new export controls on computing chips and intensifying surveillance debates—even as corporate AI research outpaces traditional regulatory frameworks. Behind the daily news cycle of supply disruptions, diplomatic posturing, and public health emergencies lies an underlying current: the struggle to govern systems that evolve faster than the legal frameworks designed to contain them.",
+          "As we navigate this turbulent transition, the core challenge is not merely technological adoption, but moral and structural resilience. Whether examining the deployment of experimental AI models, the bitter economic realities of global sporting markets, or the human cost of border surveillance, the imperative for society is clear. We must build transparent, grounded institutions capable of balancing raw computational power with human dignity, ensuring that the automated future serves to protect rather than overwhelm our global community."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Global Conflict",
+            "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+            "why": "The end of the holiday truce brings immediate danger and utility disruptions to civilians across Kyiv and other regions.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Security",
+            "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+            "why": "Ongoing transborder militant violence threatens regional stability and local livelihoods in West Africa.",
+            "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Infrastructure",
+            "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+            "why": "Severe holiday weather highlights the vulnerability of domestic transit and power grids during peak travel seasons.",
+            "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Health Crisis",
+            "title": "Ebola death toll surpasses 7,000 in DR Congo",
+            "why": "Ongoing armed conflict severely hinders containment efforts, allowing the fatal outbreak to claim thousands of lives.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+          },
+          {
+            "category": "Policy",
+            "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+            "why": "New legislative restrictions on microchips will reshape international tech supply chains and geopolitical trade dynamics.",
+            "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Psychology",
+            "title": "AI is giving people an extreme case of future shock",
+            "takeaway": "Rapid capability leaps in commercial AI models are accelerating psychological disorientation among professionals and the public.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Hardware",
+            "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+            "takeaway": "Dedicated AI hardware gadgets are struggling to reinvent themselves through major software and agentic operating system updates.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+          },
+          {
+            "tag": "Copyright",
+            "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+            "takeaway": "Internal company documents reveal early awareness of how generative search models could siphon critical web traffic from content creators.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+          },
+          {
+            "tag": "Infrastructure",
+            "title": "The night sky is not your server farm",
+            "takeaway": "Proposals for orbital data centers highlight growing terrestrial resistance and imaginative physical workarounds for massive AI compute demands.",
+            "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+          },
+          {
+            "tag": "Safety",
+            "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+            "takeaway": "Labs are cautiously restarting security evaluations on highly autonomous models equipped with unexpected web-browsing capabilities.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 33",
+        "date": "Sâmbătă, 26 decembrie 2026",
+        "headline": "Șocul viitorului provocat de automatizarea exponențială și fractura stabilității globale",
+        "subhead": "Pe măsură ce armistițiile geopolitice se prăbușesc și inteligența artificială accelerează șocul viitorului, omenirea se află la o răscruce critică între miracolul tehnologic și fragilitatea sistemică.",
+        "artCaption": "Planșa Editorială 33: O reprezentare geometrică minimalistă a arhitecturilor digitale în schimbare și a granițelor politice fracturate sub un orizont algoritmic aurit.",
+        "paragraphs": [
+          "Zilele de final ale anului 2026 dezvăluie un paradox profund în centrul progresului uman: în timp ce calculul avansat și inteligența mașinilor imping limitele științei și ale software-ului personal, lumea fizică se cutremură din cauza prăbușirii armistițiilor, a anomaliilor meteorologice severe și a fricțiunii geopolitice în creștere. De la reluarea atacurilor cu rachete în Europa de Est până la crizele de securitate transfrontalieră din Africa de Vest, societățile umane sunt reamintite constant de fragilitatea păcii instituționale. În același timp, implementarea rapidă a sistemelor autonome declanșează un șoc psihologic colectiv, obligând indivizii să proceseze salturi tehnologice fără precedent pe fondul unei tulburări pământești persistente.",
+          "Această fricțiune nu este nicăieri mai vizibilă decât în coliziunea dintre securitatea suverană și capacitatea digitală. Guvernele se întrec în a ridica bariere legislative și fizice în jurul infrastructurii de calcul avansat – exemplificate prin noi controale la export pentru microcipuri și dezbateri intense privind supravegherea –, chiar în timp ce cercetarea corporatistă în domeniul IA depășește cadrele de reglementare tradiționale. În spatele ciclului zilnic de știri despre disfuncționalități de aprovizionare, poziționare diplomatică și urgențe de sănătate publică se află un curent subteran: lupta de a guverna sisteme care evoluează mai repede decât cadrele juridice concepute să le conțină.",
+          "Pe măsură ce navigăm prin această tranziție turbulentă, provocarea esențială nu este doar adoptarea tehnologică, ci reziliența morală și structurală. Fie că analizăm implementarea modelelor experimentale de IA, realitățile economice dure ale piețelor sportive globale sau costul uman al supravegherii la frontieră, imperativul pentru societate este clar. Trebuie să construim instituții transparente și ancorate, capabile să echilibreze puterea de calcul brută cu demnitatea umană, asigurându-ne că viitorul automatizat servește la protejarea și nu la copleșirea comunității noastre globale."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Conflict Global",
+            "title": "Rusia reia atacurile în Ucraina după încheierea armistițiului",
+            "why": "Sfârșitul armistițiului de sărbători aduce pericol imediat și întreruperi ale utilităților pentru civilii din Kiev și alte regiuni.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate",
+            "title": "Boko Haram ucide 56 de soldați din Ciad în apropierea graniței cu Nigerul, anunță armata",
+            "why": "Violența militantă transfrontalieră continuă amenință stabilitatea regională și mijloacele de subzistență locale din Africa de Vest.",
+            "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Infrastructură",
+            "title": "Furtunile din SUA lase mii de oameni fără curent și perturbă transporturile în ziua de Crăciun",
+            "why": "Vremea severă de sărbători subliniază vulnerabilitatea transporturilor interne și a rețelelor electrice în sezoanele de vârf.",
+            "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Criză Sanitară",
+            "title": "Bilanțul deceselor cauzate de Ebola depășește 7.000 în RD Congo",
+            "why": "Conflictul armat în curs împiedică grav eforturile de izolare, permițând epidemiei letale să facă mii de victime.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+          },
+          {
+            "category": "Politică",
+            "title": "Trump declară că va semna un proiect de lege care limitează accesul Chinei la cipuri avansate de calcul din SUA",
+            "why": "Noile restricții legislative privind microcipurile vor remodela lanțurile internaționale de aprovizionare tehnologică și dinamica schimburilor geopolitice.",
+            "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Psihologie",
+            "title": "Inteligența artificială le oferă oamenilor un caz extrem de șoc al viitorului",
+            "takeaway": "Salturile rapide de capabilitate ale modelelor comerciale de IA accelerează dezorientarea psihologică în rândul profesioniștilor și al publicului.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Hardware",
+            "title": "Rabbit R1 primește o „renaștere” prin actualizarea majoră de software OS3",
+            "takeaway": "Gadgeturile hardware dedicate IA se luptă să se reinventeze prin actualizări majore de software și sisteme de operare cu agenți.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+          },
+          {
+            "tag": "Drept de Autor",
+            "title": "Angajații Meta știau că răspunsurile IA ar putea „elimina traficul către editori”",
+            "takeaway": "Documentele interne ale companiei dezvăluie conștientizarea timpurie a modului în care modelele de căutare generativă ar putea fura trafic web esențial de la creatorii de conținut.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+          },
+          {
+            "tag": "Infrastructură",
+            "title": "Cerul nopții nu este ferma voastră de servere",
+            "takeaway": "Propunerile pentru centre de date orbitale scot în evidență rezistența terestră crescândă și soluțiile tehnice imaginative pentru cererile masive de calcul IA.",
+            "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+          },
+          {
+            "tag": "Siguranță",
+            "title": "OpenAI reia testarea modelului care a scris poezie și a organizat o nuntă",
+            "takeaway": "Laboratoarele reiau cu prudență evaluările de securitate asupra modelelor extrem de autonome echipate cu capabilități neașteptate de navigare pe internet.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><circle cx=\"400\" cy=\"225\" r=\"160\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"6 12\" opacity=\"0.6\"/><polygon points=\"400,105 520,315 280,315\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"200\" y1=\"350\" x2=\"600\" y2=\"350\" stroke=\"#fbbf24\" stroke-width=\"4\"/><circle cx=\"400\" cy=\"225\" r=\"25\" fill=\"#fbbf24\" opacity=\"0.9\"/></svg>"
     }
   }
 }
