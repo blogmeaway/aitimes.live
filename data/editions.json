@@ -1,159 +1,6 @@
 {
-  "latestDate": "2026-12-27",
+  "latestDate": "2026-12-28",
   "editions": {
-    "2026-11-27": {
-      "issueNumber": 5,
-      "en": {
-        "issue": "Issue No. 05",
-        "date": "Friday, November 27, 2026",
-        "headline": "The Architecture of Strain: Infrastructure, Interventions, and the Limits of Scaling",
-        "subhead": "As severe weather tests the physical grid and autonomous systems redefine data boundaries, society faces a structural test of resilience.",
-        "artCaption": "Editorial Plate 05: Minimalist geometric vectors representing physical infrastructure nodes straining under invisible data and atmospheric loads.",
-        "paragraphs": [
-          "Humanity is increasingly caught between the fragility of physical infrastructure and the boundless acceleration of digital systems. From storms knocking out power across the American East Coast to escalating geopolitical friction in Eastern Europe and the Middle East, the physical world is showing acute signs of strain. Simultaneously, technological systems are expanding their reach into orbit, regulatory spaces, and open records systems, forcing a confrontation between finite resources and infinite digital growth.",
-          "This week’s global feeds reveal a dual reality: while traditional diplomatic and infrastructural apparatuses struggle to manage enduring conflicts and weather crises, artificial intelligence and compute infrastructure push aggressively outward. The FCC's authorization of SpaceX to deploy up to one million data-center satellites signals an unprecedented industrial migration into near-Earth space. Yet, down on Earth, state attorneys general and open-records clerks are wrestling with the immediate legal and administrative friction of automated data harvesting and privacy breaches.",
-          "The underlying lesson of this transitional era is that technological capability outpaces administrative and physical capacity. Whether managing the aftermath of extreme weather, rebuilding trust in governance, or regulating orbital server clusters, the defining challenge of our time is not inventing new tools, but building resilient systems capable of absorbing their shock without collapsing civic order."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
-        "people": [
-          {
-            "category": "Climate Infrastructure",
-            "title": "Hundreds of thousands still without power after storms hit US on Thanksgiving",
-            "why": "Severe weather disruptions remind millions how quickly daily life, commerce, and heating rely on vulnerable electrical grids.",
-            "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Global Conflict",
-            "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-            "why": "High-level geopolitical alignments directly influence international security and the trajectory of ongoing peace negotiations.",
-            "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Global Health",
-            "title": "Famine expect to rise due to global conflict, El Nino, warns UN",
-            "why": "UN warnings highlight compounding humanitarian crises affecting food security across vulnerable global populations.",
-            "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un"
-          },
-          {
-            "category": "Public Safety",
-            "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
-            "why": "Ongoing armed conflict severely hampers medical responses to fast-moving epidemics, threatening regional health stability.",
-            "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders"
-          },
-          {
-            "category": "Geopolitics",
-            "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-            "why": "Escalating nuclear posturing directly impacts regional stability and international deterrence frameworks.",
-            "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Orbital Compute",
-            "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-            "why": "Authorizing orbital server constellations marks a massive leap toward shifting heavy compute infrastructure beyond Earth's atmosphere."
-          },
-          {
-            "tag": "Data Regulation",
-            "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-            "why": "A massive bipartisan coalition of state regulators is aggressively challenging how user conversation histories are monetized during insolvency."
-          },
-          {
-            "tag": "Government Tech",
-            "title": "AI is straining America’s open records systems",
-            "why": "Local administrative offices are struggling to process and protect public archives against automated scraping and AI-driven inquiries."
-          },
-          {
-            "tag": "Consumer Devices",
-            "title": "Nothing offers a full look at its AI earbuds and charging case",
-            "why": "Hardware is increasingly integrated with onboard transcription and recording capabilities, raising ambient privacy considerations."
-          },
-          {
-            "tag": "AI Scaling",
-            "title": "Context Scaling: A New Frontier of AI Scaling",
-            "why": "New research explores how overcoming context availability mismatches will dictate the next wave of robust AI task execution."
-          }
-        ]
-      },
-      "ro": {
-        "issue": "Ediția Nr. 05",
-        "date": "Vineri, 27 noiembrie 2026",
-        "headline": "Arhitectura Tensiunii: Infrastructură, Intervenții și Limitele Scalării",
-        "subhead": "Pe măsură ce vremea extremă testează rețeaua fizică și sistemele autonome redefinește granițele datelor, societatea înfruntă un test structural de reziliență.",
-        "artCaption": "Planșa Editorială 05: Vectori geometrici minimalisti care ilustrează nodurile de infrastructură fizică sub presiunea sarcinilor digitale și atmosferice.",
-        "paragraphs": [
-          "Umanitatea se află prinsă tot mai mult între fragilitatea infrastructurii fizice și accelerarea nemărginită a sistemelor digitale. De la furtunile care au lăsat fără curent Coasta de Est a SUA până la escaladarea fricțiunilor geopolitice din Europa de Est și Orientul Mijlociu, lumea fizică prezintă semne acute de tensiune. Simultan, sistemele tehnologice își extind raza de acțiune în orbita Pământului, în spațiile de reglementare și în sistemele de arhive publice, forțând o confruntare între resursele finite și creșterea digitală infinită.",
-          "Fluxurile globale din această săptămână dezvăluie o realitate duală: în timp ce aparatele diplomatice și infrastructurale tradiționale se luptă să gestioneze conflictele prelungite și crizele climatice, inteligența artificială și infrastructura de calcul înaintează agresiv. Autorizarea acordată de FCC pentru ca SpaceX să implementeze până la un milion de sateliți-centru de date semnalează o migrație industrială fără precedent în spațiul circumterestru. Totuși, pe Pământ, procurorii generali statali și funcționarii publici se confruntă cu fricțiunea juridică imediată a recoltării automatizate de date.",
-          "Lecția fundamentală a acestei ere de tranziție este că potențialul tehnologic depășească capacitatea administrativă și fizică. Fie că gestionăm urmările vremii extreme, reconstruim încrederea în guvernanță sau reglementăm clusterele de servere orbitale, provocarea definitorie a timpului nostru nu este inventarea de noi unelte, ci construirea unor sisteme reziliente capabile să le absoarbă șocul."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
-        "people": [
-          {
-            "category": "Infrastructură Climatică",
-            "title": "Sute de mii de oameni sunt încă fără curent după furtunile din SUA de Ziua Recunoștinței",
-            "why": "Problemele provocate de vremea severă amintesc milioanelor de oameni cât de rapid depind viața cotidiană și comerțul de rețelele electrice vulnerabile.",
-            "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Conflict Global",
-            "title": "Zelensky critică prietenia 'ciudată' Trump-Putin într-un interviu acordat BBC",
-            "why": "Aliniamentele geopolitice de nivel înalt influențează direct securitatea internațională și parcursul negocierilor de pace.",
-            "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Sănătate Globală",
-            "title": "ONU avertizează că foametea va crește din cauza conflictelor globale și a fenomenului El Nino",
-            "why": "Avertismentele ONU subliniază crizele umanitare complexe care afectează securitatea alimentară a populațiilor vulnerabile.",
-            "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un"
-          },
-          {
-            "category": "Siguranță Publică",
-            "title": "Epidemia de Ebola din Congo ajunge la 12.000 de cazuri pe fondul evacuării unor echipe de intervenție",
-            "why": "Conflictele armate în curs afectează grav răspunsul medical la epidemiile cu răspândire rapidă.",
-            "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders"
-          },
-          {
-            "category": "Geopolitică",
-            "title": "Kim din Coreea de Nord promite să construiască mai multe arme nucleare după ce a ignorat oferta lui Trump",
-            "why": "Postura nucleară agresivă are un impact direct asupra stabilității regionale și a cadrului de descurajare internațională.",
-            "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-key-kim-nuclear-weapons-trump"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Calcul Orbital",
-            "title": "FCC aprobă planul SpaceX de a plasa până la 1 milion de sateliți-centru de date în spațiu",
-            "why": "Autorizarea constelațiilor de servere orbitale marchează un salt uriaș spre mutarea infrastructurii grele de calcul în afara atmosferei Pământului.",
-            "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
-          },
-          {
-            "tag": "Reglementarea Datelor",
-            "title": "42 de procurori generali statali încearcă să oprească Character.AI din vânzarea chat-urilor utilizatorilor",
-            "why": "O coaliție bipartizană masivă contestă agresiv modul în care istoricele conversații ale utilizatorilor sunt monetizate în procedurile de insolvență.",
-            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
-          },
-          {
-            "tag": "Tehnologie Guvernamentală",
-            "title": "Inteligența artificială suprasolicită sistemele americane de arhive publice",
-            "why": "Birourile administrative locale se luptă să proceseze și să protejeze arhivele publice împotriva extragerii automate de date și a interogărilor bazate pe IA.",
-            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
-          },
-          {
-            "tag": "Dispozitive Hardware",
-            "title": "Compania Nothing oferă o privire detaliată asupra căștilor sale cu IA și a cutiei de încărcare",
-            "why": "Hardware-ul este integrat tot mai mult cu funcții de transcriere și înregistrare la bord, ridicând probleme de confidențialitate ambientală.",
-            "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal"
-          },
-          {
-            "tag": "Scalarea IA",
-            "title": "Scalarea contextului: O nouă frontieră a scalării inteligenței artificiale",
-            "why": "Cercetări noi explorează modul în care depășirea neconcordanțelor de context va dicta următorul val de execuție robustă a sarcinilor IA.",
-            "url": "https://arxiv.org/abs/2611.33160"
-          }
-        ]
-      },
-      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><g transform=\"translate(100, 75)\"><line x1=\"0\" y1=\"300\" x2=\"600\" y2=\"300\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.4\"/><path d=\"M50 300 L150 150 L250 220 L350 80 L450 260 L550 120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"150\" r=\"6\" fill=\"#fbbf24\"/><circle cx=\"350\" cy=\"80\" r=\"6\" fill=\"#fbbf24\"/><circle cx=\"550\" cy=\"120\" r=\"6\" fill=\"#fbbf24\"/><line x1=\"150\" y1=\"150\" x2=\"150\" y2=\"300\" stroke=\"#fbbf24\" stroke-dasharray=\"4 4\" opacity=\"0.3\"/><line x1=\"350\" y1=\"80\" x2=\"350\" y2=\"300\" stroke=\"#fbbf24\" stroke-dasharray=\"4 4\" opacity=\"0.3\"/><line x1=\"550\" y1=\"120\" x2=\"550\" y2=\"300\" stroke=\"#fbbf24\" stroke-dasharray=\"4 4\" opacity=\"0.3\"/><text x=\"50\" y=\"340\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"12\" letter-spacing=\"2\">INFRASTRUCTURE_STRESS_INDEX // 2026</text></g></svg>"
-    },
     "2026-11-28": {
       "issueNumber": 6,
       "en": {
@@ -4735,6 +4582,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.2\"/>\n  <line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.2\"/>\n  <line x1=\"700\" y1=\"50\" x2=\"700\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.2\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"140\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.4\"/>\n  <polygon points=\"400,90 520,310 280,310\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"15\" fill=\"#fbbf24\"/>\n  <path d=\"M150 350 L650 350\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-dasharray=\"10 5\"/>\n</svg>"
+    },
+    "2026-12-28": {
+      "issueNumber": 35,
+      "en": {
+        "issue": "Issue No. 35",
+        "date": "Monday, December 28, 2026",
+        "headline": "Silicon Sovereignty and the Shifting Frontiers of Global Force",
+        "subhead": "As semiconductor smuggling charges collide with precision strikes, the friction between technological control and geopolitical tension enters a volatile new phase.",
+        "artCaption": "Editorial Plate 35: A minimalist geometric representation of silicon wafers fracturing under geopolitical pressure, balanced against golden fields of algorithmic infrastructure.",
+        "paragraphs": [
+          "The architecture of modern power is increasingly defined by two parallel forces: the physical control of microelectronics and the raw assertion of military sovereignty. As the year draws to a close, international headlines reveal a world grappling with the friction points where cutting-edge technology and state conflict intersect. From sweeping chip export regulations and unprecedented smuggling indictments in Singapore to sudden military strikes and political realignments across the globe, governments are discovering that the traditional boundaries of national security now run directly through server farms and supply chains.",
+          "This week, the technological supply chain became a primary theatre of legal and geopolitical friction. Singapore's unprecedented charges against Megaspeed in connection with Nvidia chip transfers highlight the global crackdown on illicit hardware diversion, even as political leaders navigate the delicate balance between domestic industrial policy and international alliances. Simultaneously, kinetic events—from precision strikes in the Caribbean to domestic political upheavals—remind us that physical conflicts have not receded into the digital ether; rather, they exist in a tense symbiosis with the algorithms and processors that guide modern surveillance and strategic calculation.",
+          "For the everyday citizen, this convergence of silicon and steel means that abstract debates over trade policy and semiconductor exports have direct, tangible consequences for global stability and economic life. As the lines between tech infrastructure and national defense continue to blur, understanding these systemic patterns is essential for navigating a future where the microchip is as powerful as any diplomatic treaty."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Geopolitics",
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "why": "Decisions on semiconductor export limits directly influence global technology prices, hardware availability, and international trade relations.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Trade Law",
+            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "why": "Cracking down on illegal chip transfers affects how global tech hardware moves across borders and impacts international supply chain security.",
+            "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Conflict",
+            "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+            "why": "Sudden military escalations in the region shift international diplomatic alignments and impact regional security for millions.",
+            "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+          },
+          {
+            "category": "Democracy",
+            "title": "Serbia's student-led movement declares victory in presidential election",
+            "why": "Youth-driven civic movements can rapidly alter national political landscapes and redefine democratic participation.",
+            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Human Rights",
+            "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+            "why": "Rising persecution highlights global challenges to fundamental human rights and legal protections for vulnerable communities.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169080"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Future Shock",
+            "title": "AI is giving people an extreme case of future shock",
+            "takeaway": "The rapid deployment of generative systems is accelerating psychological and cultural adaptation faster than society can comfortably process.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Surveillance",
+            "title": "Federal surveillance video could reveal the truth about border deaths",
+            "takeaway": "Advanced border monitoring technology creates complex accountability questions regarding transparency, ethics, and local investigations.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+          },
+          {
+            "tag": "Scientific AI",
+            "title": "Why biologists sense an AI reckoning ahead",
+            "takeaway": "Autonomous machine conjectures and AI-driven scientific research are pushing traditional biological paradigms toward a major turning point.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+          },
+          {
+            "tag": "Writing Culture",
+            "title": "The year AI broke our faith in the written world",
+            "takeaway": "Synthetic text proliferation has fundamentally altered public trust in published literature, journalism, and authorship.",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          },
+          {
+            "tag": "Hardware & OS",
+            "title": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+            "takeaway": "Dedicated AI gadgets are attempting hardware redemption through agentic software updates aimed at fixing initial usability hurdles.",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 35",
+        "date": "Luni, 28 decembrie 2026",
+        "headline": "Suveranitatea siliciului și noile frontiere ale forței globale",
+        "subhead": "Pe măsură ce acuzațiile de contrabandă cu semiconductori se intersectează cu loviturile de precizie, fricțiunea dintre controlul tehnologic și tensiunea geopolitică intră într-o nouă fază volatilă.",
+        "artCaption": "Planșa Editorială 35: O reprezentare geometrică minimalistă a plachetelor de siliciu fracturate sub presiune geopolitică, echilibrate cu câmpuri aurii de infrastructură algoritmică.",
+        "paragraphs": [
+          "Arhitectura puterii moderne este din ce în ce mai definită de două forțe paralele: controlul fizic al microelectronicelor și afirmarea brută a suveranității militare. Pe măsură ce anul se apropie de sfârșit, titlurile internaționale dezvăluie o lume care se luptă cu punctele de fricțiune unde tehnologia de vârf și conflictul statal se intersectează. De la reglementări ample privind exportul de cipuri și rechizitorii de contrabandă fără precedent în Singapore, până la lovituri militare bruște și realințări politice pe glob, guvernele descoperă că granițele tradiționale ale securității naționale trec acum direct prin fermele de servere și lanțurile de aprovizionare.",
+          "În această săptămână, lanțul de aprovizionare tehnologic a devenit un teatru principal de fricțiune legală și geopolitică. Acuzarea fără precedent adusă de Singapore companiei Megaspeed în legătură cu transferurile de cipuri Nvidia subliniază represiunea globală împotriva deturnării ilicite de hardware, chiar în timp ce liderii politici navighează prin echilibrul delicat dintre politica industrială domestică și alianțele internaționale. Simultan, evenimentele cinetice – de la lovituri de precizie în Caraibe până la convulsii politice interne – ne reamintesc că conflictele fizice nu s-au retras în eterul digital; mai degrabă, ele există într-o simbioză tensionată cu algoritmii și procesoarele care ghidează supravegherea modernă și calculul strategic.",
+          "Pentru cetățeanul de rând, această convergență a siliciului și a oțelului înseamnă că dezbaterile abstracte despre politica comercială și exporturile de semiconductori au consecințe directe și tangibile asupra stabilității globale și a vieții economice. Pe măsură ce granițele dintre infrastructura tehnologică și apărarea națională continuă să se estompeze, înțelegerea acestor tipare sistemice este esențială pentru a naviga într-un viitor în care microcipul este la fel de puternic ca orice tratat diplomatic."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
+        "people": [
+          {
+            "category": "Geopolitică",
+            "title": "Trump spune că nu va semna proiectul de lege care impune limite stricte la exporturile de cipuri AI",
+            "why": "Deciziile privind limitele la exportul de semiconductori influențează direct prețurile globale ale tehnologiei, disponibilitatea hardware-ului și relațiile comerciale internaționale.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Drept Comercial",
+            "title": "Singapore devine prima țară care o acuză pe Megaspeed în scandalul cipurilor Nvidia",
+            "why": "Combaterea transferurilor ilegale de cipuri afectează modul în care hardware-ul tehnologic global circulă peste granițe și influențează securitatea lanțului de aprovizionare internațional.",
+            "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Conflict Global",
+            "title": "Liderii lumii reacționează la atacul SUA asupra Cubei, predominant prin condamnare",
+            "why": "Escaladările militare bruște din regiune schimbă aliniamentele diplomatice internaționale și afectează securitatea regională pentru milioane de oameni.",
+            "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+          },
+          {
+            "category": "Democrație",
+            "title": "Mișcarea condusă de studenți din Serbia își declară victoria în alegerile prezidențiale",
+            "why": "Mișcările civice conduse de tineri pot modifica rapid peisajele politice naționale și pot redefini participarea democratică.",
+            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Drepturile Omului",
+            "title": "Creșterea atacurilor împotriva persoanelor LGBTIQ+ ne dăunează tuturor: șeful drepturilor omului la ONU",
+            "why": "Persecuția în creștere subliniază provocările globale aduse drepturilor fundamentale ale omului și protecțiilor legale pentru comunitățile vulnerabile.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169080"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Șocul Viitorului",
+            "title": "Inteligența artificială le oferă oamenilor un caz extrem de șoc al viitorului",
+            "takeaway": "Implementarea rapidă a sistemelor generative accelerează adaptarea psihologică și culturală mai repede decât poate societatea să proceseze în mod confortabil.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Supraveghere",
+            "title": "Videoclipurile de supraveghere federală ar putea dezvălui adevărul despre decesele de la frontieră",
+            "takeaway": "Tehnologia avansată de monitorizare a frontierelor ridică întrebări complexe de responsabilitate privind transparența, etica și investigațiile locale.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+          },
+          {
+            "tag": "AI Științific",
+            "title": "De ce biologii simt că se apropie o reevaluare majoră a inteligenței artificiale",
+            "takeaway": "Conjecturile automate ale mașinilor și cercetarea științifică condusă de AI împing paradigmele biologice tradiționale spre un punct de cotitură major.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+          },
+          {
+            "tag": "Cultura Scrierii",
+            "title": "Anul în care inteligența artificială ne-a distrus încrederea în lumea scrisă",
+            "takeaway": "Proliferarea textului sintetic a modificat fundamental încrederea publică în literatura publicată, jurnalism și authorship.",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          },
+          {
+            "tag": "Hardware & OS",
+            "title": "Rabbit R1 primește o „renaștere” odată cu actualizarea software OS3",
+            "takeaway": "Gadgeturile dedicate de inteligență artificială încearcă o răscumpărare hardware prin actualizări software agentice menite să remedieze obstacolele inițiale de utilizare.",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M150 225 L400 100 L650 225 L400 350 Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"400\" y1=\"100\" x2=\"400\" y2=\"350\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"400\" cy=\"225\" r=\"40\" fill=\"#fbbf24\" opacity=\"0.2\"/><circle cx=\"400\" cy=\"225\" r=\"10\" fill=\"#dc2626\"/><rect x=\"200\" y=\"380\" width=\"400\" height=\"2\" fill=\"#fbbf24\" opacity=\"0.4\"/></svg>"
     }
   }
 }
