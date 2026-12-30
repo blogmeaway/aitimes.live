@@ -1,164 +1,6 @@
 {
-  "latestDate": "2026-12-29",
+  "latestDate": "2026-12-30",
   "editions": {
-    "2026-11-29": {
-      "issueNumber": 7,
-      "en": {
-        "issue": "Issue No. 07",
-        "date": "Sunday, November 29, 2026",
-        "headline": "The Dual Frontier: Between Ancient Soil and Silicon Skies",
-        "subhead": "As geopolitical friction reignites over old-world resources, a new architecture of intelligence is quietly colonizing the orbit and the airwaves.",
-        "artCaption": "Editorial Plate 07: A minimalist synthesis of orbital data networks intersecting with traditional territorial resource extraction.",
-        "paragraphs": [
-          "The final Sunday of November 2026 reveals a world vibrating at two distinct frequencies. On the surface, the ghosts of the 20th century remain restless: Argentina’s challenge to Falklands oil drilling and the tragic 'lost generation' of Sudan remind us that the struggle for soil, sovereignty, and survival remains the primary human burden. From the air strikes in Myanmar to the polarized polling stations in Spain, the physical map of the world is being redrawn by the same forces of friction that have defined our species for millennia.",
-          "Yet, looking upward and inward, a second map is being drafted. This week’s synthesis highlights a pivot toward the 'Starmind'—SpaceX’s deployment of a million AI-equipped satellites—and Google’s move to patent personalized, AI-generated reality feeds. We are witnessing the birth of an autonomous infrastructure that exists above and beyond national borders. While diplomats argue over maritime law in the South Atlantic, the tech giants are litigating the very nature of consciousness and the ownership of trade secrets, as seen in the escalating legal warfare between OpenAI and Apple.",
-          "The synthesis of these two realities suggests a widening gap between the governed and the governors of the machine. Whether it is a boy rescued from a borehole in Indonesia or the 42 attorneys general fighting to protect user data from bankruptcy liquidators, the individual remains the fragile variable in an increasingly automated equation. The lesson of this week is clear: as we fight for the energy of the past, we must not lose sight of the algorithms that are already dictating the energy of our future."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
-        "people": [
-          {
-            "category": "Human Rights",
-            "title": "Sudan's Lost Generation",
-            "why": "Three years of war have displaced millions of children, trading classrooms for a desperate fight for survival.",
-            "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
-          },
-          {
-            "category": "Global Conflict",
-            "title": "Escalation in Myanmar",
-            "why": "Military air strikes on civilian venues signal a brutal intensification of the internal conflict in Southeast Asia.",
-            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Democracy",
-            "title": "Spain’s Polarized Election",
-            "why": "The outcome of today's vote will serve as a litmus test for the stability of European democratic institutions.",
-            "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
-          },
-          {
-            "category": "Geopolitics",
-            "title": "Falklands Oil Dispute",
-            "why": "A tribunal's rejection of Argentina's bid to stop drilling underscores the rising tension over offshore energy resources.",
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
-          },
-          {
-            "category": "Regional Stability",
-            "title": "Taiwan’s Local Elections",
-            "why": "Local results are being watched globally as a precursor to the island's 2028 presidential landscape.",
-            "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Infrastructure",
-            "title": "SpaceX ‘Starmind’ Authorized",
-            "takeaway": "The FCC's approval for 1 million AI satellites marks the transition of space into a massive, orbital data center.",
-            "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
-          },
-          {
-            "tag": "Privacy",
-            "title": "Character.AI Sale Blocked",
-            "takeaway": "42 state AGs are setting a precedent that user data cannot be treated as a simple asset in AI bankruptcy cases.",
-            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
-          },
-          {
-            "tag": "Philosophy",
-            "title": "The Consciousness Debate",
-            "takeaway": "Philosophers are challenging Anthropic's claims, highlighting the growing tension between AI marketing and biological reality.",
-            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
-          },
-          {
-            "tag": "Media",
-            "title": "Google’s AI Video Patent",
-            "takeaway": "The 'My Channel' concept suggests a future where entertainment is a perfectly closed, AI-generated feedback loop.",
-            "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
-          },
-          {
-            "tag": "Governance",
-            "title": "Open Records Strain",
-            "takeaway": "AI-generated requests are overwhelming local government systems, threatening the transparency of civic institutions.",
-            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
-          }
-        ]
-      },
-      "ro": {
-        "issue": "Ediția Nr. 07",
-        "date": "Duminică, 29 noiembrie 2026",
-        "headline": "Frontiera Dublă: Între Pământul Străvechi și Cerul de Siliciu",
-        "subhead": "În timp ce fricțiunile geopolitice se reaprind pentru resursele lumii vechi, o nouă arhitectură a inteligenței colonizează discret orbita și undele.",
-        "artCaption": "Planșa Editorială 07: O sinteză minimalistă a rețelelor de date orbitale care se intersectează cu extracția tradițională de resurse teritoriale.",
-        "paragraphs": [
-          "Ultima duminică din noiembrie 2026 dezvăluie o lume care vibrează pe două frecvențe distincte. La suprafață, fantomele secolului XX rămân neliniștite: contestarea de către Argentina a forajelor petroliere din Falkland și tragica „generație pierdută” a Sudanului ne amintesc că lupta pentru pământ, suveranitate și supraviețuire rămâne povara principală a umanității. De la atacurile aeriene din Myanmar până la secțiile de votare polarizate din Spania, harta fizică a lumii este redesenată de aceleași forțe de fricțiune care ne-au definit specia de milenii.",
-          "Totuși, privind în sus și spre interior, o a doua hartă este în curs de elaborare. Sinteza acestei săptămâni evidențiază un pivot către „Starmind” — desfășurarea de către SpaceX a unui milion de sateliți echipați cu IA — și decizia Google de a patenta fluxuri de realitate personalizate, generate de IA. Asistăm la nașterea unei infrastructuri autonome care există deasupra și dincolo de granițele naționale. În timp ce diplomații se ceartă pe dreptul maritim în Atlanticul de Sud, giganții tehnologici litigiază însăși natura conștiinței și proprietatea secretelor comerciale, așa cum se vede în războiul juridic tot mai acerb dintre OpenAI și Apple.",
-          "Sinteza acestor două realități sugerează un decalaj tot mai mare între cei guvernați și guvernanții mașinii. Fie că este vorba despre un băiat salvat dintr-un puț în Indonezia sau despre cei 42 de procurori generali care luptă pentru a proteja datele utilizatorilor de lichidatorii de faliment, individul rămâne variabila fragilă într-o ecuație tot mai automatizată. Lecția acestei săptămâni este clară: în timp ce luptăm pentru energia trecutului, nu trebuie să pierdem din vedere algoritmii care dictează deja energia viitorului nostru."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
-        "people": [
-          {
-            "category": "Drepturile Omului",
-            "title": "Generația Pierdută a Sudanului",
-            "why": "Trei ani de război au strămutat milioane de copii, schimbând școala pe o luptă disperată pentru supraviețuire.",
-            "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
-          },
-          {
-            "category": "Conflict Global",
-            "title": "Escaladare în Myanmar",
-            "why": "Atacurile aeriene militare asupra zonelor civile semnalează o intensificare brutală a conflictului intern din Asia de Sud-Est.",
-            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Democrație",
-            "title": "Alegeri Polarizate în Spania",
-            "why": "Rezultatul votului de astăzi va servi drept test de rezistență pentru stabilitatea instituțiilor democratice europene.",
-            "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
-          },
-          {
-            "category": "Geopolitică",
-            "title": "Disputa Petrolieră din Falkland",
-            "why": "Respingerea de către un tribunal a cererii Argentinei de a opri forajele subliniază tensiunea crescândă asupra resurselor energetice offshore.",
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
-          },
-          {
-            "category": "Stabilitate Regională",
-            "title": "Alegerile Locale din Taiwan",
-            "why": "Rezultatele locale sunt urmărite la nivel global ca un precursor al peisajului prezidențial din 2028.",
-            "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Infrastructură",
-            "title": "SpaceX ‘Starmind’ Autorizat",
-            "takeaway": "Aprobarea FCC pentru 1 milion de sateliți IA marchează tranziția spațiului într-un centru masiv de date orbital.",
-            "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
-          },
-          {
-            "tag": "Confidențialitate",
-            "title": "Vânzarea Character.AI Blocată",
-            "takeaway": "42 de procurori generali stabilesc un precedent conform căruia datele utilizatorilor nu sunt simple active în cazuri de faliment IA.",
-            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
-          },
-          {
-            "tag": "Filozofie",
-            "title": "Dezbaterea despre Conștiință",
-            "takeaway": "Filozofii contestă afirmațiile Anthropic, subliniind tensiunea dintre marketingul IA și realitatea biologică.",
-            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
-          },
-          {
-            "tag": "Media",
-            "title": "Brevetul Google pentru Video IA",
-            "takeaway": "Conceptul 'My Channel' sugerează un viitor în care divertismentul este un circuit închis perfect de feedback generat de IA.",
-            "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
-          },
-          {
-            "tag": "Guvernanță",
-            "title": "Presiune pe Înregistrările Publice",
-            "takeaway": "Cererile generate de IA copleșesc sistemele administrației locale, amenințând transparența instituțiilor civice.",
-            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
-          }
-        ]
-      },
-      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><circle cx=\"400\" cy=\"225\" r=\"120\" stroke=\"#fbbf24\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"/><path d=\"M280 225 L520 225 M400 105 L400 345\" stroke=\"#fbbf24\" stroke-width=\"1\" opacity=\"0.3\"/><rect x=\"380\" y=\"300\" width=\"40\" height=\"60\" fill=\"#dc2626\" opacity=\"0.8\"/><path d=\"M380 360 L420 360 L400 300 Z\" fill=\"#dc2626\"/><g fill=\"#fbbf24\"><circle cx=\"400\" cy=\"60\" r=\"3\"/><circle cx=\"550\" cy=\"150\" r=\"3\"/><circle cx=\"550\" cy=\"300\" r=\"3\"/><circle cx=\"400\" cy=\"390\" r=\"3\"/><circle cx=\"250\" cy=\"300\" r=\"3\"/><circle cx=\"250\" cy=\"150\" r=\"3\"/></g><path d=\"M400 60 Q550 150 550 300 Q400 390 250 300 Q250 150 400 60\" stroke=\"#fbbf24\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"5,5\"/><text x=\"400\" y=\"420\" fill=\"#fbbf24\" font-family=\"serif\" font-size=\"14\" text-anchor=\"middle\" letter-spacing=\"2\">ORBITAL SOVEREIGNTY / GEOPOLITICAL FRICTION</text></svg>"
-    },
     "2026-11-30": {
       "issueNumber": 8,
       "en": {
@@ -4740,6 +4582,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M 100 350 L 300 250 L 500 300 L 700 150\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"5,5\"/><path d=\"M 50 400 Q 400 50 750 400\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\"/><circle cx=\"750\" cy=\"400\" r=\"8\" fill=\"#dc2626\"/><g fill=\"#fbbf24\" opacity=\"0.6\"><rect x=\"295\" y=\"245\" width=\"10\" height=\"10\"/><rect x=\"495\" y=\"295\" width=\"10\" height=\"10\"/><rect x=\"695\" y=\"145\" width=\"10\" height=\"10\"/></g><text x=\"50\" y=\"50\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"12\">PREDICTION_MARKET_VOLATILITY: HIGH</text><text x=\"50\" y=\"70\" fill=\"#dc2626\" font-family=\"monospace\" font-size=\"12\">KINETIC_EVENT_DETECTED: HAVANA</text></svg>"
+    },
+    "2026-12-30": {
+      "issueNumber": 37,
+      "en": {
+        "issue": "Issue No. 37",
+        "date": "Wednesday, December 30, 2026",
+        "headline": "The Fractured Horizon: When Geopolitical Friction Meets Autonomous Speed",
+        "subhead": "As international conflicts collide with unprecedented cyber breaches and automated intelligence shifts, the closing days of 2026 reveal a fragile digital ecosystem.",
+        "artCaption": "Editorial Plate 37: Geometric abstraction of intersecting global friction nodes, rendered in slate and crimson against a gold grid.",
+        "paragraphs": [
+          "The closing days of 2026 present a striking juxtaposition: traditional geopolitical confrontation is accelerating at the exact moment digital infrastructure experiences deep systemic vulnerabilities. From military strikes in the Caribbean to massive holiday data breaches hitting industry giants like Google, the boundary between physical conflict and digital vulnerability has effectively dissolved. Nations and organizations find themselves navigating a terrain where kinetic actions trigger immediate digital ripples.",
+          "Beneath these headlines lies a deeper structural transition. Reports projecting 2027 as the 'year of the machines' alongside revelations of sophisticated code thefts highlight an accelerating race toward automation. While corporations grapple with compute financing and workforce transformations, security perimeters are tested past their limits. The speed at which advanced systems operate now outpaces both regulatory oversight and traditional institutional response mechanisms.",
+          "As we cross the threshold into a new year, the imperative is clear: society must build resilient governance frameworks that match the velocity of technological disruption. Ignoring the interconnected nature of security, labor markets, and geopolitical stability will only deepen the friction. The challenge ahead is not merely managing innovation, but ensuring that human agency remains central as autonomous systems reshape our world."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Geopolitics",
+            "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+            "why": "Developments in US-Cuba relations signal potential shifts in hemispheric stability that could impact regional security.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Conflict",
+            "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+            "why": "Ongoing hostilities affect millions and remind citizens of the persistent fragility of European security corridors.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Cybersecurity",
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "why": "Major enterprise breaches demonstrate how vulnerable core technological infrastructure is to targeted cyber attacks.",
+            "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Labor & Economy",
+            "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+            "why": "Rapid automation trends threaten workforce stability, signaling upcoming shifts in employment and living standards.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss"
+          },
+          {
+            "category": "Business",
+            "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+            "why": "Corporate leadership statements can instantly sway market value, impacting investor confidence and luxury retail economies.",
+            "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Infrastructure",
+            "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+            "takeaway": "Shifts in venture funding models threaten the sustainability of smaller cloud providers relying heavily on dominant chipmakers.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+          },
+          {
+            "tag": "Future Shock",
+            "title": "AI is giving people an extreme case of future shock",
+            "takeaway": "Rapid technological acceleration is outstripping psychological adaptation, leaving individuals bewildered by ongoing paradigm shifts.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Leadership",
+            "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+            "takeaway": "Blunt executive commentary underscores a growing ideological divide within the tech elite regarding human utility.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          },
+          {
+            "tag": "Privacy",
+            "title": "PlayStation has been training AI on your personal data for months",
+            "takeaway": "Silent background data collection practices continue to spark consumer privacy concerns across mainstream digital platforms.",
+            "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+          },
+          {
+            "tag": "Multi-Agent Systems",
+            "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+            "takeaway": "Optimizing multi-agent architecture is critical for scaling enterprise automation without incurring prohibitive latency costs.",
+            "url": "https://arxiv.org/abs/2612.45484"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 37",
+        "date": "Miercuri, 30 decembrie 2026",
+        "headline": "Orizontul Fracturat: Când Fricțiunea Geopolitică Întâlnește Viteza Autonomă",
+        "subhead": "Pe măsură ce conflictele internaționale se intersectezează cu atacuri cibernetice majore și transformări ale inteligenței artificiale, sfârșitul anului 2026 dezvăluie un ecosistem digital fragil.",
+        "artCaption": "Planșa Editorială 37: Abstracție geometrică a nodurilor de fricțiune globală, redată în tonuri de gri-ardezie și roșu aprins pe un fundal aurit.",
+        "paragraphs": [
+          "Zilele de final ale anului 2026 oferă o juxtapunere frapantă: confruntarea geopolitică tradițională accelerează în momentul în care infrastructura digitală se confruntă cu vulnerabilități sistemice profunde. De la loviturile militare din Caraibe până la masivele atacuri cibernetice de sărbători care au vizat giganți precum Google, granița dintre conflictul fizic și cel digital practic s-a dizolvat. Națiunile și organizațiile navighează acum într-un mediu unde acțiunile cinetice declanșează unde de șoc digitale imediate.",
+          "Sub aceste titluri se ascunde o tranziție structurală mult mai profundă. Rapoartele care proiectează anul 2027 drept „anul mașinilor”, alături de dezvăluirile privind furtul de cod sofisticat, subliniază o cursă accelerată spre automatizare. În timp ce corporațiile se luptă cu finanțarea puterii de calcul și cu transformările forței de muncă, perimetrele de securitate sunt testate dincolo de limitele lor. Viteza cu care operează sistemele avansate depășește acum atât supravegherea de reglementare, cât și mecanismele tradiționale de răspuns instituțional.",
+          "Pe măsură ce pășim pragul noului an, imperativul este clar: societatea trebuie să construiască cadre de guvernanță reziliente care să țină pasul cu viteza disrupției tehnologice. Ignorarea naturii interconectate a securității, a piețelor muncii și a stabilității geopolitice nu va face decât să adâncească fricțiunea. Provocarea viitoare nu este doar gestionarea inovației, ci garantarea faptului că agenția umană rămâne centrală pe măsură ce sistemele autonome ne remodelează lumea."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Geopolitică",
+            "title": "Trump spune că SUA discută cu Cuba „zilnic” după atacuri",
+            "why": "Evoluțiile din relațiile dintre SUA și Cuba semnalează posibile schimbări în stabilitatea hemisferică, ce ar putea afecta securitatea regională.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Conflict",
+            "title": "Rusia și Ucraina efectuează atacuri mortale înainte de armistițiul de Anul Nou",
+            "why": "Hostilitățile continue afectează milioane de oameni și amintesc cetățenilor de fragilitatea persistentă a coridoarelor de securitate europene.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Securitate Cibernetică",
+            "title": "Google spune că un cod AI de ultimă generație a fost furat într-un atac cibernetic de Crăciun",
+            "why": "Breșele majore din mediul enterprise demonstrează cât de vulnerabilă este infrastructura tehnologică esențială în fața atacurilor cibernetice țintite.",
+            "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Muncă și Economie",
+            "title": "Cum va fi 2027 „anul mașinilor” cu mai puțin de lucru pentru britanici: Un raport",
+            "why": "Tendințele rapide de automatizare amenință stabilitatea forței de muncă, semnalând schimbări viitoare în ocuparea forței de muncă și nivelul de trai.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss"
+          },
+          {
+            "category": "Business",
+            "title": "Acțiunile proprietarului Gucci scad după ce șeful a spus că îi „mulg” pe cumpărătorii bogați „ca pe vaci”",
+            "why": "Declarațiile conducerii corporatiste pot influența instantaneu valoarea de piață, impactând încrederea investitorilor și economia comerțului de lux.",
+            "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Infrastructură",
+            "title": "Nvidia a finanțat o explozie de companii de inteligență artificială — acum s-ar putea să le lase baltă",
+            "takeaway": "Schimbările din modelele de finanțare cu capital de risc amenință sustenabilitatea furnizorilor mai mici de cloud care depind puternic de producătorii dominanți de cipuri.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+          },
+          {
+            "tag": "Șoc Viitor",
+            "title": "Inteligența artificială le oferă oamenilor un caz extrem de șoc al viitorului",
+            "takeaway": "Accelerarea tehnologică rapidă depășește adaptarea psihologică, lăsând indivizii derutați de schimbările continue de paradigmă.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Conducere",
+            "title": "Șeful AI de la Meta a numit oamenii „proști” și a prezis o societate post-AI în care oamenii nu muncesc",
+            "takeaway": "Comentariile executive directe subliniază o prăpastie ideologică în creștere în cadrul elitei tehnologice cu privire la utilitatea umană.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          },
+          {
+            "tag": "Confidențialitate",
+            "title": "PlayStation antrenează AI pe datele tale personale de luni de zile",
+            "takeaway": "Practicile silențioase de colectare a datelor în fundal continuă să stârnească îngrijorări legate de confidențialitatea consumatorilor pe platformele digitale majore.",
+            "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+          },
+          {
+            "tag": "Sisteme Multi-Agent",
+            "title": "Câte agenți poate rura un LLM? Precizie, latență și cost într-un sistem de rutare multi-agent în producție",
+            "takeaway": "Optimizarea arhitecturii multi-agent este esențială pentru scalarea automatizării enterprise fără a genera costuri prohibitive de latență.",
+            "url": "https://arxiv.org/abs/2612.45484"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M0 0L800 450M800 0L0 450\" stroke=\"#fbbf24\" stroke-width=\"0.5\" opacity=\"0.15\"/><circle cx=\"400\" cy=\"225\" r=\"150\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\" opacity=\"0.4\"/><rect x=\"250\" y=\"125\" width=\"300\" height=\"200\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/><line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"8 4\"/><circle cx=\"400\" cy=\"225\" r=\"12\" fill=\"#fbbf24\"/></svg>"
     }
   }
 }
