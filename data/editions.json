@@ -1,164 +1,6 @@
 {
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "editions": {
-    "2026-11-30": {
-      "issueNumber": 8,
-      "en": {
-        "issue": "Issue No. 08",
-        "date": "Monday, November 30, 2026",
-        "headline": "The Friction of Governance: When Global Crises Meet Automated Strain",
-        "subhead": "As geopolitical alliances fray and local systems grapple with digital transformation, humanity is discovering that our institutions were built for an era of paper, not pixels.",
-        "artCaption": "Editorial Plate 08: A minimalist representation of interlocking geometric gears strained by glowing digital threads over a dark slate expanse.",
-        "paragraphs": [
-          "History does not always unfold with a dramatic bang; often, it creaks under the sheer weight of administrative exhaustion. Across the globe, from the crowded courts of post-conflict stabilization talks to small-town administrative offices wrestling with public record requests, the underlying machinery of society is showing deep fatigue. We are attempting to pilot twenty-first-century complexities with twentieth-century bureaucratic chassis, creating an unsustainable friction between rapid technological acceleration and sluggish human governance.",
-          "Consider the dual pressures visible in this week's dispatches. In international corridors, emergency alliances are being forged and fractured—from proposed peacekeeping pilots in Gaza to shifting political alliances in Spain and Pakistan—while domestically, communities are drowning in the administrative and toxic fallout of our technological demands, such as the cobalt race in Congo and open records straining under AI's footprint. The common thread is not merely conflict, but the struggle for control. Whether nations are relaxing arms export rules to manage continental security or regulators are mobilizing against corporate data sales, every decision reflects an urgent scramble to maintain order as old paradigms dissolve.",
-          "For the everyday citizen, this overarching friction translates into a pervasive sense of instability. The macro-level shifts—corporate accountability battles, geopolitical realignments, and infrastructure strain—ultimately determine local economic realities, municipal budgets, and personal freedoms. As we navigate this transitional era, the ultimate challenge is not just solving individual crises, but re-engineering our civic infrastructure so that human dignity and transparency are preserved before the speed of change outruns our ability to govern ourselves."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
-        "people": [
-          {
-            "category": "Middle East",
-            "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-            "why": "This marks a critical shift toward internationalized security management in the region, potentially altering the daily reality of the conflict.",
-            "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
-          },
-          {
-            "category": "Europe",
-            "title": "Voters in Spain cast ballots in hotly contested elections",
-            "why": "The strong showing of far-right factions could reshape domestic policy and European political dynamics alike.",
-            "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections"
-          },
-          {
-            "category": "Global Resources",
-            "title": "Communities say race for Congo's cobalt is poisoning their lives",
-            "why": "The hidden human and environmental cost of the clean energy transition directly impacts vulnerable local populations.",
-            "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives"
-          },
-          {
-            "category": "Geopolitics",
-            "title": "Switzerland votes to ease strict arms export rules",
-            "why": "A historic pivot for Swiss neutrality that will impact European defense manufacturing and trade alliances.",
-            "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Humanitarian",
-            "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-            "why": "Ongoing threats to medical aid workers deepen humanitarian catastrophes and test international humanitarian law.",
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Regulation",
-            "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-            "why": "State-level legal coalitions are stepping up aggressive oversight on user data liquidation during corporate bankruptcies.",
-            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
-          },
-          {
-            "tag": "Infrastructure",
-            "title": "AI is straining America’s open records systems",
-            "why": "Automated data generation is overwhelming local administrative systems built for human-scale transparency.",
-            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
-          },
-          {
-            "tag": "Hardware & Policy",
-            "title": "Jensen Huang scheduled to testify before Congress this week",
-            "why": "As chipmakers achieve unprecedented economic and geopolitical leverage, legislative scrutiny is hitting a fever pitch.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
-          },
-          {
-            "tag": "Ethics",
-            "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-            "why": "Deep philosophical skepticism pushes back against corporate marketing framing advanced models as sentient entities.",
-            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
-          },
-          {
-            "tag": "Media Futures",
-            "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-            "why": "Algorithmic hyper-personalization threatens to dissolve shared cultural touchstones into isolated echo chambers.",
-            "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
-          }
-        ]
-      },
-      "ro": {
-        "issue": "Ediția Nr. 08",
-        "date": "Luni, 30 noiembrie 2026",
-        "headline": "Fricțiunea guvernanței: Când crizele globale întâlnesc tensiunea automatizată",
-        "subhead": "Pe măsură ce alianțele geopolitice se destramă și sistemele locale se luptă cu transformarea digitală, omenirea descoperă că instituțiile noastre au fost construite pentru o eră a hârtiei, nu a pixelilor.",
-        "artCaption": "Planșa Editorială 08: O reprezentare minimalistă a unor angrenaje geometrice interconectate, tensionate de fire digitale luminoase pe un fundal de ardezie închisă.",
-        "paragraphs": [
-          "Istoria nu se desfășoară întotdeauna cu un zgomot dramatic; adesea, ea scârțâie sub greutatea pură a epuizării administrative. La nivel global, de la sălile aglomerate ale discuțiilor de stabilizare post-conflict până la birourile administrative din orașe mici care se luptă cu cererile de informații publice, mecanismul de bază al societății dă semne de oboseală profundă. Încercăm să pilotăm complexitățile secolului al XXI-lea cu un șasiu birocratic din secolul al XX-lea, creând o fricțiune nesustenabilă între accelerarea tehnologică rapidă și guvernanța umană lentă.",
-          "Luați în considerare presiunile duble vizibile în știrile acestei săptămâni. Pe coridoarele internaționale, alianțele de urgență sunt forțate și fracturate — de la propuneri de misiuni de menținere a păcii în Gaza până la schimbări politice în Spania și Pakistan —, în timp ce pe plan intern comunitățile se sufocă sub povara administrativă și poluarea toxică generate de cererile noastre tehnologice, cum ar fi cursa pentru cobalt din Congo sau sistemele de arhivare puse la încercare de amprenta AI. Firul comun nu este doar conflictul, ci lupta pentru control. Fie că națiunile relaxează regulile de export de armament pentru a gestiona securitatea continentală, fie că autoritățile de reglementare se mobilizează împotriva vânzării de date corporative, fiecare decizie reflectă o grabă urgentă de a menține ordinea pe măsură ce vechile paradigme se dizolvă.",
-          "Pentru cetățeanul de rând, această fricțiune generalizată se traduce printr-un sentiment omniprezent de instabilitate. Schimbările macroeconomice și geopolitice determină în cele din urmă realitățile economice locale, bugetele municipale și libertățile personale. Pe măsură ce navigăm în această eră de tranziție, adevărata provocare nu este doar rezolvarea crizelor individuale, ci reînnoirea infrastructurii civice, astfel încât demnitatea umană și transparența să fie păstrate înainte ca ritmul schimbării să depășească capacitatea noastră de auto-guvernare."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI",
-        "people": [
-          {
-            "category": "Orientul Mijlociu",
-            "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-            "why": "Acest pas marchează o schimbare critică către gestionarea internaționalizată a securității în regiune, putând modifica realitatea zilnică a conflictului.",
-            "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
-          },
-          {
-            "category": "Europa",
-            "title": "Voters in Spain cast ballots in hotly contested elections",
-            "why": "Ascensiunea puternică a facțiunilor de extremă dreaptă ar putea remodela atât politica internă, cât și dinamica politică europeană.",
-            "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections"
-          },
-          {
-            "category": "Resurse Globale",
-            "title": "Communities say race for Congo's cobalt is poisoning their lives",
-            "why": "Costul uman și de mediu ascuns al tranziției energetice curate afectează direct populațiile locale vulnerabile.",
-            "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives"
-          },
-          {
-            "category": "Geopolitică",
-            "title": "Switzerland votes to ease strict arms export rules",
-            "why": "O cotitură istorică pentru neutralitatea elvețiană care va influența producția de apărare și alianțele comerciale europene.",
-            "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "category": "Umanitar",
-            "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-            "why": "Amenințările continue la adresa lucrătorilor umanitari adâncesc catastrofele și pun la încercare dreptul internațional.",
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Reglementare",
-            "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-            "why": "Coalițiile juridice statale intensifică supravegherea agresivă a lichidării datelor utilizatorilor în timpul falimentelor corporative.",
-            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
-          },
-          {
-            "tag": "Infrastructură",
-            "title": "AI is straining America’s open records systems",
-            "why": "Generarea automatizată de date suprasolicită sistemele administrative locale concepute pentru transparența la scară umană.",
-            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
-          },
-          {
-            "tag": "Hardware și Politici",
-            "title": "Jensen Huang scheduled to testify before Congress this week",
-            "why": "Pe măsură ce producătorii de cipuri obțin o influență economică fără precedent, controlul legislativ atinge cote maxime.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
-          },
-          {
-            "tag": "Etică",
-            "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-            "why": "Scepticismul filozofic profund respinge retorica de marketing corporativ care tratează modelele avansate ca entități simțitoare.",
-            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
-          },
-          {
-            "tag": "Viitorul Media",
-            "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-            "why": "Hiper-personalizarea algoritmică amenință să dizolve punctele de reper culturale comune în camere de eco izolate.",
-            "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
-          }
-        ]
-      },
-      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"800\" height=\"450\" fill=\"#141821\"/>\n  <line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-opacity=\"0.3\" stroke-dasharray=\"6 6\"/>\n  <line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"400\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-opacity=\"0.3\" stroke-dasharray=\"6 6\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"120\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-opacity=\"0.4\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"80\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"10 5\"/>\n  <circle cx=\"400\" cy=\"225\" r=\"25\" fill=\"#fbbf24\"/>\n  <path d=\"M250 120 L320 180 L280 260 Z\" fill=\"#dc2626\" fill-opacity=\"0.7\"/>\n  <path d=\"M550 320 L480 280 L520 190 Z\" fill=\"#fbbf24\" fill-opacity=\"0.5\"/>\n  <circle cx=\"250\" cy=\"120\" r=\"6\" fill=\"#fbbf24\"/>\n  <circle cx=\"550\" cy=\"320\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"50\" y=\"400\" font-family=\"monospace\" font-size=\"12\" fill=\"#fbbf24\" letter-spacing=\"2\">AI TIMES // ISSUE 08</text>\n</svg>"
-    },
     "2026-12-01": {
       "issueNumber": 9,
       "en": {
@@ -4740,6 +4582,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M0 0L800 450M800 0L0 450\" stroke=\"#fbbf24\" stroke-width=\"0.5\" opacity=\"0.15\"/><circle cx=\"400\" cy=\"225\" r=\"150\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\" opacity=\"0.4\"/><rect x=\"250\" y=\"125\" width=\"300\" height=\"200\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/><line x1=\"100\" y1=\"225\" x2=\"700\" y2=\"225\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"8 4\"/><circle cx=\"400\" cy=\"225\" r=\"12\" fill=\"#fbbf24\"/></svg>"
+    },
+    "2026-12-31": {
+      "issueNumber": 38,
+      "en": {
+        "issue": "Issue No. 38",
+        "date": "Thursday, December 31, 2026",
+        "headline": "The Architecture of Acceleration: Looking Back at the Year of Infrastructure Strain and Structural Shock",
+        "subhead": "As 2026 closes with geopolitical tremors and unprecedented computational power demands, humanity faces a profound reckoning between rapid technological expansion and fragile planetary realities.",
+        "artCaption": "Editorial Plate 38: A minimalist geometric representation of towering data center grids casting shadows across shifting geopolitical fault lines, rendered in dark slate, warm gold, and crimson.",
+        "paragraphs": [
+          "We stand at the precipice of a new year, looking back at twelve months that tested the limits of both human resilience and planetary infrastructure. From massive energy demands fueling next-generation AI architectures to sudden diplomatic crises and regional flashpoints, 2026 has been defined by a deep sense of future shock. The velocity of change has outpaced our conventional institutions, forcing societies to confront the structural friction of an interconnected yet intensely fractured world.",
+          "Beneath the daily noise of trade restrictions, border surveillance data, and fragile holiday ceasefires lies a deeper technological undercurrent. The computational hunger of artificial intelligence has transitioned from a theoretical challenge into a physical reality, rewriting energy grids and redrawing corporate alliances. Yet, as neoclouds evolve and autonomous agents push into materials science and clinical workflows, the gap between digital capability and physical vulnerability grows ever more pronounced.",
+          "As the calendar turns, the imperative for the coming year is clear: we must reconcile our relentless drive for acceleration with sustainable stewardship. Whether managing the energy footprint of silicon or navigating complex global diplomacy, our survival depends not just on building faster systems, but on anchoring them in profound human wisdom and structural equity."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Geopolitics",
+            "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+            "why": "Escalating tensions in the Middle East threaten global energy markets and international stability.",
+            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Global Conflict",
+            "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+            "why": "A temporary holiday truce offers a brief humanitarian respite amidst ongoing regional devastation.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Trade Policy",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "why": "Major protectionist shifts in the automotive sector reshape global supply chains and economic competition.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Natural Disasters",
+            "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+            "why": "Extreme weather events and remote geography compound the tragic human cost of climate volatility.",
+            "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+          },
+          {
+            "category": "Migration",
+            "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+            "why": "Deadlier maritime routes continue to claim thousands of lives despite an overall drop in attempted crossings.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169092"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Future Shock",
+            "title": "AI is giving people an extreme case of future shock",
+            "takeaway": "The rapid deployment of frontier generative models is fundamentally destabilizing how humans perceive temporal continuity and professional stability.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Cybersecurity",
+            "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+            "takeaway": "High-profile intellectual property thefts highlight the escalating vulnerability of foundational AI model architectures to sophisticated cyberattacks.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+          },
+          {
+            "tag": "Infrastructure",
+            "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+            "takeaway": "The financial interdependence between chip manufacturing giants and specialized neocloud providers faces critical stress tests heading into 2027.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+          },
+          {
+            "tag": "Autonomous Agents",
+            "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+            "takeaway": "Autonomous agents are transitioning from digital text assistants into active scientific executors capable of driving complex physical discovery.",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          },
+          {
+            "tag": "Clinical AI",
+            "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+            "takeaway": "Structured clinical pathways significantly enhance the safety and diagnostic precision of language models in critical oncology applications.",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 38",
+        "date": "Joi, 31 decembrie 2026",
+        "headline": "Arhitectura accelerării: Privire retrospectivă asupra anului marcat de presiuni asupra infrastructurii și șocuri structurale",
+        "subhead": "Pe măsură ce anul 2026 se încheie sub semnul fiorilor geopolitici și al cererilor fără precedent de putere de calcul, omenirea se confruntă cu o evaluare profundă între expansiunea tehnologică rapidă și realitățile planetare fragile.",
+        "artCaption": "Planșa Editorială 38: O reprezentare geometrică minimalistă a rețelelor impunătoare de centre de date care proiectează umbre peste liniile de falie geopolitice în mișcare, realizată în ardezie închisă, auriu cald și roșu stacojiu.",
+        "paragraphs": [
+          "Ne aflăm la precipiciul unui nou an, privind înapoi spre douăsprezece luni care au testat limitele rezilienței umane și ale infrastructurii planetare. De la cererile masive de energie care alimentează arhitecturile AI de generație viitoare până la crize diplomatice bruște și puncte de conflict regionale, anul 2026 a fost definit de un profund sentiment de șoc al viitorului. Viteza schimbării a depășit instituțiile noastre convenționale, forțând societățile să înfrunte fricțiunea structurală a unei lumi interconectate, dar profund fracturate.",
+          "Dincolo de zgomotul zilnic al restricțiilor comerciale, al datelor de supraveghere a frontierelor și al armistițiilor fragile de sărbători, se află un curent tehnologic subteran mai profund. Foamea computațională a inteligenței artificiale a trecut de la o provocare teoretică la o realitate fizică, rescriind rețelele energetice și redesenând alianțele corporative. Totuși, pe măsură ce neocloudurile evoluează și agenții autonomi pătrund în știința materialelor și fluxurile clinice de lucru, decalajul dintre capacitatea digitală și vulnerabilitatea fizică devine tot mai pronunțat.",
+          "Pe măsură ce calendarul se schimbă, imperativul pentru anul viitor este clar: trebuie să reconciliem impulsul nostru neîncetat spre accelerare cu o administrare durabilă. Fie că gestionăm amprenta energetică a siliciului, fie că navigăm prin diplomația globală complexă, supraviețuirea noastră depinde nu doar de construirea unor sisteme mai rapide, ci de ancorarea acestora într-o profundă înțelepciune umană și echitate structurală."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Geopolitică",
+            "title": "Iranul avertizează că este „pregătit de luptă”, în timp ce Trump analizează posibile lovituri majore ale SUA",
+            "why": "Tensiunile în escaladare din Orientul Mijlociu amenință piețele globale de energie și stabilitatea internațională.",
+            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Conflict Global",
+            "title": "Rusia și Ucraina fac un nou schimb de sute de prizonieri pe măsură ce armistițiul de Anul Nou pare să se mențină",
+            "why": "Un armistițiu temporar de sărbători oferă un scurt respiro umanitar în mijlocul devastării regionale continue.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Politică Comercială",
+            "title": "Trump semnează o lege pentru interzicerea mașinilor chinezești pe piața din SUA",
+            "why": "Schimbările protecționiste majore din sectorul auto remodelează lanțurile globale de aprovizionare și competiția economică.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Dezastre Naturale",
+            "title": "Un ministru indian declară că cel puțin 65 de oameni au murit într-o avalanșă în Kashmirul himalayan",
+            "why": "Fenomenele meteo extreme și geografia izolată sporesc costul uman tragic al volatilității climatice.",
+            "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+          },
+          {
+            "category": "Migrație",
+            "title": "Decesele refugiaților și migranților pe mare sunt în creștere în ciuda numărului mai mic de traversări",
+            "why": "Rutele maritime mai periculoase continuă să ceară mii de vieți în ciuda unei scăderi generale a tentativelor de traversare.",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169092"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Șocul Viitorului",
+            "title": "Inteligența artificială provoacă oamenilor un caz extrem de șoc al viitorului",
+            "takeaway": "Implementarea rapidă a modelelor generative de frontieră destabilizează fundamental modul în care oamenii percep continuitatea temporală și stabilitatea profesională.",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+          },
+          {
+            "tag": "Securitate Cibernetică",
+            "title": "Încălcarea codului sursă Gemini AI de la Google este investigată de FBI",
+            "takeaway": "Furturile de proprietate intelectuală de înaltă clasă evidențiază vulnerabilitatea tot mai mare a arhitecturilor de modele AI fundamentale în fața atacurilor cibernetice sofisticate.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+          },
+          {
+            "tag": "Infrastructură",
+            "title": "Nvidia a finanțat o explozie de companii AI — acum s-ar putea să le lase baltă",
+            "takeaway": "Interdependența financiară dintre giganții producători de cipuri și furnizorii specializați de neocloud se confruntă cu teste de stres critice pe parcursul anului 2027.",
+            "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+          },
+          {
+            "tag": "Agenți Autonomi",
+            "title": "Benchmark-uri, competențe și fluxuri de lucru: AI agentic pentru simularea materialelor",
+            "takeaway": "Agenții autonomi trec de la stadiul de asistenți de text digital la cel de executanți științifici activi, capabili să stimuleze descoperiri fizice complexe.",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          },
+          {
+            "tag": "AI Clinic",
+            "title": "Graficele ghidurilor executabile îmbunătățesc luarea deciziilor bazate pe modele lingvistice mari în leucemia acută mieloide",
+            "takeaway": "Căile clinice structurate sporesc semnificativ siguranța și precizia diagnostică a modelelor lingvistice în aplicații oncologice critice.",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><g stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.4\" fill=\"none\"><line x1=\"100\" y1=\"350\" x2=\"100\" y2=\"100\"/><line x1=\"200\" y1=\"350\" x2=\"200\" y2=\"70\"/><line x1=\"300\" y1=\"350\" x2=\"300\" y2=\"130\"/><line x1=\"400\" y1=\"350\" x2=\"400\" y2=\"50\"/><line x1=\"500\" y1=\"350\" x2=\"500\" y2=\"110\"/><line x1=\"600\" y1=\"350\" x2=\"600\" y2=\"90\"/><line x1=\"700\" y1=\"350\" x2=\"700\" y2=\"150\"/></g><circle cx=\"400\" cy=\"225\" r=\"120\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\" opacity=\"0.8\"/><circle cx=\"400\" cy=\"225\" r=\"80\" stroke=\"#fbbf24\" stroke-width=\"1\" fill=\"none\" opacity=\"0.5\"/><line x1=\"0\" y1=\"350\" x2=\"800\" y2=\"350\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.8\"/><polygon points=\"390,105 410,105 400,85\" fill=\"#dc2626\"/></svg>"
     }
   }
 }
