@@ -1,164 +1,6 @@
 {
-  "latestDate": "2026-12-31",
+  "latestDate": "2027-01-01",
   "editions": {
-    "2026-12-01": {
-      "issueNumber": 9,
-      "en": {
-        "issue": "Issue No. 09",
-        "date": "Tuesday, December 1, 2026",
-        "headline": "The Architecture of Fragility",
-        "subhead": "As AI-assisted cyberattacks strain national borders and encryption faces a structural reckoning, the global infrastructure of trust is entering a phase of forced evolution.",
-        "artCaption": "Editorial Plate 09: A fractured geometric shield representing the erosion of traditional encryption and the porous nature of modern digital borders.",
-        "paragraphs": [
-          "The news of the day suggests a world where physical and digital boundaries are simultaneously fraying. From Estonia shuttering its Russian border to the Canadian government detecting AI-assisted incursions into its sovereign networks, the traditional 'gate' — whether a stone wall or a firewall — is proving increasingly porous. We are witnessing the transition from a world of static defenses to one of dynamic, algorithmic survival.",
-          "This friction is not merely technical; it is geopolitical and institutional. While Nvidia’s Jensen Huang navigates the corridors of Congress to defend the supply chain of intelligence, the UN reports a derailment in human development progress. The irony is sharp: we are cracking the most complex mathematical puzzles with machines while failing to maintain the basic upward trajectory of human welfare. The open records of our democracies are buckling under the weight of automated requests, and our encryption standards — the bedrock of digital privacy — are being scrutinized for cracks.",
-          "The takeaway for the citizen of 2026 is that the 'default' state of security has expired. Whether it is the College Board losing student data to AI-enabled breaches or the sudden shift in Spanish governance, the systems we took for granted are being rewritten. To thrive in this era, we must move beyond the illusion of permanent stability and begin building systems that are resilient by design, rather than by tradition."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
-        "people": [
-          {
-            "category": "Cybersecurity",
-            "title": "Canada detects suspected AI-assisted cyberattack on government networks",
-            "why": "This signals that national governments are now facing automated threats capable of overwhelming standard digital defenses.",
-            "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
-          },
-          {
-            "category": "Global Progress",
-            "title": "UN report reveals global human development has been derailed by crises",
-            "why": "It highlights that despite technological leaps, the average quality of life for many is stagnating or declining due to systemic instability.",
-            "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
-          },
-          {
-            "category": "Geopolitics",
-            "title": "Spain's shift to the right following conservative election victory",
-            "why": "A change in leadership in a major EU nation could shift international stances on climate, migration, and Middle East diplomacy.",
-            "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
-          },
-          {
-            "category": "Diplomacy",
-            "title": "Kim Jong Un arrives in Beijing for first state visit since Russian pivot",
-            "why": "This meeting could redefine the balance of power in East Asia as North Korea balances its ties between Moscow and Beijing.",
-            "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
-          },
-          {
-            "category": "Climate",
-            "title": "Los Angeles prepares for life-threatening storms and flash floods",
-            "why": "Extreme weather following seismic activity shows the compounding risks faced by major urban population centers.",
-            "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Mathematics",
-            "title": "AI helps solve long-standing major problem in mathematics",
-            "takeaway": "AI is moving from a language tool to a reasoning engine capable of advancing pure science beyond human intuition.",
-            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
-          },
-          {
-            "tag": "Cryptography",
-            "title": "Frontier labs investigate AI's potential threat to current encryption",
-            "takeaway": "The math protecting your bank account and private messages may need an urgent upgrade as AI capabilities evolve.",
-            "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
-          },
-          {
-            "tag": "Corporate War",
-            "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-            "takeaway": "The alliance between the biggest AI lab and the biggest hardware maker has officially turned into a legal battleground for talent and data.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
-          },
-          {
-            "tag": "Information",
-            "title": "Apple licenses news content from BBC and CNN to improve Siri AI",
-            "takeaway": "Tech giants are increasingly paying for verified human facts to prevent their AI from hallucinating or spreading misinformation.",
-            "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
-          },
-          {
-            "tag": "Regulation",
-            "title": "Anthropic CEO calls for global slowdown on frontier AI development",
-            "takeaway": "Even leaders of the top AI firms are expressing fear that the speed of progress is outpacing our ability to control the outcomes.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
-          }
-        ]
-      },
-      "ro": {
-        "issue": "Ediția Nr. 09",
-        "date": "Marți, 1 decembrie 2026",
-        "headline": "Arhitectura Fragilității",
-        "subhead": "Pe măsură ce atacurile cibernetice asistate de IA pun presiune pe granițele naționale și criptarea se confruntă cu un declin structural, infrastructura globală a încrederii intră într-o fază de evoluție forțată.",
-        "artCaption": "Planșa Editorială 09: Un scut geometric fracturat ce reprezintă eroziunea criptării tradiționale și natura poroasă a frontierelor digitale moderne.",
-        "paragraphs": [
-          "Știrile zilei sugerează o lume în care granițele fizice și digitale se destramă simultan. De la Estonia, care își închide frontiera cu Rusia, până la guvernul canadian care detectează incursiuni asistate de IA în rețelele sale suverane, 'poarta' tradițională — fie ea un zid de piatră sau un firewall — se dovedește a fi tot mai poroasă. Asistăm la tranziția de la o lume a apărării statice la una a supraviețuirii algoritmice dinamice.",
-          "Această fricțiune nu este doar tehnică; este geopolitică și instituțională. În timp ce Jensen Huang de la Nvidia navighează pe coridoarele Congresului pentru a apăra lanțul de aprovizionare al inteligenței, ONU raportează o deraiere a progresului dezvoltării umane. Ironia este ascuțită: rezolvăm cele mai complexe puzzle-uri matematice cu ajutorul mașinilor, în timp ce eșuăm să menținem traiectoria ascendentă de bază a bunăstării umane. Arhivele publice ale democrațiilor noastre se clatină sub greutatea cererilor automatizate, iar standardele noastre de criptare sunt analizate pentru fisuri.",
-          "Concluzia pentru cetățeanul anului 2026 este că starea de securitate 'implicită' a expirat. Fie că este vorba despre College Board care pierde datele studenților în urma breșelor activate de IA sau despre schimbarea bruscă a guvernării în Spania, sistemele pe care le consideram sigure sunt în curs de rescriere. Pentru a prospera în această eră, trebuie să depășim iluzia stabilității permanente și să începem să construim sisteme reziliente prin design, nu prin tradiție."
-        ],
-        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
-        "people": [
-          {
-            "category": "Securitate Cibernetică",
-            "title": "Canada detectează un atac cibernetic suspectat a fi asistat de IA asupra rețelelor guvernamentale",
-            "why": "Acest lucru semnalează că guvernele naționale se confruntă acum cu amenințări automatizate capabile să copleșească apărările digitale standard.",
-            "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
-          },
-          {
-            "category": "Progres Global",
-            "title": "Raportul ONU arată că progresul dezvoltării umane globale a fost deraiat de crize",
-            "why": "Subliniază faptul că, în ciuda salturilor tehnologice, calitatea medie a vieții stagnează sau scade din cauza instabilității sistemice.",
-            "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
-          },
-          {
-            "category": "Geopolitică",
-            "title": "Schimbarea Spaniei spre dreapta în urma victoriei conservatoare în alegeri",
-            "why": "O schimbare de leadership într-o națiune majoră din UE ar putea modifica pozițiile internaționale privind clima, migrația și diplomația din Orientul Mijlociu.",
-            "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
-          },
-          {
-            "category": "Diplomație",
-            "title": "Kim Jong Un sosește la Beijing pentru prima vizită de stat după apropierea de Rusia",
-            "why": "Această întâlnire ar putea redefini echilibrul de putere în Asia de Est, în timp ce Coreea de Nord își balansează legăturile între Moscova și Beijing.",
-            "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
-          },
-          {
-            "category": "Climă",
-            "title": "Los Angeles se pregătește pentru furtuni care pun viața în pericol și inundații rapide",
-            "why": "Vremea extremă care urmează activității seismice arată riscurile compuse cu care se confruntă marile centre urbane.",
-            "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "aiWorld": [
-          {
-            "tag": "Matematică",
-            "title": "IA ajută la rezolvarea unei probleme majore de lungă durată în matematică",
-            "takeaway": "IA trece de la a fi un instrument lingvistic la un motor de raționament capabil să avanseze știința pură dincolo de intuiția umană.",
-            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
-          },
-          {
-            "tag": "Criptografie",
-            "title": "Laboratoarele de frontieră investighează amenințarea potențială a IA la adresa criptării actuale",
-            "takeaway": "Matematica care vă protejează contul bancar și mesajele private ar putea avea nevoie de o actualizare urgentă pe măsură ce IA evoluează.",
-            "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
-          },
-          {
-            "tag": "Război Corporativ",
-            "title": "OpenAI dă în judecată Apple pentru presupusa furare a secretelor comerciale",
-            "takeaway": "Alianța dintre cel mai mare laborator de IA și cel mai mare producător de hardware s-a transformat oficial într-un câmp de luptă legal.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
-          },
-          {
-            "tag": "Informație",
-            "title": "Apple licențiază conținut de știri de la BBC și CNN pentru a îmbunătăți Siri AI",
-            "takeaway": "Giganții tech plătesc tot mai mult pentru fapte umane verificate pentru a preveni halucinațiile IA sau răspândirea dezinformării.",
-            "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
-          },
-          {
-            "tag": "Reglementare",
-            "title": "CEO-ul Anthropic cere o încetinire globală a dezvoltării modelelor de IA de frontieră",
-            "takeaway": "Chiar și liderii firmelor de top din IA își exprimă teama că viteza progresului depășește capacitatea noastră de a controla rezultatele.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
-          }
-        ]
-      },
-      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><path d=\"M400 50 L650 150 V300 L400 400 L150 300 V150 Z\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-dasharray=\"10 5\"/><path d=\"M400 50 L400 400 M150 150 L650 300 M150 300 L650 150\" stroke=\"#dc2626\" stroke-width=\"1\" opacity=\"0.5\"/><circle cx=\"400\" cy=\"225\" r=\"80\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"4\"/><path d=\"M360 225 L440 225 M400 185 L400 265\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"380\" y=\"205\" width=\"40\" height=\"40\" fill=\"#141821\" stroke=\"#fbbf24\" transform=\"rotate(45 400 225)\"/><g opacity=\"0.6\"><path d=\"M100 100 L120 120 M700 350 L680 330 M100 350 L120 330 M700 100 L680 120\" stroke=\"#fbbf24\" stroke-width=\"2\"/></g></svg>"
-    },
     "2026-12-02": {
       "issueNumber": 10,
       "en": {
@@ -4740,6 +4582,164 @@
         ]
       },
       "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><g stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.4\" fill=\"none\"><line x1=\"100\" y1=\"350\" x2=\"100\" y2=\"100\"/><line x1=\"200\" y1=\"350\" x2=\"200\" y2=\"70\"/><line x1=\"300\" y1=\"350\" x2=\"300\" y2=\"130\"/><line x1=\"400\" y1=\"350\" x2=\"400\" y2=\"50\"/><line x1=\"500\" y1=\"350\" x2=\"500\" y2=\"110\"/><line x1=\"600\" y1=\"350\" x2=\"600\" y2=\"90\"/><line x1=\"700\" y1=\"350\" x2=\"700\" y2=\"150\"/></g><circle cx=\"400\" cy=\"225\" r=\"120\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\" opacity=\"0.8\"/><circle cx=\"400\" cy=\"225\" r=\"80\" stroke=\"#fbbf24\" stroke-width=\"1\" fill=\"none\" opacity=\"0.5\"/><line x1=\"0\" y1=\"350\" x2=\"800\" y2=\"350\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.8\"/><polygon points=\"390,105 410,105 400,85\" fill=\"#dc2626\"/></svg>"
+    },
+    "2027-01-01": {
+      "issueNumber": 39,
+      "en": {
+        "issue": "Issue No. 39",
+        "date": "Friday, January 1, 2027",
+        "headline": "The Threshold of Future Shock: Navigating the Friction Between Autonomous Progress and Human Continuity",
+        "subhead": "As new regulations collide with unprecedented technological acceleration on the first day of 2027, society faces a profound crisis of pace.",
+        "artCaption": "Editorial Plate 39: A minimalist geometric composition featuring intersecting slate lines and a piercing golden horizon, symbolizing the tension between systemic acceleration and human stability.",
+        "paragraphs": [
+          "We enter 2027 standing on a seismic fault line where historical permanence meets exponential velocity. Across the globe, the opening hours of the new year are marked not merely by celebratory fireworks, but by the quiet friction of new state technology laws, escalating infrastructure strains from autonomous compute demands, and a collective psychological future shock. When software systems can independently formulate scientific conjectures and reshape economic realities overnight, the human experience of time itself begins to fracture.",
+          "Today's verified intelligence wires capture this duality with striking clarity. From the rollout of 2027's sweeping state-level algorithmic and safety statutes in the United States to the geopolitical anxieties rippling from Washington to Tehran, Havana, and Gaza, the physical and digital worlds are colliding. Meanwhile, the AI industry confronts its own reckonings—ranging from FBI investigations into major code breaches to the precarious financial balancing acts sustaining hyper-scale neocloud infrastructure. These developments are not isolated events; they are symptoms of a civilization rapidly rewriting its operating system under fire.",
+          "The challenge before us is no longer about predicting what technology can achieve, but about preserving human agency and continuity amid relentless disruption. As autonomous agents take root in regulated enterprise and small language models push intelligence to edge devices, we must demand architectural transparency and social guardrails. Only by anchoring innovation to human well-being can we transform future shock from a destabilizing hazard into a manageable transition toward a more deliberate tomorrow."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Global Politics",
+            "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+            "why": "Shifts in U.S. policy toward Latin America directly impact regional stability, trade, and migration patterns affecting everyday citizens.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Labor & Economy",
+            "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
+            "why": "Changes to wages, healthcare access, and import tariffs immediately alter household budgets and purchasing power for millions of families.",
+            "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss"
+          },
+          {
+            "category": "Geopolitics",
+            "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+            "why": "Escalation risks in the Middle East influence global energy prices, security postures, and international travel safety.",
+            "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+          },
+          {
+            "category": "Civil Society",
+            "title": "Pope Leo warns against ‘worship of power’ in New Year address",
+            "why": "High-level moral appeals on the misuse of power and technology set the ethical tone for international cooperation and human rights.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss"
+          },
+          {
+            "category": "Humanitarian",
+            "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+            "why": "Ongoing regional conflicts cause devastating civilian casualties and deepen humanitarian crises that reverberate across global communities.",
+            "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Governance & Law",
+            "title": "Meet the new tech laws of 2027",
+            "takeaway": "New state-level regulations establish mandatory guardrails against algorithmic harms, deepfakes, and uncontrolled energy consumption.",
+            "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+          },
+          {
+            "tag": "Security & Cyber",
+            "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+            "takeaway": "Federal involvement in proprietary AI model code theft highlights the escalating national security stakes surrounding frontier intellectual property.",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+          },
+          {
+            "tag": "Infrastructure",
+            "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+            "takeaway": "Vulnerabilities in neocloud financing models threaten to disrupt the delicate compute supply chain underpinning generative AI startups.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+          },
+          {
+            "tag": "Science & Discovery",
+            "title": "Why biologists sense an AI reckoning ahead",
+            "takeaway": "The autonomous generation of hundreds of scientific conjectures by AI marks a profound shift toward machine-driven hypothesis testing.",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          },
+          {
+            "tag": "Compliance",
+            "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+            "takeaway": "New technical frameworks provide verifiable audit trails and erasure protocols necessary to meet stringent regulatory mandates for autonomous agents.",
+            "url": "https://arxiv.org/abs/2612.49247"
+          }
+        ]
+      },
+      "ro": {
+        "issue": "Ediția Nr. 39",
+        "date": "Vineri, 1 ianuarie 2027",
+        "headline": "Pragul Șocului de Viitor: Navigarea Fricțiunii Dintre Progresul Autonom și Continuitatea Umană",
+        "subhead": "Pe măsură ce noile reglementări se ciocnesc de o accelerare tehnologică fără precedent în prima zi a anului 2027, societatea se confruntă cu o criză profundă a ritmului.",
+        "artCaption": "Planșa Editorială 39: O compoziție geometrică minimalistă care prezintă linii de ardezie intersectate și un orizont auriu strălucitor, simbolizând tensiunea dintre accelerarea sistemică și stabilitatea umană.",
+        "paragraphs": [
+          "Pășim în 2027 aflându-ne pe o falie sismică unde permanența istorică întâlnește viteza exponențială. De-a lungul globului, primele ore ale noului an sunt marcat nu doar de focurile de artificii festive, ci și de fricțiunea silențioasă a noilor legi tehnologice statale, de tensiunile infrastructurale în creștere din cauza cererilor de calcul autonom și de un șoc de viitor psihologic colectiv. Atunci când sistemele software pot formula în mod independent ipoteze științifice și pot remoula realitățile economice peste noapte, experiența umană a timpului începe să se fractureze.",
+          "Fluxurile de informații verificate de astăzi surprind această dualitate cu o claritate izbitoare. De la lansarea statutelor cuprinzătoare privind siguranța și algoritmii la nivel statal în Statele Unite pentru 2027, până la anxietățile geopolitice care se propagă de la Washington la Teheran, Havana și Gaza, lumile fizică și digitală se ciocnesc. Între timp, industria inteligenței artificiale se confruntă propriile sale socoteli — de la anchetele FBI privind breșe majore de cod până la echilibrele financiare precare care susțin infrastructura de neocloud de scară largă. Aceste evoluții nu sunt evenimente izolate; ele sunt simptomele unei civilizații care își rescrie rapid sistemul de operare sub presiune.",
+          "Provocarea care ne stă înainte nu mai constă în a prezice ce poate realiza tehnologia, ci în a păstra agenția umană și continuitatea în mijlocul unei disfuncții necruțătoare. Pe măsură ce agenții autonomi își găsesc locul în companiile reglementate și modelele lingvistice mici împing inteligența către dispozitivele periferice, trebuie să cerem transparență arhitecturală și plase de siguranță socială. Doar ancorând inovația în bunăstarea umană putem transforma șocul de viitor dintr-un pericol destabilizator într-o tranziție gestionabilă către un mâine mai deliberat."
+        ],
+        "sources": "BBC World, Al Jazeera, NPR World, UN News, MIT Tech Review AI, The Verge AI, ArXiv CS.AI",
+        "people": [
+          {
+            "category": "Politică Globală",
+            "title": "Raúl Castro spune că Cuba va 'depăși obstacolele', în timp ce Trump afirmă că familia Castro ar putea părăsi țara",
+            "why": "Schimbările în politica S.U.A. față de America Latină afectează în mod direct stabilitatea regională, comerțul și modelele de migrație care influențează cetățenii de rând.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "category": "Muncă și Economie",
+            "title": "Noul an aduce salarii noi, reduceri în sănătate și tarife vamale în S.U.A.",
+            "why": "Modificările aduse salariilor, accesului la asistență medicală și tarifelor de import modifică imediat bugetele gospodăriilor și puterea de cumpărare pentru milioane de familii.",
+            "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss"
+          },
+          {
+            "category": "Geopolitică",
+            "title": "Trump cântărește noi atacuri împotriva Iranului. Și ce se poate aștepta lumea de la noul an",
+            "why": "Riscurile de escaladare din Orientul Mijlociu influențează prețurile globale ale energiei, posturile de securitate și siguranța călătoriilor internaționale.",
+            "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+          },
+          {
+            "category": "Societate Civilă",
+            "title": "Papa Leon avertizează împotriva „cultului puterii” în mesajul de Anul Nou",
+            "why": "Apelurile morale la nivel înalt privind utilizarea greșită a puterii și a tehnologiei stabilesc tonul etic pentru cooperarea internațională și drepturile omului.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss"
+          },
+          {
+            "category": "Umanitar",
+            "title": "Atacurile israeliene au ucis 13 palestinieni în Gaza, spun salvatorii",
+            "why": "Conflictele regionale în curs provoacă victime civile devastatoare și adâncesc crizele umanitare care reverberează în comunitățile globale.",
+            "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "aiWorld": [
+          {
+            "tag": "Guvernanță și Legislație",
+            "title": "Faceți cunoștință cu noile legi tehnologice din 2027",
+            "takeaway": "Noile reglementări la nivel de stat stabilesc măsuri de protecție obligatorii împotriva daunelor algoritmice, a deepfake-urilor și a consumului necontrolat de energie.",
+            "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+          },
+          {
+            "tag": "Securitate și Cibernetică",
+            "title": "Încălcarea codului AI Gemini de la Google este investigată de FBI",
+            "takeaway": "Implicația federală în furtul de cod pentru modelele de inteligență artificială proprietare subliniază mizele tot mai mari de securitate națională din jurul proprietății intelectuale de frontieră.",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+          },
+          {
+            "tag": "Infrastructură",
+            "title": "Nvidia a finanțat o explozie de companii AI — acum le-ar putea lăsa în aer",
+            "takeaway": "Vulnerabilitățile din modelele de finanțare neocloud amenință să perturbe lanțul de aprovizionare cu putere de calcul care stă la baza startup-urilor de IA generativă.",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+          },
+          {
+            "tag": "Știință și Descoperire",
+            "title": "De ce simt biologii că se apropie o reevaluare a inteligenței artificiale",
+            "takeaway": "Generarea autonomă a sutelor de ipoteze științifice de către IA marchează o schimbare profundă către testarea ipotezelor condusă de mașini.",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          },
+          {
+            "tag": "Conformitate",
+            "title": "O bază de date de conformitate nativă pentru agenți: Înregistrări verifiabile, ștergere și supraveghere pentru agenții AI în conformitate cu Legea UE privind IA, DORA și GDPR",
+            "takeaway": "Noile cadre tehnice oferă trasee de audit verifiabile și protocoale de ștergere necesare pentru a îndeplini mandatele de reglementare stricte pentru agenții autonomi.",
+            "url": "https://arxiv.org/abs/2612.49247"
+          }
+        ]
+      },
+      "artworkSvg": "<svg viewBox=\"0 0 800 450\" class=\"w-full h-full object-cover\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"800\" height=\"450\" fill=\"#141821\"/><line x1=\"100\" y1=\"350\" x2=\"700\" y2=\"350\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"250\" y1=\"350\" x2=\"250\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"3\" opacity=\"0.8\"/><circle cx=\"250\" cy=\"120\" r=\"8\" fill=\"#fbbf24\"/><polygon points=\"250,90 270,120 230,120\" fill=\"#fbbf24\" opacity=\"0.9\"/><line x1=\"400\" y1=\"350\" x2=\"400\" y2=\"200\" stroke=\"#fbbf24\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\" opacity=\"0.5\"/><circle cx=\"400\" cy=\"200\" r=\"5\" fill=\"#dc2626\"/><line x1=\"550\" y1=\"350\" x2=\"550\" y2=\"160\" stroke=\"#fbbf24\" stroke-width=\"2\" opacity=\"0.4\"/><circle cx=\"550\" cy=\"160\" r=\"6\" fill=\"#fbbf24\"/><text x=\"70\" y=\"80\" fill=\"#fbbf24\" font-family=\"serif\" font-size=\"24\" font-weight=\"bold\" letter-spacing=\"2\">AI TIMES</text><text x=\"70\" y=\"105\" fill=\"#94a3b8\" font-family=\"sans-serif\" font-size=\"11\" letter-spacing=\"1\">EDITION 39 — 2027.01.01</text></svg>"
     }
   }
 }
